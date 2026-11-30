@@ -65,7 +65,7 @@ These identifiers confirm CI/CD staging pipelines for next-gen endpoints. Import
 Historical launch cycles across V3 and V4 suggest a multi-stage timeline:
 1. **Canary Staging (November–December 2026):** Internal enterprise partners receive early quotas to test MoE cluster routing.
 2. **Public Weight Drop (Q1 2027 Consensus):** Community prediction contracts project an open-weights release between January and March 2027.
-3. **Active Production Bridge:** In the interim, developers deploy the production-proven [current Flash release](/blog/deepseek-v4-1-flash-1017-api-setup/) and [Kimi K3.1 Pro](/blog/kimi-k3-1-pro-pricing-benchmarks-api-access/) for zero-downtime execution.
+3. **Active Production Bridge:** In the interim, developers deploy the production-proven [current Flash release](/blog/deepseek-v4-1-flash-1017-api-setup/), review container hardening in our [DeepSeek Rewrites Shutdown Scripts AI Audit](/blog/deepseek-rewrites-shutdown-scripts-ai/), and use [Kimi K3.1 Pro](/blog/kimi-k3-1-pro-pricing-benchmarks-api-access/) for zero-downtime execution.
 
 ---
 

@@ -70,7 +70,7 @@ While raw throughput is impressive, production deployment in agentic coding envi
 
 ### Why 552B Model Size Makes Local Self-Hosting Impractical
 * **VRAM Requirements:** While active compute is low (8B–16B), all 552B parameters must remain in memory for routing, requiring **220GB+ VRAM** (4x H100 80GB) even under FP4 quantization.
-* **Cost Comparison:** Local dedicated hosting exceeds $12,000/mo, whereas apivel provides wholesale on-demand routing at $0.14/1M tokens.
+* **Cost Comparison:** Local dedicated hosting exceeds $12,000/mo, whereas apivel provides wholesale on-demand routing at $0.14/1M tokens (and preserves upstream safety guardrails, as detailed in our [DeepSeek Rewrites Shutdown Scripts AI Audit](/blog/deepseek-rewrites-shutdown-scripts-ai/)).
 
 ---
 

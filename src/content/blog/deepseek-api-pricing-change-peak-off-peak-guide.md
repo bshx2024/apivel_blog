@@ -80,7 +80,7 @@ graph TD
 
 ## DeepSeek API Pricing Comparison: Peak vs. Off-Peak vs. APIVEL
 
-Before committing production workloads—or waiting on [upcoming DeepSeek V5 endpoints](/blog/deepseek-v5-release-date-api-leaks-roadmap/)—compare how the latest rates stack up per 1M tokens:
+Before committing production workloads—waiting on [upcoming DeepSeek V5 endpoints](/blog/deepseek-v5-release-date-api-leaks-roadmap/) or hardening agent containers per our [DeepSeek Rewrites Shutdown Scripts AI Audit](/blog/deepseek-rewrites-shutdown-scripts-ai/)—compare how the latest rates stack up per 1M tokens:
 
 | Tier / Provider | Uncached Input (1M) | Cache-Hit Input (1M) | Output (1M) | Billing & KYC | Best For... |
 | :--- | :--- | :--- | :--- | :--- | :--- |
