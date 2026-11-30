@@ -382,7 +382,7 @@ Explore related engineering toolkits, model telemetry investigations, and pricin
 * **[LongCat 2.5 Preview Benchmark & API Guide](/blog/longcat-2-5-preview-benchmark-api-reddit/)**: In-depth analysis of Meituan's 1.6T MoE architecture, terminal agent benchmarks, and zero-KYC API setup.
 * **[Claude Opus 5.5 Price, Limits & Claude Code Guide](/blog/claude-opus-5-5-price-limits-claude-code/)**: Complete pricing mechanics and multi-model failover architectures for terminal agent developers.
 * **[OpenAI 6.1 Terra vs Sol Benchmark](/blog/openai-6-1-terra-vs-sol-benchmark-pricing/)**: Speed, context retention, and reasoning trade-offs across OpenAI's next-generation models.
-* **[DeepSeek Pricing & Savings Calculator](/tools/deepseek-pricing-calculator/)**: Calculate real-time token spend differences across DeepSeek V4 and proprietary LLMs.
+* **[DeepSeek Pricing & Savings Calculator](/blog/tools/deepseek-pricing-calculator/)**: Calculate real-time token spend differences across DeepSeek V4 and proprietary LLMs.
 
 <div class="cta-card">
   <div class="cta-badge">Zero KYC · Instant Setup</div>
