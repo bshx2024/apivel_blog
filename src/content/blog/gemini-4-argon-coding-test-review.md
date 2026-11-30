@@ -1,7 +1,7 @@
 ---
 title: "Gemini 4 Argon Coding Test: Benchmarks, Price & Reddit Review"
-metaTitle: "Gemini 4 Argon Coding Test: 77.9% Score & Cost Fix | APIVEL"
-description: "Read the Gemini 4 Argon coding test review: DeepSWE benchmarks, token burn, GitHub test cases, and high-performance zero-KYC PayPal alternatives on APIVEL."
+metaTitle: "Gemini 4 Argon Coding Test: 77.9% DeepSWE & Limits | APIVEL"
+description: "Gemini 4 Argon coding test results: 77.9% DeepSWE vs 57.4% Terminal-Bench, thinking-token burn rates, GitHub test cases, and Dec 1 pricing breakdown."
 date: "2026-11-26T01:35:00Z"
 author: "Priya Sharma"
 authorTitle: "AI Infrastructure Engineer, APIVALE"

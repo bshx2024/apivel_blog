@@ -1,7 +1,7 @@
 ---
 title: "DeepSeek API Pricing Change: Peak Hours, Tool Fees & Fixes"
-metaTitle: "DeepSeek API Pricing Change: Peak Rates & Fixes | APIVEL"
-description: "DeepSeek API pricing change explained: 2x peak-hour UTC rates, Nov 2026 search tool billing, V4.1 Flash vs V4 Pro costs, and flat-rate PayPal access on APIVEL."
+metaTitle: "DeepSeek API & Cache Pricing: Peak Hours & Fixes | APIVEL"
+description: "DeepSeek API & cache pricing explained: 2x peak-hour UTC rates, Nov 2026 search tool billing, V4.1 Flash vs V4 Pro costs, and flat-rate routing."
 date: "2026-11-27T16:00:00Z"
 author: "Elena Rostova"
 authorTitle: "Distributed Systems & LLM Performance Architect, APIVEL"

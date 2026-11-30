@@ -358,7 +358,7 @@ Official documentation for the OpenAI GPT-6 Cyber API is strictly hosted within 
 * **[GPT-6.2 Astra Leak Truth & Benchmarks](/blog/gpt-6-2-astra-benchmarks-price-reddit/)**: Technical investigation into unannounced gpt-6.2-astra telemetry in Codex & v0.
 * **[Anthropic FlashProve Provable Inference Guide](/blog/anthropic-flashprove-zk-inference-guide/)**: Complete analysis of zkSNARK verification overhead and cryptographic model authentication.
 * **[LongCat 2.5 Preview Benchmark & API Guide](/blog/longcat-2-5-preview-benchmark-api-reddit/)**: Deep dive into Meituan's 1.6T MoE architecture and long-context terminal agent workflows.
-* **[DeepSeek Pricing & Savings Calculator](/tools/deepseek-pricing-calculator/)**: Calculate real-time token spend differences across DeepSeek V4 and proprietary LLMs.
+* **[DeepSeek Pricing & Savings Calculator](/blog/tools/deepseek-pricing-calculator/)**: Calculate real-time token spend differences across DeepSeek V4 and proprietary LLMs.
 
 <div class="cta-card">
   <div class="cta-badge">Zero KYC · Instant Setup</div>
