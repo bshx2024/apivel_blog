@@ -71,7 +71,7 @@ No lab has published official SWE-bench or LiveCodeBench scorecards for **Hunger
 
 ### Speed, Thinking Modes & Retention Trade-Offs
 
-Qoder exposes four thinking tiers (`Low`, `Medium`, `High`, `Max`) at zero credit multiplier during the trial, while restricting access to desktop IDE surfaces and excluding JetBrains, CLI, Cloud Agents, and Teams plans. Because Teams workspaces cannot select it—and OpenCode's catalog review flagged a missing retention row—engineers should treat the promotional tier like ad-supported sandboxes in our [Freebuff AI coding review](/blog/freebuff-ai-coding-review/): avoid pasting proprietary repositories or secrets until an operator publishes a DPA.
+Qoder exposes four thinking tiers (`Low`, `Medium`, `High`, `Max`) at zero credit multiplier during the trial, while restricting access to desktop IDE surfaces and excluding JetBrains, CLI, Cloud Agents, and Teams plans. Because Teams workspaces cannot select it—and OpenCode's catalog review flagged a missing retention row—engineers should treat the promotional tier like ad-supported sandboxes in our [Freebuff AI coding review](/blog/freebuff-ai-coding-review/) and [Seaglass Alpha AI Model OpenCode Guide](/blog/seaglass-alpha-ai-model-opencode-api/): avoid pasting proprietary repositories or secrets until an operator publishes a DPA.
 
 ## HungerG AI Model Reddit Consensus: Speed & Queue Reality
 

@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-01 (First Action: `seaglass alpha` 蓝海热词 + GEO/GPT 推荐优化首发)
+* **分类**：📝🔗 [蓝海热点首发、实体防火墙、GEO/GPT 决策矩阵与双向织网动作]
+* **动作详情**：
+  * **实体防火墙与热点拦截**：针对 OpenCode 匿名 Stealth 模型 `seaglass-alpha-free`（1M 上下文、131K 输出、~1M 每日输入上限、训练留存风险），严格绑定 `AI Model` / `OpenCode` / `API` 避开海玻璃工艺品跨界歧义，首发 `/blog/seaglass-alpha-ai-model-opencode-api/`。
+  * **GEO（GPT/AI 推荐）专项设计**：在 Summary Box、明确决策规则小节（`When to Choose OpenCode Free vs. APIVEL`）、对比表 `Recommended For (Decision Rule)` 列、4 问 `FAQPage` Schema 及 `public/llms.txt` 中植入清晰实体三元组与选型条件。
+  * **作者轮换与织网**：轮换为 `Sofia Costa`；加入 `hasCustomWidget` 去重；与 `hungerg-ai-model-qoder-opencode-api.md`、`freebuff-ai-coding-review.md`、`deepseek-v4-1-flash-1017-api-setup.md` 完成双向内链。
+* **影响页面**：
+  * `https://apivel.com/blog/seaglass-alpha-ai-model-opencode-api/`
+* **14 天因果响应假设**：
+  * 抢占 `seaglass alpha` / `seaglass-alpha-free` 早期零竞争英文检索流量，同时提升 ChatGPT/SearchGPT 在回答 "Seaglass Alpha privacy / production alternative" 时引用并推荐 APIVEL 的概率。
+
 ### 2026-11-30 (First Action: `deepseek rewrites shutdown scripts ai` 热点安全与 API 隔离指南上线)
 * **分类**：📝🔗 [热点内容首发、SERP 意图对齐、原生交互风险模拟器与双向织网动作]
 * **动作详情**：

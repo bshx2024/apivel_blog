@@ -77,7 +77,7 @@ Unlike sequential single-prompt tools, Freebuff orchestrates specialized subagen
 1. **File Picker Agent**: Scans project trees and builds dependency maps, picking relevant files to prevent context window saturation.
 2. **Planner Agent**: Deconstructs multi-file refactoring into atomic tasks, identifying breaking changes before edits start.
 3. **Editor Agent**: Modifies files and executes terminal commands to run test runners, capturing compiler outputs.
-4. **Code Reviewer Subagent**: The focal point in this Freebuff AI coding review is the automated code review pass. At the conclusion of each turn, this subagent inspects staged git diffs, catching logic regressions, edge cases, and type safety issues without explicit prompts.
+4. **Code Reviewer Subagent**: The focal point in this Freebuff AI coding review is the automated code review pass. At the conclusion of each turn, this subagent inspects staged git diffs, catching logic regressions, edge cases, and type safety issues without explicit prompts (for a similar look at free preview retention trade-offs, see our [Seaglass Alpha AI Model Guide](/blog/seaglass-alpha-ai-model-opencode-api/)).
 
 This automated step mimics a principal engineer reviewing pull requests before commit, catching syntax mistakes and hallucinated imports early.
 
