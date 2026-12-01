@@ -1,7 +1,7 @@
 ---
 title: "Seaglass Alpha AI Model: OpenCode Limits, Privacy & API Guide"
 metaTitle: "Seaglass Alpha AI Model: OpenCode Limits & API | APIVEL"
-description: "Evaluate Seaglass Alpha (seaglass-alpha-free) on OpenCode: 1M context, 131K output, daily token caps, data training risks, and private APIVEL routing."
+description: "Evaluate the Seaglass Alpha AI model on OpenCode: 1M context, 131K output, daily token caps, training data risks, and zero-retention APIVEL routing."
 date: "2026-12-01T17:35:00Z"
 author: "Sofia Costa"
 authorTitle: "Senior Cloud & API Gateway Architect, APIVEL"
