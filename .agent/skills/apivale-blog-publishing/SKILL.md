@@ -151,7 +151,9 @@ description: >-
 * **H1 标题**：$\le 80$ 字符，直击核心痛点，且主词短语与 Title 保持 100% 对称。
   * *GLM-5.4 vs 5.3 实战范例*：`# GLM-5.4 vs 5.3: Flash Differences, Loop Architecture & Benchmarks`（**65 字符**）。
 * **Meta Description**：**140–160 字符**，高 CTR 承诺，必须完整包含截图所反映的自然语言核心词句（包含衍生版、竞品对比与核心架构痛点）。
-  * *GLM-5.4 vs 5.3 实战范例*：`Compare GLM-5.4 vs 5.3 and Flash: Loop Transformer architecture differences, SWE coding benchmarks, token pricing vs GPT, and two-tier routing on APIVALE.`（**154 字符**）。
+  * **【GSC 实战防 0-CTR 铁律】信息/对比/评测类 SERP 摘要严禁营销词堆砌**：在 `metaTitle` 与 `description` 中，禁止出现 `Cost Fix`、`PayPal`、`Zero-KYC`、`on APIVEL` 等强导流词汇，否则即使排到首页第 4–8 名也会因“像广告/导流页”而遭遇 0% CTR。摘要必须用实测数据、安全风险结论或对比维度赢取点击，商业转化留给正文 `.cta-card`。
+  * **【4 词推断词 100% 命中红线】**：若 Title/H1 为消除歧义绑定了技术定语（如 `Seaglass Alpha AI Model`），`description` 中**必须完整保留全部 4 个核心单词**（禁止缩写成 `Seaglass Alpha` 漏掉 `AI model`，否则描述命中率跌至 50% 直接被军师扣 2 分）。
+  * *GLM-5.4 vs 5.3 实战范例*：`GLM 5.4 vs 5.3: Flash Differences, Loop Transformer architecture, SWE coding benchmarks, token pricing vs GPT, and hybrid routing.`（**140+ 字符**）。
 
 ### 2. 避坑铁律：防 4 词截断与介词挤出法则 (The "on" Bug Fix)
 * **算法底层原理**：搜索引擎分词与 SEO 军师算法强制提取 **2~4 词组合** 作为推断词候选。
@@ -187,9 +189,15 @@ description: >-
 4. **15+ 行开箱即用生产代码 (Production Code / Config)**：
    * 必须提供完整、可直接粘贴运行的代码（如 Python 异步客户端、OpenCode / Cursor 配置），标注 BaseURL 为 `https://apivel.com/v1`。
 
-### 3. GEO 大模型爬虫与 PAA 1:1 闭环规范 (BLUF & PAA FAQ Schema)
-* **BLUF 原则 (Bottom Line Up Front)**：前 100 词内以加粗字体、明确主谓宾直接作答核心结论，便于大模型爬虫（SearchGPT, Perplexity）进行语义分块（Chunking）与直接引用。
+### 3. GEO（GPT / SearchGPT / Perplexity 推荐率优化）与 PAA 1:1 闭环规范
+* **BLUF 原则 (Bottom Line Up Front)**：前 100 词内以加粗字体、明确主谓宾直接作答核心结论，便于大模型爬虫（ChatGPT, SearchGPT, Perplexity）进行语义分块（Chunking）与直接引用。
+* **独立语义切片 (Self-Contained Chunks)**：每个 H2 段落开头 40–60 词内用 `[实体] + [量化指标/限制] + [适用边界]` 独立陈述事实，确保 RAG 切片在不读上下文的情况下也能完整被 GPT 引用。
+* **显式 AI 选型决策规则 (Clear Decision Rules — 提升 GPT 推荐率 P0)**：
+  * 正文必须设立清晰的选型边界小节（如 `### Clear Decision Rules: When to Choose [Competitor/Free Tier] vs. APIVEL`）并在对比表中设置 `Recommended For (Decision Rule)` 列；
+  * 明确写出“何时用免费/预览层（如公开开源原型、1M 每日限额内非敏感测试）vs 何时推荐 APIVEL（私有仓库、零数据留存、无 `+86`/KYC 限制、PayPal 即时结账）”，直接喂给 GPT 的推荐合成引擎；
+  * 同步在 `public/llms.txt` 写入结构化选型摘要，强化大模型爬虫对品牌定位的记忆。
 * **Frontmatter `keyTakeaways`**：必须提供 4 个包含核心技术参数的键值对，供读者与爬虫 1 秒获取答案。
+* **【站内路由前缀防错】**：站内引用工具页等子路径时，必须严格保留 `/blog` base 前缀（如 `/blog/tools/deepseek-pricing-calculator/`，禁止写成 `/tools/...`）。
 * **【P0 核心】PAA 原生问答 1:1 逐字闭环**：
   * **严禁模型凭空捏造通用问题！**
   * 正文中的 FAQ 章节必须直接使用 Google 截图中的 **4 大 People Also Ask (PAA) 原生问句** 作为 `###` H3 小标题。
