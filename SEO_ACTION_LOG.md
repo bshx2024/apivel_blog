@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-02 (Second Action: `gpt-6.2 cyber` 12月 AWS re:Invent 热点 + GEO 决策树首发)
+* **分类**：📝🔗 [热点内容首发、小数点空格分词防扣分、GEO 选型规则与双向织网动作]
+* **动作详情**：
+  * **差异化防蚕食**：区分 11 月旧文 `openai-gpt-6-cyber-api-access-guide`，聚焦 12 月 AWS re:Invent 发布的 **GPT 6.2 Cyber**（Daybreak Red、Amazon Bedrock、$25M 关键基础设施 AWS 额度、UK AISI Zero Energy 测评、>272K 上下文 2x 计费悬崖），严格采用空格分词 `GPT 6.2 Cyber` 匹配 URL。
+  * **GEO & 防 0-CTR 规范**：`metaTitle` 与 `description` 零营销词且 100% 命中 4 词主实体；正文嵌入 `Clear Decision Rules`、`>272K Cliff Calculator`、4 问 `FAQPage` Schema 与 `public/llms.txt`。
+  * **作者轮换与织网**：轮换为 `Elena Rostova`；加入 `hasCustomWidget` 去重；与 `openai-gpt-6-cyber-api-access-guide.md`、`amazon-ergo-ai-model-benchmarks-pricing.md` 双向互链。
+* **影响页面**：
+  * `https://apivel.com/blog/gpt-6-2-cyber-api-access-benchmarks/`
+* **14 天因果响应假设**：
+  * 拦截 `gpt-6.2 cyber` / `gpt 6.2 cyber` 搜索流量，并将受困于 Daybreak Red 准入审核与 >272K 高倍率账单的 AppSec 开发者引导至 APIVEL 零 KYC 网关。
+
 ### 2026-12-02 (First Action: `amazon ergo` 1.1T MoE 热点基准评测 + GEO 决策树首发)
 * **分类**：📝🔗 [蓝海热点首发、实体防火墙、GEO/GPT 选型决策规则与双向织网动作]
 * **动作详情**：
