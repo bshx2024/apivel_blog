@@ -38,7 +38,7 @@ keyTakeaways:
 
 In November 2026, OpenAI officially announced **OpenAI GPT-6 Cyber**, a specialized frontier model built on the GPT-6 Astra reasoning core designed to automate end-to-end vulnerability discovery. Immediately following the disclosure, global search queries for `openai gpt 6 cyber preview`, `gpt-5.6 cyber request`, and `gpt 6 astra system card` spiked across offensive and defensive engineering teams. 
 
-While the **GPT 6 cybersecurity** model demonstrated groundbreaking performance—discovering 81 novel zero-days in Mozilla Firefox and 1,724 previously unpatched bugs in the Linux kernel—the deployment reality has frustrated independent security researchers. The **OpenAI GPT-6 Cyber API** is locked behind high-friction corporate compliance, charges \$100.00 per million output tokens, and triggers aggressive policy refusals on benign vulnerability patches.
+While the **GPT 6 cybersecurity** model demonstrated groundbreaking performance—discovering 81 novel zero-days in Mozilla Firefox and 1,724 previously unpatched bugs in the Linux kernel—the deployment reality has frustrated independent security researchers (for the newer December AWS re:Invent rollout, see our [GPT 6.2 Cyber AWS Bedrock & Zero Energy Guide](/blog/gpt-6-2-cyber-api-access-benchmarks/)). The **OpenAI GPT-6 Cyber API** is locked behind high-friction corporate compliance, charges \$100.00 per million output tokens, and triggers aggressive policy refusals on benign vulnerability patches.
 
 ```mermaid
 graph TD
