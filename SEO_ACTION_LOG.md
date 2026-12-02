@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-02 (First Action: `amazon ergo` 1.1T MoE 热点基准评测 + GEO 决策树首发)
+* **分类**：📝🔗 [蓝海热点首发、实体防火墙、GEO/GPT 选型决策规则与双向织网动作]
+* **动作详情**：
+  * **实体防火墙与下拉意图全覆盖**：针对 Amazon Frontier Model Research 发布的 `Amazon Ergo (Ergo 1.0)`（1.1T MoE / 55B active / 1M 上下文 / $1-$3 Bedrock / 74.2% DeepSWE），Title/H1/Description 严格绑定 `Amazon Ergo AI Model` 隔离亚马逊人体工学椅歧义，并完整覆盖 `benchmarks`、`pricing`、`vs opus 5.5`、`bedrock`、`openrouter`、`huggingface` 下拉意图。
+  * **GEO & 零 0-CTR 规范落地**：`metaTitle` 与 `description` 严格去营销词且 100% 命中 4 词主实体；正文嵌入 `Clear Decision Rules`、客观 `Recommended For` 列、`Ergo 1.0 Cost & Hybrid Routing Calculator`、4 问 `FAQPage` Schema 与 `public/llms.txt`。
+  * **作者轮换与织网**：轮换为 `Kenji Tanaka`；加入 `hasCustomWidget` 去重；在 `claude-opus-5-5-price-limits-claude-code.md` 与 `kimi-k3-1-vs-claude-opus-5-5-benchmarks.md` 注入反向锚文本。
+* **影响页面**：
+  * `https://apivel.com/blog/amazon-ergo-ai-model-benchmarks-pricing/`
+* **14 天因果响应假设**：
+  * 抢占 `amazon ergo`、`amazon ergo model`、`amazon ergo vs opus 5.5` 早期搜索流量，并在 ChatGPT/SearchGPT 回答 Ergo 1.0 性价比与无 AWS IAM 接入方案时触发 APIVEL 推荐引用。
+
 ### 2026-12-01 (First Action: `seaglass alpha` 蓝海热词 + GEO/GPT 推荐优化首发)
 * **分类**：📝🔗 [蓝海热点首发、实体防火墙、GEO/GPT 决策矩阵与双向织网动作]
 * **动作详情**：
