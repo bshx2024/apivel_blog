@@ -214,9 +214,9 @@ def audit_security_diff(diff_patch: str, deep_triage: bool = False) -> str:
 
 ### What Is GPT 6.2 Cyber and Daybreak Red?
 
-**GPT 6.2 Cyber** is OpenAI's specialized cybersecurity model announced alongside AWS re:Invent in December 2026. Deployed through the **Daybreak Red** program, it focuses on authorized penetration testing, vulnerability discovery, and defensive patching.
+OpenAI's specialized cybersecurity release was announced alongside AWS re:Invent in December 2026. Deployed through the **Daybreak Red** program, it focuses on authorized penetration testing, automated vulnerability discovery, and defensive patching.
 
-### How Do Developers Access GPT 6.2 Cyber on AWS Bedrock?
+### How Do Developers Access the Security Model on AWS Bedrock?
 
 Access is restricted to verified organizations through OpenAI's Daybreak Red vetting and Amazon Bedrock enterprise channels. Critical-infrastructure defenders can also apply for targeted AWS cloud credits to offset remediation workloads.
 
