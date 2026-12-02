@@ -83,7 +83,7 @@ Through [apivel](https://apivel.com/?from_blog=claude-opus-5-5-price-limits-clau
 
 ## 3. Head-to-Head: Claude Opus 5.5 vs. Sonnet 5.5 vs. Fable 5.1
 
-Selecting the optimal foundation model requires balancing cognitive reasoning depth against inference speed and budget constraints (for a head-to-head comparison against OpenAI's flagship, consult our [GPT-6.2 Astra vs Opus 5.5: Key Differences & Cost Fix](/blog/gpt-6-2-astra-vs-opus-5-5-differences/)).
+Selecting the optimal foundation model requires balancing cognitive reasoning depth against inference speed and budget constraints (for head-to-head comparisons against OpenAI's flagship and Amazon's 1.1T open-weight model, consult our [GPT-6.2 Astra vs Opus 5.5 Guide](/blog/gpt-6-2-astra-vs-opus-5-5-differences/) and [Amazon Ergo AI Model Benchmarks](/blog/amazon-ergo-ai-model-benchmarks-pricing/)).
 
 | Foundation Checkpoint | Context Window | Input / Output (per 1M) | Prompt Cache Read | Coding & SWE Benchmark | Thinking Mechanism | Best For... (Honesty Column) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
