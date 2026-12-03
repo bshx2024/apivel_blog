@@ -164,6 +164,68 @@ For **Cursor IDE**, navigate to `Settings > Models > OpenAI API Key`, paste your
 
 ---
 
+## Interactive DeepSeek V4.1 Flash Cost Calculator
+
+Estimate your monthly token spend on `deepseek-v4.1-flash` ($0.14 input / $0.28 output) versus proprietary coding models ($3/$15):
+
+<div class="my-6 rounded-xl border border-indigo-500/30 bg-gray-900/90 p-6 shadow-xl">
+  <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+    <div class="text-base font-bold text-white">DeepSeek V4.1 Flash Savings Simulator</div>
+    <span class="text-xs font-mono text-indigo-300 bg-indigo-950/60 border border-indigo-700/40 px-2.5 py-1 rounded-full">$0.14 / $0.28 per 1M</span>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+    <div>
+      <label for="ds41-profile" class="block text-xs font-semibold text-gray-300 mb-1">Workload Split (Input / Output)</label>
+      <select id="ds41-profile" class="w-full rounded-lg bg-gray-800 border border-gray-700 text-gray-100 text-sm px-3 py-2">
+        <option value="0.8" selected>Coding Agent (80% In / 20% Out)</option>
+        <option value="0.5">Balanced Chat &amp; Refactor (50% / 50%)</option>
+      </select>
+    </div>
+    <div>
+      <label for="ds41-vol" class="block text-xs font-semibold text-gray-300 mb-1">Monthly Volume: <span id="ds41-vol-val" class="text-indigo-400 font-mono">100M</span> tokens</label>
+      <input id="ds41-vol" type="range" min="10" max="500" step="10" value="100" class="w-full accent-indigo-500 mt-2" />
+    </div>
+  </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 rounded-lg bg-gray-950/70 border border-gray-800 p-4">
+    <div>
+      <div class="text-xs text-gray-400">DeepSeek V4.1 Flash Monthly Cost</div>
+      <div id="ds41-cost-out" class="text-xl font-bold text-emerald-400 mt-1">$16.80</div>
+    </div>
+    <div>
+      <div class="text-xs text-gray-400">Savings vs. Proprietary ($3/$15)</div>
+      <div id="ds41-save-out" class="text-xl font-bold text-indigo-300 mt-1">97% ($523.20 saved)</div>
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+(function () {
+  var profEl = document.getElementById('ds41-profile');
+  var volEl = document.getElementById('ds41-vol');
+  var volVal = document.getElementById('ds41-vol-val');
+  var costOut = document.getElementById('ds41-cost-out');
+  var saveOut = document.getElementById('ds41-save-out');
+  if (!profEl || !volEl) return;
+  function update() {
+    var inRatio = parseFloat(profEl.value);
+    var m = parseInt(volEl.value, 10);
+    volVal.textContent = m + 'M';
+    var inM = m * inRatio;
+    var outM = m * (1 - inRatio);
+    var dsCost = inM * 0.14 + outM * 0.28;
+    var propCost = inM * 3.0 + outM * 15.0;
+    var pct = Math.round((1 - dsCost / propCost) * 100);
+    costOut.textContent = '$' + dsCost.toFixed(2);
+    saveOut.textContent = pct + '% ($' + (propCost - dsCost).toFixed(2) + ' saved)';
+  }
+  profEl.addEventListener('change', update);
+  volEl.addEventListener('input', update);
+  update();
+})();
+</script>
+
+---
+
 ## 6. Frequently Asked Questions (FAQ)
 
 ### What is the Flash 1017 model used for?
