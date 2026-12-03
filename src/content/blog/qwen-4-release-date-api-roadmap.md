@@ -40,7 +40,7 @@ Across `r/LocalLLaMA` and active Polymarket prediction contracts (trading at 68%
 
 ### Qwen 4 27B Open Weights & HyperConnection Architecture
 
-* **24GB VRAM Local Sweet Spot:** The open-weights 27B build succeeds Alibaba's 3.8 27B tier and is tuned specifically for consumer 24GB GPUs (RTX 3090, 4090, and 5090) under 4-bit or 6-bit AWQ and GGUF quantization for private vLLM, Ollama, and `llama.cpp` inference. Teams running air-gapped CI pipelines gain near-cloud code completion without multi-GPU clusters or complex tensor parallelism setups.
+* **24GB VRAM Local Sweet Spot:** The open-weights 27B build succeeds Alibaba's 3.8 27B tier and is tuned specifically for consumer 24GB GPUs (RTX 3090, 4090, and 5090) under 4-bit or 6-bit AWQ and GGUF quantization for private vLLM, Ollama, and `llama.cpp` inference (for per-million token pricing anchors and OpenAI SDK routing, see our [Qwen 4 27B API Pricing & Benchmarks Guide](/blog/qwen-4-27b-api-pricing-benchmarks/)). Teams running air-gapped CI pipelines gain near-cloud code completion without multi-GPU clusters or complex tensor parallelism setups.
 * **HyperConnection & QSA Kernel Leaks:** Early vLLM kernel patches and *Qwen3.8-Flash-Next* commits highlight **HyperConnection** residual streams, **Qwen Sparse Attention (QSA)** cutting 128K+ KV cache memory by 35%, and hybrid MoE n-gram lookup tables that accelerate long-context decoding across multi-file repositories.
 * **Phased Ecosystem Rollout:** Following historical Alibaba launch patterns, cloud API endpoints arrive first for developer preview testing, while quantized Hugging Face safetensors and GGUF community conversions follow within three weeks once safety evaluations conclude.
 

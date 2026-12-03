@@ -32,6 +32,16 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-03 (Fourth Action: Step 3 落地 `qwen 4 27b` 价格与对比博文)
+* **分类**：📝🔗 [高潜中等难度词首发、意图隔离、GEO 选型规则与双向织网]
+* **动作详情**：
+  * **意图严格隔离**：区分站内已有“发布时间线”文章 `qwen-4-release-date-api-roadmap`，新发 `/blog/qwen-4-27b-api-pricing-benchmarks/` 专注 **Qwen 4 27B API 定价锚点、QSA 上下文、与 Qwen 3.8 Max / Qwen4-Max 对比表及 OpenAI SDK 接入代码**（瞄准月搜 14,800、难度 42.9 词族）。
+  * **作者轮换与织网**：轮换为 `Alex Rivera`；加入 `hasCustomWidget` 去重；与 `qwen-4-release-date-api-roadmap.md` 互相内链，并同步更新 `public/llms.txt`。
+* **影响页面**：
+  * `https://apivel.com/blog/qwen-4-27b-api-pricing-benchmarks/`
+* **14 天因果响应假设**：
+  * 抢占 `qwen 4 27b` 词族首页弱位（DR 12 竞品位置），并引导等待 27B 开源权重落地的开发者先通过 APIVEL 免 KYC 网关使用 Qwen 3.8 Max / Qwen4-Max。
+
 ### 2026-12-03 (Third Action: 上线第二个免费开发者工具页 `/blog/tools/coding-agent-cost-calculator/`)
 * **分类**：📝⚙️🔗 [免费工具页矩阵扩张、GEO 决策规则、WebApplication Schema 与内链织网]
 * **动作详情**：
