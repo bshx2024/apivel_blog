@@ -178,7 +178,7 @@ Compare monthly spend between local GPU amortization, the 2.4T flagship ($1.20/$
 
 ## OpenAI SDK Integration: Connecting Qwen Tiers via APIVEL
 
-Because our unified endpoint normalizes both OpenAI Chat Completions and Anthropic Messages schemas, teams using Cursor, Claude Code CLI, or custom CI runners can switch between mid-tier and flagship checkpoints with a single environment variable—no DashScope SDK rewrites or regional proxy workarounds required:
+Because our unified endpoint normalizes both OpenAI Chat Completions and Anthropic Messages schemas, teams using Cursor, Claude Code CLI, or custom CI runners can switch between mid-tier and flagship checkpoints with a single environment variable—no DashScope SDK rewrites, multi-provider billing accounts, or regional proxy workarounds required. You also keep full prompt-caching compatibility across 1M-token repositories while avoiding sudden five-hour rate-limit freezes during heavy refactoring sprints:
 
 ```python
 import os
