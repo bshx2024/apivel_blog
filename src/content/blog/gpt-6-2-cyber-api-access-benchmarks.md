@@ -76,7 +76,7 @@ Even after clearing enterprise onboarding, AppSec teams automating pull-request 
 
 ### The >272K Context Cliff & Ultrafast Multiplier Trap
 
-Security audits routinely ingest massive monorepo trees, SBOMs, and disassembled binaries. On standard GPT 6.2 endpoints, crossing **272,000 input tokens** triggers a **2x multiplier** on input and cached reads plus a **1.5x increase** on output tokens for the entire request—while Ultrafast mode multiplies standard rates by 3x. In multi-turn pull-request reviews, those hidden multipliers quickly turn routine dependency scans into runaway monthly invoices. Pairing frontier audits with [Amazon Ergo AI Model](/blog/amazon-ergo-ai-model-benchmarks-pricing/) benchmarks or flat-rate workhorse endpoints avoids these surprise spikes.
+Security audits routinely ingest massive monorepo trees, SBOMs, and disassembled binaries. On standard GPT 6.2 endpoints, crossing **272,000 input tokens** triggers a **2x multiplier** on input and cached reads plus a **1.5x increase** on output tokens for the entire request—while Ultrafast mode multiplies standard rates by 3x. In multi-turn pull-request reviews, those hidden multipliers quickly turn routine dependency scans into runaway monthly invoices. Pairing frontier audits with [Amazon Ergo AI Model](/blog/amazon-ergo-ai-model-benchmarks-pricing/), [GPT 6.2 Sol API Pricing](/blog/gpt-6-2-sol-api-pricing-benchmarks/), or flat-rate workhorse endpoints avoids these surprise spikes.
 
 <div class="my-8 rounded-xl border border-amber-500/30 bg-amber-500/5 p-6 backdrop-blur-sm">
   <div class="flex items-center gap-2 text-amber-400 font-semibold text-lg mb-3">
