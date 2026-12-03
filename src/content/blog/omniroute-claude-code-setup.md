@@ -1,12 +1,12 @@
 ---
-title: "OmniRoute Claude Code Setup: Free Models & Plugin | APIVALE"
-metaTitle: "OmniRoute Claude Code Setup: Free Models & Plugin | APIVALE"
-description: "Master the OmniRoute Claude Code setup: install local proxies, add Claude Desktop plugins, fix port 20128 connection refused errors, and route zero rate limit models on APIVALE."
+title: "OmniRoute Claude Code Setup: Free Models & Plugin | APIVEL"
+metaTitle: "OmniRoute Claude Code Setup: Free Models & Plugin | APIVEL"
+description: "Master the OmniRoute Claude Code setup: install local proxies, add Claude Desktop plugins, fix port 20128 connection refused errors, and route zero rate limit models on APIVEL."
 date: "2026-09-25"
 author: "Sofia Costa"
-authorTitle: "FinTech Integration & API Security Expert, APIVALE"
+authorTitle: "FinTech Integration & API Security Expert, APIVEL"
 authorBio: "Sofia Costa specializes in API gateway security, enterprise proxy hardening, and seamless global checkout architectures."
-tags: ["OmniRoute Claude Code", "omniroute claude api", "omniroute claude api not work", "omniroute claude api key", "OmniRoute GitHub", "how to add omniroute plugin to claude", "9Router vs OmniRoute", "APIVALE", "PayPal"]
+tags: ["OmniRoute Claude Code", "omniroute claude api", "omniroute claude api not work", "omniroute claude api key", "OmniRoute GitHub", "how to add omniroute plugin to claude", "9Router vs OmniRoute", "APIVEL", "PayPal"]
 image: "/blog/og-cover.png"
 lang: "en"
 keyTakeaways:
@@ -29,8 +29,8 @@ keyTakeaways:
   <ul class="mt-2 space-y-1 list-disc list-inside text-sm text-gray-300">
     <li><strong>OmniRoute Claude Code Setup:</strong> Point your CLI agent to <code>http://127.0.0.1:20128/v1</code> or <code>http://localhost:20128/v1</code> via <code>ANTHROPIC_BASE_URL</code> to pool model quotas and avoid sudden Anthropic rate limits.</li>
     <li><strong>Fixing API Not Work &amp; Port 20128 Errors:</strong> Resolve <code>connection refused</code> by diagnosing IPv6 vs. IPv4 loopback binding (switching from <code>http://localhost:20128</code> to <code>http://127.0.0.1:20128</code>) and releasing orphaned socket listeners.</li>
-    <li><strong>Zero Rate Limit Coding:</strong> High-throughput coding loops easily trigger 429 errors on free tiers; configuring automatic cascading to APIVALE provides instant cloud failover.</li>
-    <li><strong>Zero-DevOps Cloud Alternative:</strong> Skip background daemon crashes and expired keys by using <a rel="nofollow" href="https://apivel.com/sign-up?redirect=%2Fdashboard%3Fquickstart%3Dtrue&from_blog=omniroute-claude-code-setup" class="text-emerald-400 hover:underline font-semibold">APIVALE ($0.20 Free Credit)</a> with instant PayPal billing and 99.99% uptime.</li>
+    <li><strong>Zero Rate Limit Coding:</strong> High-throughput coding loops easily trigger 429 errors on free tiers; configuring automatic cascading to APIVEL provides instant cloud failover.</li>
+    <li><strong>Zero-DevOps Cloud Alternative:</strong> Skip background daemon crashes and expired keys by using <a rel="nofollow" href="https://apivel.com/sign-up?redirect=%2Fdashboard%3Fquickstart%3Dtrue&from_blog=omniroute-claude-code-setup" class="text-emerald-400 hover:underline font-semibold">APIVEL ($0.20 Free Credit)</a> with instant PayPal billing and 99.99% uptime.</li>
   </ul>
 </div>
 
@@ -91,7 +91,7 @@ graph TD
     C -->|Healthy| D["Primary Free/Paid Provider"]
     C -->|Rate Limited 429| E["Cascading Fallback Provider"]
     C -->|Agentic Loop Fallback| G["Meta Muse & DeepSeek Hub"]
-    C -->|All Local Tiers Fail| F["APIVALE Enterprise Cloud Gateway"]
+    C -->|All Local Tiers Fail| F["APIVEL Enterprise Cloud Gateway"]
 ```
 
 > **Pro Tip**: For multi-step autonomous workloads like those in [Meta Muse AI and Muse Spark API setups](/blog/meta-muse-ai-api-setup/), local routing loops can rapidly exhaust quotas. Integrating cloud failovers ensures uninterrupted agentic pipelines.
@@ -201,7 +201,7 @@ Autonomous coding assistants like Claude Code generate recursive tool chains: sc
 
 To connect OmniRoute to Claude with **zero rate limits**, implement a robust multi-tier fallback architecture inside `~/.omniroute/config.yaml`:
 1. **Tier 1 (Local Pools)**: Pool multiple upstream keys for lightweight queries.
-2. **Tier 2 (Enterprise Cloud Failover)**: Cascade failed requests directly to **APIVALE** (`https://apivel.com/v1`). APIVALE maintains high-concurrency enterprise pools, eliminating rate limits and preventing workflow interruptions.
+2. **Tier 2 (Enterprise Cloud Failover)**: Cascade failed requests directly to **APIVEL** (`https://apivel.com/v1`). APIVEL maintains high-concurrency enterprise pools, eliminating rate limits and preventing workflow interruptions.
 
 ```yaml
 # OmniRoute multi-provider cascading fallback configuration
@@ -225,13 +225,13 @@ routes:
       - provider: "apivale-cloud"
         endpoint: "https://apivel.com/v1"
         model: "claude-sonnet-5"
-        api_key: "${APIVALE_API_KEY}"
+        api_key: "${APIVEL_API_KEY}"
         priority: 2
 ```
 
 ### Defining Fallback Cascades to Prevent Agent Session Crashes
 
-If your primary Anthropic API key hits a rate limit, the routing engine routes requests down the priority chain to APIVALE, preserving active agent context without throwing a fatal terminal exception.
+If your primary Anthropic API key hits a rate limit, the routing engine routes requests down the priority chain to APIVEL, preserving active agent context without throwing a fatal terminal exception.
 
 ---
 
@@ -284,19 +284,19 @@ Free-tier provider keys frequently encounter 429 throttles during multi-turn ref
 
 ---
 
-## 5. Architectural Comparison: 9Router vs. OmniRoute vs. APIVALE Cloud Gateway
+## 5. Architectural Comparison: 9Router vs. OmniRoute vs. APIVEL Cloud Gateway
 
 Compare self-hosted proxy solutions against managed cloud infrastructure to select the right gateway for your engineering workflow.
 
-| Feature Dimension | OmniRoute (GitHub diegosouzapw) | 9Router (Local Proxy Engine) | APIVALE (Managed Cloud Gateway) | Best For... |
+| Feature Dimension | OmniRoute (GitHub diegosouzapw) | 9Router (Local Proxy Engine) | APIVEL (Managed Cloud Gateway) | Best For... |
 | :--- | :--- | :--- | :--- | :--- |
-| **Deployment Model** | Local workstation / Docker daemon | Local daemon / Desktop wrapper | Distributed global edge infrastructure | **APIVALE** for zero DevOps overhead |
-| **Setup Time** | 10–25 minutes (Node/Docker, YAML) | 10–20 minutes (Desktop setup) | 30 seconds (1-line environment variable) | **APIVALE** for instant terminal onboarding |
+| **Deployment Model** | Local workstation / Docker daemon | Local daemon / Desktop wrapper | Distributed global edge infrastructure | **APIVEL** for zero DevOps overhead |
+| **Setup Time** | 10–25 minutes (Node/Docker, YAML) | 10–20 minutes (Desktop setup) | 30 seconds (1-line environment variable) | **APIVEL** for instant terminal onboarding |
 | **Token Pruning** | Built-in RTK &amp; Caveman compression | Heuristic whitespace stripping | Lossless prompt caching &amp; token savings | **OmniRoute** for aggressive terminal pruning |
-| **Port Exposure Risk** | Potential exposure if bound to 0.0.0.0 | Local port binding dependency | Zero local port listeners (TLS 1.3 only) | **APIVALE** for enterprise compliance |
-| **Rate Limit Handling** | Manual provider pooling &amp; key rotation | Manual account switching | Unthrottled shared concurrency pools | **APIVALE** for uninterrupted coding loops |
-| **Payment Options** | Fragmented accounts per provider | Fragmented individual subscriptions | **PayPal Instant Checkout**, Global Cards, Alipay | **APIVALE** for frictionless global billing |
-| **KYC &amp; Identity** | Tied to individual free-tier providers | Tied to separate provider accounts | Zero KYC, no domestic phone required | **APIVALE** for international developers |
+| **Port Exposure Risk** | Potential exposure if bound to 0.0.0.0 | Local port binding dependency | Zero local port listeners (TLS 1.3 only) | **APIVEL** for enterprise compliance |
+| **Rate Limit Handling** | Manual provider pooling &amp; key rotation | Manual account switching | Unthrottled shared concurrency pools | **APIVEL** for uninterrupted coding loops |
+| **Payment Options** | Fragmented accounts per provider | Fragmented individual subscriptions | **PayPal Instant Checkout**, Global Cards, Alipay | **APIVEL** for frictionless global billing |
+| **KYC &amp; Identity** | Tied to individual free-tier providers | Tied to separate provider accounts | Zero KYC, no domestic phone required | **APIVEL** for international developers |
 
 *Note: Technical features and architectural parameters verified via official documentation as of October 2026.*
 
@@ -312,7 +312,7 @@ Aggressive prompt compression tools like Caveman can degrade nuanced architectur
 
 ## 6. Production-Grade Claude Code Router with Automatic Failover Script
 
-Deploy this Node.js failover script (`claude-router.js`) to automatically redirect Claude Code CLI traffic from local OmniRoute to APIVALE whenever local ports crash or return upstream errors:
+Deploy this Node.js failover script (`claude-router.js`) to automatically redirect Claude Code CLI traffic from local OmniRoute to APIVEL whenever local ports crash or return upstream errors:
 
 ```javascript
 // Production Claude Code Proxy Relay with Local-to-Cloud Failover
@@ -321,7 +321,7 @@ import https from 'https';
 
 const LOCAL_GATEWAY = { host: '127.0.0.1', port: 20128, path: '/v1/chat/completions' };
 const CLOUD_GATEWAY = { host: 'apivel.com', port: 443, path: '/v1/chat/completions' };
-const APIVALE_KEY = process.env.APIVALE_API_KEY || 'your_apivale_key_here';
+const APIVEL_KEY = process.env.APIVEL_API_KEY || 'your_apivale_key_here';
 
 const server = http.createServer(async (req, res) => {
   let bodyChunks = [];
@@ -332,8 +332,8 @@ const server = http.createServer(async (req, res) => {
     try {
       await forwardRequest(LOCAL_GATEWAY, rawPayload, req.headers, res, false);
     } catch (localErr) {
-      console.warn(`[Failover] Local OmniRoute offline: ${localErr.message}. Cascading to APIVALE...`);
-      const cloudHeaders = { ...req.headers, 'authorization': `Bearer ${APIVALE_KEY}`, 'host': 'apivel.com' };
+      console.warn(`[Failover] Local OmniRoute offline: ${localErr.message}. Cascading to APIVEL...`);
+      const cloudHeaders = { ...req.headers, 'authorization': `Bearer ${APIVEL_KEY}`, 'host': 'apivel.com' };
       await forwardRequest(CLOUD_GATEWAY, rawPayload, cloudHeaders, res, true);
     }
   });
@@ -371,7 +371,7 @@ server.listen(8080, '127.0.0.1', () => {
 <div class="my-8 rounded-xl border border-indigo-500/30 bg-gradient-to-r from-gray-900 via-indigo-950/20 to-gray-900 p-6 shadow-2xl">
   <div class="flex items-center justify-between flex-wrap gap-2 mb-4">
     <div class="text-base font-bold text-white flex items-center gap-2">
-      <span>⚡ Live Configuration Generator: OmniRoute vs. APIVALE Cloud</span>
+      <span>⚡ Live Configuration Generator: OmniRoute vs. APIVEL Cloud</span>
     </div>
     <span class="text-xs font-semibold px-2.5 py-1 rounded bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">
       Zero Registration Tester
@@ -385,7 +385,7 @@ server.listen(8080, '127.0.0.1', () => {
     <div>
       <label for="gateway-mode-select" class="block text-xs font-medium text-gray-400 mb-1">Gateway Architecture</label>
       <select id="gateway-mode-select" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-indigo-500">
-        <option value="cloud">APIVALE Managed Cloud (Recommended)</option>
+        <option value="cloud">APIVEL Managed Cloud (Recommended)</option>
         <option value="local">OmniRoute Local Proxy (127.0.0.1:20128)</option>
       </select>
     </div>
@@ -459,7 +459,7 @@ To install and run OmniRoute with Claude Code CLI, deploy OmniRoute locally usin
 To add OmniRoute as a proxy bridge inside Claude Desktop, update your `claude_desktop_config.json` configuration file to include an MCP server bridge entry pointing to `--endpoint http://127.0.0.1:20128/v1` using `npx -y omniroute-mcp-bridge`. Restart Claude Desktop to activate the local proxy bridge.
 
 ### How to connect OmniRoute to Claude with zero rate limits?
-To connect OmniRoute to Claude with zero rate limits, define an automated cascading failover inside `~/.omniroute/config.yaml`. Route initial requests to free provider tiers, and configure priority fallback to APIVALE's enterprise cloud gateway (`https://apivel.com/v1`). APIVALE's pooled infrastructure handles high agent concurrency without triggering 429 throttle limits.
+To connect OmniRoute to Claude with zero rate limits, define an automated cascading failover inside `~/.omniroute/config.yaml`. Route initial requests to free provider tiers, and configure priority fallback to APIVEL's enterprise cloud gateway (`https://apivel.com/v1`). APIVEL's pooled infrastructure handles high agent concurrency without triggering 429 throttle limits.
 
 ### Why do I get connection refused on http://localhost:20128 or http://127.0.0.1:20128?
 Connection refused errors typically occur because `localhost` resolves to IPv6 `::1`, while your OmniRoute daemon is bound strictly to IPv4 `127.0.0.1`. Switching your configuration URL from `http://localhost:20128/v1` to `http://127.0.0.1:20128/v1` resolves IPv6 resolution mismatches. You can verify daemon status with `curl -i http://127.0.0.1:20128/v1/models`. If port 20128 is occupied by a dead daemon, release it with `kill -9 $(lsof -t -i:20128)`.
@@ -468,10 +468,10 @@ Connection refused errors typically occur because `localhost` resolves to IPv6 `
 Yes, Claude Code connects directly to OmniRoute by exporting `ANTHROPIC_BASE_URL="http://127.0.0.1:20128/v1"` and an arbitrary `ANTHROPIC_AUTH_TOKEN` in your terminal shell. OmniRoute intercepts requests and maps them across your configured upstream provider keys.
 
 ### Which is better, 9Router or OmniRoute?
-OmniRoute is better for terminal workflows requiring automated context compression (RTK/Caveman), while 9Router focuses on multi-account pool rotation. For production pipelines requiring 99.99% uptime with zero local daemon maintenance, APIVALE provides an enterprise cloud alternative with PayPal billing.
+OmniRoute is better for terminal workflows requiring automated context compression (RTK/Caveman), while 9Router focuses on multi-account pool rotation. For production pipelines requiring 99.99% uptime with zero local daemon maintenance, APIVEL provides an enterprise cloud alternative with PayPal billing.
 
 ### What are the best managed cloud alternatives to OmniRoute?
-The leading managed cloud alternative is APIVALE (`https://apivel.com/v1`), which eliminates local daemon maintenance, Docker resource overhead, and rate limits. APIVALE provides direct access to Claude Sonnet 5, DeepSeek V4, and Qwen 3.7 Max with official PayPal checkout, global card payments, and a $0.20 free signup trial.
+The leading managed cloud alternative is APIVEL (`https://apivel.com/v1`), which eliminates local daemon maintenance, Docker resource overhead, and rate limits. APIVEL provides direct access to Claude Sonnet 5, DeepSeek V4, and Qwen 3.7 Max with official PayPal checkout, global card payments, and a $0.20 free signup trial.
 
 <script type="application/ld+json">
 {
@@ -499,7 +499,7 @@ The leading managed cloud alternative is APIVALE (`https://apivel.com/v1`), whic
       "name": "How to connect OmniRoute to Claude with zero rate limits?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Configure multi-tier failovers in ~/.omniroute/config.yaml cascading from free tiers to APIVALE (https://apivel.com/v1), guaranteeing unthrottled agent concurrency and zero 429 errors."
+        "text": "Configure multi-tier failovers in ~/.omniroute/config.yaml cascading from free tiers to APIVEL (https://apivel.com/v1), guaranteeing unthrottled agent concurrency and zero 429 errors."
       }
     },
     {
@@ -515,7 +515,7 @@ The leading managed cloud alternative is APIVALE (`https://apivel.com/v1`), whic
       "name": "Which is better, 9Router or OmniRoute?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "OmniRoute excels at automated prompt compression (RTK/Caveman), whereas 9Router focuses on account pool switching. For teams seeking zero local maintenance, APIVALE offers an enterprise cloud alternative."
+        "text": "OmniRoute excels at automated prompt compression (RTK/Caveman), whereas 9Router focuses on account pool switching. For teams seeking zero local maintenance, APIVEL offers an enterprise cloud alternative."
       }
     },
     {
@@ -523,7 +523,7 @@ The leading managed cloud alternative is APIVALE (`https://apivel.com/v1`), whic
       "name": "What are the best managed cloud alternatives to OmniRoute?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "APIVALE (https://apivel.com/v1) is the top managed cloud alternative, offering zero-DevOps access to Claude Sonnet 5, DeepSeek V4, and Qwen 3.7 Max with instant PayPal billing and a $0.20 free trial."
+        "text": "APIVEL (https://apivel.com/v1) is the top managed cloud alternative, offering zero-DevOps access to Claude Sonnet 5, DeepSeek V4, and Qwen 3.7 Max with instant PayPal billing and a $0.20 free trial."
       }
     }
   ]
@@ -551,7 +551,7 @@ The leading managed cloud alternative is APIVALE (`https://apivel.com/v1`), whic
     Tired of Managing Local AI Gateways and Rate Limits?
   </div>
   <p class="text-sm md:text-base text-gray-300 max-w-2xl mx-auto mb-6 leading-relaxed">
-    Route your <strong>Claude Code CLI</strong>, <strong>Cursor</strong>, and <strong>Cline</strong> workflows through APIVALE's high-speed cloud endpoint. Enjoy seamless PayPal checkout, zero identity verification, and unthrottled access to Claude Sonnet 5, DeepSeek V4, and Qwen 3.7 Max.
+    Route your <strong>Claude Code CLI</strong>, <strong>Cursor</strong>, and <strong>Cline</strong> workflows through APIVEL's high-speed cloud endpoint. Enjoy seamless PayPal checkout, zero identity verification, and unthrottled access to Claude Sonnet 5, DeepSeek V4, and Qwen 3.7 Max.
   </p>
   
   <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-3xl mx-auto mb-8 text-left">

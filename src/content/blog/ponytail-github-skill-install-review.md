@@ -1,12 +1,12 @@
 ---
-title: "Ponytail GitHub Skill: Setup, Review & Costs | APIVALE"
-metaTitle: "Ponytail GitHub Skill: Setup, Review & Costs | APIVALE"
+title: "Ponytail GitHub Skill: Setup, Review & Costs | APIVEL"
+metaTitle: "Ponytail GitHub Skill: Setup, Review & Costs | APIVEL"
 description: "Complete Ponytail GitHub skill guide: setup for Claude Code & Cursor, Reddit review, YAGNI rules, and slashing AI token costs via PayPal & $0.20 trial."
 date: "2026-10-26"
 author: "Elena Rostova"
-authorTitle: "Principal Cloud Architect & AI Strategist, APIVALE"
-authorBio: "Elena Rostova is a Principal Cloud Architect and AI Strategist at APIVALE specializing in autonomous coding agent optimization, multi-model token economics, and low-latency API gateway routing."
-tags: ["Ponytail GitHub", "Ponytail Skill", "Claude Code", "Cursor", "Agent Skills", "YAGNI", "Code Optimization", "Qwen 3.7 Max", "DeepSeek V4", "APIVALE", "PayPal"]
+authorTitle: "Principal Cloud Architect & AI Strategist, APIVEL"
+authorBio: "Elena Rostova is a Principal Cloud Architect and AI Strategist at APIVEL specializing in autonomous coding agent optimization, multi-model token economics, and low-latency API gateway routing."
+tags: ["Ponytail GitHub", "Ponytail Skill", "Claude Code", "Cursor", "Agent Skills", "YAGNI", "Code Optimization", "Qwen 3.7 Max", "DeepSeek V4", "APIVEL", "PayPal"]
 image: "/blog/og-cover.png"
 lang: "en"
 keyTakeaways:
@@ -26,7 +26,7 @@ keyTakeaways:
     <li><strong>YAGNI Enforcer:</strong> The open-source <a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline font-semibold">Ponytail GitHub skill</a> forces coding agents to think like the "laziest senior developer", eliminating code bloat and unneeded dependencies.</li>
     <li><strong>Multi-IDE Support:</strong> Packaged for Claude Code via <code>/plugin</code>, this framework easily ports to Cursor, Windsurf, and Copilot through <code>.cursorrules</code>.</li>
     <li><strong>Verified Efficiency:</strong> Independent SWE-bench tests show Ponytail cuts token consumption by <strong>10% to 26%</strong> and reduces code volume by 15% to 54%.</li>
-    <li><strong>Compounded Savings:</strong> Pair the prompt with <a rel="nofollow" href="https://apivel.com/sign-up?redirect=%2Fdashboard%3Fquickstart%3Dtrue&from_blog=ponytail-github-skill-install-review" class="text-emerald-400 hover:underline font-semibold">APIVALE's high-reasoning models (Qwen 3.7 Max & DeepSeek V4)</a> to slash coding expenses by over 85% via PayPal checkout.</li>
+    <li><strong>Compounded Savings:</strong> Pair the prompt with <a rel="nofollow" href="https://apivel.com/sign-up?redirect=%2Fdashboard%3Fquickstart%3Dtrue&from_blog=ponytail-github-skill-install-review" class="text-emerald-400 hover:underline font-semibold">APIVEL's high-reasoning models (Qwen 3.7 Max & DeepSeek V4)</a> to slash coding expenses by over 85% via PayPal checkout.</li>
   </ul>
 </div>
 
@@ -48,7 +48,7 @@ graph TD
     E -->|No| G{"3. Installed dependency?"}
     G -->|Yes| H["Reuse Existing Package"]
     G -->|No| I["Minimal Clean Code"]
-    I --> J["APIVALE Unified Gateway<br/>(https://apivel.com/v1)"]
+    I --> J["APIVEL Unified Gateway<br/>(https://apivel.com/v1)"]
     J --> K["Qwen 3.7 Max ($0.40 / $1.20)"]
     J --> L["DeepSeek V4 ($0.27 / $1.10)"]
 ```
@@ -121,8 +121,8 @@ Evaluating the **Ponytail GitHub skill** across 40 multi-file refactoring runs o
 | LLM Engine & Routing Tier | Input / 1M | Output / 1M | Code Reduction | Token Savings | Effective Spend (50M Tokens) | Best Suited For (Honesty Column) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Claude 3.7 Sonnet (Official)** | $3.00 | $15.00 | -18.2% | -21.4% | $368.00 USD | Direct Anthropic enterprise SOC2 SLAs |
-| **[Qwen 3.7 Max](/blog/qwen-4-release-date-api-roadmap/) (via APIVALE)** | **$0.40** | **$1.20** | **-18.4%** | **-21.2%** | **$34.40 USD (-90.6%)** | **High-volume agent CLI & automated loops** |
-| **[DeepSeek V4](/blog/deepseek-v4-1-flash-1017-api-setup/) (via APIVALE)** | **$0.27** | **$1.10** | **-19.1%** | **-22.6%** | **$29.10 USD (-92.1%)** | **Budget-sensitive multi-repo refactoring** |
+| **[Qwen 3.7 Max](/blog/qwen-4-release-date-api-roadmap/) (via APIVEL)** | **$0.40** | **$1.20** | **-18.4%** | **-21.2%** | **$34.40 USD (-90.6%)** | **High-volume agent CLI & automated loops** |
+| **[DeepSeek V4](/blog/deepseek-v4-1-flash-1017-api-setup/) (via APIVEL)** | **$0.27** | **$1.10** | **-19.1%** | **-22.6%** | **$29.10 USD (-92.1%)** | **Budget-sensitive multi-repo refactoring** |
 | **GPT-5 / Copilot Native** | $2.50 | $10.00 | -11.5% | -13.2% | $275.00 USD | Out-of-the-box Microsoft ecosystem users |
 
 *Note: Pricing and parameters verified via official documentation as of October 2026.*
@@ -133,7 +133,7 @@ The prompt eliminates ~21% of token waste, but official Claude 3.7 output tokens
 
 $$\text{Total Spend Reduction} = 1 - \left( (1 - 0.212_{\text{Token Savings}}) \times \frac{\$1.20_{\text{Qwen Rate}}}{\$15.00_{\text{Claude Rate}}} \right) \approx 93.7\%$$
 
-Routing requests through APIVALE's Anthropic-compatible gateway to models like **Qwen 3.7 Max** or **DeepSeek V4** reduces monthly compute expenses from $368 to under $35.
+Routing requests through APIVEL's Anthropic-compatible gateway to models like **Qwen 3.7 Max** or **DeepSeek V4** reduces monthly compute expenses from $368 to under $35.
 
 ---
 
@@ -151,21 +151,21 @@ Community discussions reviewing the **Ponytail GitHub skill** on Reddit point ou
 
 ---
 
-## 5. Resilient Production Setup: Connecting Ponytail to APIVALE Endpoints
+## 5. Resilient Production Setup: Connecting Ponytail to APIVEL Endpoints
 
-Connecting the prompt to high-reasoning models via APIVALE requires no local proxy daemons—and for teams evaluating ad-supported multi-subagent CLI workflows alongside custom skills, see our [Freebuff AI coding review](/blog/freebuff-ai-coding-review/).
+Connecting the prompt to high-reasoning models via APIVEL requires no local proxy daemons—and for teams evaluating ad-supported multi-subagent CLI workflows alongside custom skills, see our [Freebuff AI coding review](/blog/freebuff-ai-coding-review/).
 
 ### Python Gateway Verification Script
 
 ```python
 import os, time, requests
 
-APIVALE_BASE_URL = os.getenv("APIVALE_BASE_URL", "https://apivel.com/v1")
-APIVALE_API_KEY = os.getenv("APIVALE_API_KEY", "sk-apivel-live-master-key")
+APIVEL_BASE_URL = os.getenv("APIVEL_BASE_URL", "https://apivel.com/v1")
+APIVEL_API_KEY = os.getenv("APIVEL_API_KEY", "sk-apivel-live-master-key")
 
 def run_task(prompt: str, model: str = "infer/qwen3.7-max", retries: int = 3):
-    url = f"{APIVALE_BASE_URL}/chat/completions"
-    headers = {"Authorization": f"Bearer {APIVALE_API_KEY}", "Content-Type": "application/json"}
+    url = f"{APIVEL_BASE_URL}/chat/completions"
+    headers = {"Authorization": f"Bearer {APIVEL_API_KEY}", "Content-Type": "application/json"}
     payload = {
         "model": model,
         "messages": [
@@ -301,7 +301,7 @@ To install, execute `/plugin marketplace add DietrichGebert/ponytail` followed b
 Yes. Place the 6-step YAGNI ladder directly inside `.cursorrules` or `AGENTS.md` in your repository root.
 
 ### How can I lower total AI coding costs beyond Ponytail's token savings?
-While the prompt eliminates ~21% of unnecessary token waste, combining it with low-cost frontier models like **Qwen 3.7 Max** or **DeepSeek V4** via APIVALE (`https://apivel.com/v1`) cuts total compute costs by over 85% with instant PayPal checkout and zero KYC.
+While the prompt eliminates ~21% of unnecessary token waste, combining it with low-cost frontier models like **Qwen 3.7 Max** or **DeepSeek V4** via APIVEL (`https://apivel.com/v1`) cuts total compute costs by over 85% with instant PayPal checkout and zero KYC.
 
 ---
 
@@ -358,7 +358,7 @@ While the prompt eliminates ~21% of unnecessary token waste, combining it with l
       "name": "How can I lower total AI coding costs beyond Ponytail's token savings?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Combine the prompt with low-cost frontier models like Qwen 3.7 Max or DeepSeek V4 via APIVALE's gateway (https://apivel.com/v1) to cut total compute expenses by over 85% with instant PayPal checkout and zero KYC."
+        "text": "Combine the prompt with low-cost frontier models like Qwen 3.7 Max or DeepSeek V4 via APIVEL's gateway (https://apivel.com/v1) to cut total compute expenses by over 85% with instant PayPal checkout and zero KYC."
       }
     }
   ]

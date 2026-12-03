@@ -1,8 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
 
-const pageTitle = "LLM Gateway: Architecture, Routing & Top Solutions | APIVALE";
-const metaDescription = "What is an LLM gateway? Compare self-hosted LiteLLM, OpenRouter, and APIVALE. Discover intelligent routing, failover, cost controls, and Claude Code setup.";
+const pageTitle = "LLM Gateway: Architecture, Routing & Top Solutions | APIVEL";
+const metaDescription = "What is an LLM gateway? Compare self-hosted LiteLLM, OpenRouter, and APIVEL. Discover intelligent routing, failover, cost controls, and Claude Code setup.";
 const canonicalUrl = "https://apivel.com/llm-gateway/";
 
 const hubSchema = {
@@ -10,7 +10,7 @@ const hubSchema = {
   "@graph": [
     {
       "@type": "WebApplication",
-      "name": "APIVALE LLM Gateway & Architecture Comparison Guide",
+      "name": "APIVEL LLM Gateway & Architecture Comparison Guide",
       "url": "https://apivel.com/llm-gateway/",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "All",
@@ -54,7 +54,7 @@ const hubSchema = {
           "name": "Which LLM gateway is the best in 2026?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The best LLM gateway depends on your engineering constraints. For teams requiring 100% on-premises data isolation, self-hosted LiteLLM or Rust proxies (like Bifrost on GitHub) are standard. For teams seeking instant multi-model access without managing infrastructure, maintenance overhead, or payment processing surcharges, APIVALE provides unthrottled 300+ RPM routing with zero-FX PayPal billing and automated multi-cloud failover."
+            "text": "The best LLM gateway depends on your engineering constraints. For teams requiring 100% on-premises data isolation, self-hosted LiteLLM or Rust proxies (like Bifrost on GitHub) are standard. For teams seeking instant multi-model access without managing infrastructure, maintenance overhead, or payment processing surcharges, APIVEL provides unthrottled 300+ RPM routing with zero-FX PayPal billing and automated multi-cloud failover."
           }
         },
         {
@@ -70,7 +70,7 @@ const hubSchema = {
           "name": "Does AWS or Azure have an LLM gateway?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AWS offers Amazon Bedrock and Microsoft provides Azure OpenAI, but neither functions as a protocol-agnostic, cross-cloud AI gateway. To achieve OpenAI/Anthropic protocol compatibility or route LangChain and Cursor workflows across non-cloud native models (such as direct DeepSeek or Qwen endpoints), developers deploy self-hosted proxies like LiteLLM on AWS ECS/Lambda or connect to managed gateways like APIVALE."
+            "text": "AWS offers Amazon Bedrock and Microsoft provides Azure OpenAI, but neither functions as a protocol-agnostic, cross-cloud AI gateway. To achieve OpenAI/Anthropic protocol compatibility or route LangChain and Cursor workflows across non-cloud native models (such as direct DeepSeek or Qwen endpoints), developers deploy self-hosted proxies like LiteLLM on AWS ECS/Lambda or connect to managed gateways like APIVEL."
           }
         },
         {
@@ -78,7 +78,7 @@ const hubSchema = {
           "name": "Is a Rust or Go LLM gateway faster than Python LiteLLM?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Gateways compiled in Rust or Go typically add sub-millisecond proxy overhead (under 2ms) and consume negligible memory compared to Python-based proxies (which often add 15–40ms of latency per token chunk under high concurrency). Managed gateways like APIVALE utilize edge-compiled reverse proxies to guarantee zero noticeable latency impact on streaming completions."
+            "text": "Yes. Gateways compiled in Rust or Go typically add sub-millisecond proxy overhead (under 2ms) and consume negligible memory compared to Python-based proxies (which often add 15–40ms of latency per token chunk under high concurrency). Managed gateways like APIVEL utilize edge-compiled reverse proxies to guarantee zero noticeable latency impact on streaming completions."
           }
         },
         {
@@ -86,7 +86,7 @@ const hubSchema = {
           "name": "How does an LLM gateway vs OpenRouter compare?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "OpenRouter is a consumer/hobbyist multi-model marketplace that incurs a 5.5% deposit surcharge and enforces strict free tier rate limits (50 requests/day). An enterprise-grade LLM gateway like APIVALE provides unthrottled production throughput, native PayPal zero-FX billing, persistent prompt cache hits, and dedicated SLAs for autonomous coding agents."
+            "text": "OpenRouter is a consumer/hobbyist multi-model marketplace that incurs a 5.5% deposit surcharge and enforces strict free tier rate limits (50 requests/day). An enterprise-grade LLM gateway like APIVEL provides unthrottled production throughput, native PayPal zero-FX billing, persistent prompt cache hits, and dedicated SLAs for autonomous coding agents."
           }
         }
       ]
@@ -151,7 +151,7 @@ const hubSchema = {
            │
            ▼ (HTTPS / OpenAI or Anthropic Protocol)
 ┌────────────────────────────────────────────────────────────────────────┐
-│                        APIVALE LLM GATEWAY                             │
+│                        APIVEL LLM GATEWAY                             │
 │  ├─ Auth & Token Budgeting (Zero-KYC, PayPal & Card Balances)          │
 │  ├─ Protocol Transformer (Translates /v1/messages ↔ /v1/chat/completions)│
 │  ├─ Prompt Prefix Cache Validator (Preserves 90% discount states)      │
@@ -233,7 +233,7 @@ const hubSchema = {
 
         <div class="comp-col highlight">
           <div class="comp-badge managed">MANAGED API AGGREGATOR</div>
-          <h3>APIVALE Developer Gateway</h3>
+          <h3>APIVEL Developer Gateway</h3>
           <p>
             Managed gateways provide global multi-region routing, automatic protocol translation, prepaid budget controls, and pre-negotiated provider failovers with zero server management.
           </p>
@@ -292,7 +292,7 @@ const hubSchema = {
               <td>Teams needing enterprise audit logs on BYOK</td>
             </tr>
             <tr class="highlight-row">
-              <td><strong>APIVALE Gateway</strong></td>
+              <td><strong>APIVEL Gateway</strong></td>
               <td>Managed Edge Gateway</td>
               <td><strong>Sub-50ms (Edge Route)</strong></td>
               <td><strong>Native OpenAI + Anthropic Dual</strong></td>
@@ -320,7 +320,7 @@ const hubSchema = {
           <div class="code-header">
             <span>Claude Code CLI Gateway Setup (bash)</span>
           </div>
-          <pre><code># Route Claude Code CLI through APIVALE Gateway
+          <pre><code># Route Claude Code CLI through APIVEL Gateway
 export ANTHROPIC_BASE_URL="https://apivel.com/v1"
 export ANTHROPIC_AUTH_TOKEN="your_apivel_api_key"
 
@@ -340,7 +340,7 @@ claude</code></pre>
           </p>
           <ul class="setup-steps">
             <li>Enable <strong>Override OpenAI Base URL</strong>: <code>https://apivel.com/v1</code></li>
-            <li>Provide your APIVALE authentication key</li>
+            <li>Provide your APIVEL authentication key</li>
             <li>Add high-efficiency models: <code>deepseek-v4</code>, <code>infer/qwen3.7-max</code>, <code>glm-5.3-flash</code></li>
           </ul>
           <p class="code-desc mt-2">
@@ -491,7 +491,7 @@ export class ResilientGatewayDispatcher {
         <div class="faq-item">
           <div class="faq-q">Which LLM gateway is the best in 2026?</div>
           <div class="faq-a">
-            The best LLM gateway depends on your engineering constraints. For teams requiring 100% on-premises data isolation, self-hosted LiteLLM or Rust proxies (like Bifrost on GitHub) are standard. For teams seeking instant multi-model access without managing infrastructure, maintenance overhead, or payment processing overhead, APIVALE provides unthrottled 300+ RPM routing with zero-FX PayPal billing and automated multi-cloud failover.
+            The best LLM gateway depends on your engineering constraints. For teams requiring 100% on-premises data isolation, self-hosted LiteLLM or Rust proxies (like Bifrost on GitHub) are standard. For teams seeking instant multi-model access without managing infrastructure, maintenance overhead, or payment processing overhead, APIVEL provides unthrottled 300+ RPM routing with zero-FX PayPal billing and automated multi-cloud failover.
           </div>
         </div>
 
@@ -505,21 +505,21 @@ export class ResilientGatewayDispatcher {
         <div class="faq-item">
           <div class="faq-q">Does AWS or Azure have an LLM gateway?</div>
           <div class="faq-a">
-            AWS offers Amazon Bedrock and Microsoft provides Azure OpenAI, but neither functions as a protocol-agnostic, cross-cloud AI gateway. To achieve OpenAI/Anthropic protocol compatibility or route LangChain and Cursor workflows across non-cloud native models (such as direct DeepSeek or Qwen endpoints), developers deploy self-hosted proxies like LiteLLM on AWS ECS/Lambda or connect to managed gateways like APIVALE.
+            AWS offers Amazon Bedrock and Microsoft provides Azure OpenAI, but neither functions as a protocol-agnostic, cross-cloud AI gateway. To achieve OpenAI/Anthropic protocol compatibility or route LangChain and Cursor workflows across non-cloud native models (such as direct DeepSeek or Qwen endpoints), developers deploy self-hosted proxies like LiteLLM on AWS ECS/Lambda or connect to managed gateways like APIVEL.
           </div>
         </div>
 
         <div class="faq-item">
           <div class="faq-q">Is a Rust or Go LLM gateway faster than Python LiteLLM?</div>
           <div class="faq-a">
-            Yes. Gateways compiled in Rust or Go typically add sub-millisecond proxy overhead (under 2ms) and consume negligible memory compared to Python-based proxies (which often add 15–40ms of latency per token chunk under high concurrency). Managed gateways like APIVALE utilize edge-compiled reverse proxies to guarantee zero noticeable latency impact on streaming completions.
+            Yes. Gateways compiled in Rust or Go typically add sub-millisecond proxy overhead (under 2ms) and consume negligible memory compared to Python-based proxies (which often add 15–40ms of latency per token chunk under high concurrency). Managed gateways like APIVEL utilize edge-compiled reverse proxies to guarantee zero noticeable latency impact on streaming completions.
           </div>
         </div>
 
         <div class="faq-item">
           <div class="faq-q">How does an LLM gateway vs OpenRouter compare?</div>
           <div class="faq-a">
-            OpenRouter is a consumer/hobbyist multi-model marketplace that incurs a 5.5% deposit surcharge and enforces strict free tier rate limits (50 requests/day). An enterprise-grade LLM gateway like APIVALE provides unthrottled production throughput, native PayPal zero-FX billing, persistent prompt cache hits, and dedicated SLAs for autonomous coding agents.
+            OpenRouter is a consumer/hobbyist multi-model marketplace that incurs a 5.5% deposit surcharge and enforces strict free tier rate limits (50 requests/day). An enterprise-grade LLM gateway like APIVEL provides unthrottled production throughput, native PayPal zero-FX billing, persistent prompt cache hits, and dedicated SLAs for autonomous coding agents.
           </div>
         </div>
       </div>
@@ -534,7 +534,7 @@ export class ResilientGatewayDispatcher {
         </div>
         <div class="cta-title">Upgrade to a High-Availability LLM Gateway</div>
         <p class="cta-desc">
-          Stop debugging upstream 429 timeouts and managing fragmented API keys. Connect Claude Code CLI, Cursor, and enterprise backends to APIVALE for instantaneous failover, transparent PayPal zero-FX billing, and +50% bonus on your first recharge.
+          Stop debugging upstream 429 timeouts and managing fragmented API keys. Connect Claude Code CLI, Cursor, and enterprise backends to APIVEL for instantaneous failover, transparent PayPal zero-FX billing, and +50% bonus on your first recharge.
         </p>
 
         <div class="cta-benefits">

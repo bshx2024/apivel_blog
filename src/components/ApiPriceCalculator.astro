@@ -115,7 +115,7 @@ const { initialModel = 'kimi-k3' } = Astro.props;
 
     if (!modelSelect || !tokenSlider) return;
 
-    // Pricing per 1M tokens (Official vs APIVALE)
+    // Pricing per 1M tokens (Official vs APIVEL)
     const modelRates = {
       'glm-5.4': { official: 2.20, apivale: 0.65, name: 'Zhipu GLM-5.4 (Loop Transformer)', modelKey: 'infer/glm-5.4' },
       'glm-5.3-flash': { official: 0.20, apivale: 0.08, name: 'GLM-5.3 Flash (Ox Alpha)', modelKey: 'infer/glm-5.3-flash' },

@@ -1,7 +1,7 @@
 ---
-title: "DeepSeek V5: Architecture Leaks, Models & API Setup Guide"
-metaTitle: "DeepSeek V5: Leaks, Specs & Free API Setup | APIVEL"
-description: "DeepSeek V5 (DeepSeek 5) leaks & roadmap: provider.spec.ts fixtures, Flash vs Pro benchmarks, expected Q1 2027 release window, and active V4.1 API routing."
+title: "DeepSeek V5: API Pricing, Leaks & Flash vs Pro Roadmap"
+metaTitle: "DeepSeek V5: API Pricing, Leaks & Flash Specs | APIVEL"
+description: "DeepSeek V5 (DeepSeek 5) API pricing & roadmap: V5 Pro vs V5 Flash vs V4.1 Flash cost table, provider.spec.ts fixtures, and active API routing."
 date: "2026-10-29"
 author: "Kenji Tanaka"
 authorTitle: "AI Developer Relations Engineer, APIVEL"
@@ -84,13 +84,19 @@ V5 Pro targets frontier closed models like [Claude Opus 5.5](/blog/claude-opus-5
 
 | Frontier Checkpoint | Architecture Backbone | Active Parameters | Context Window | DeepSWE / SWE-bench | Best For... | Verified Pricing (Input / Output per 1M) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **DeepSeek V5 (Projected)** | Sparse MoE + Dual Attention | ~18B-24B Active | 256K+ Tokens | Projected 82%+ | Autonomous terminal loops | Projected $0.25 / $0.55 |
+| **DeepSeek V5 Pro (Projected)** | Sparse MoE + Dual Attention | ~18B-24B Active | 256K+ Tokens | Projected 82%+ | Autonomous terminal loops | Projected $0.25 / $0.55 |
+| **DeepSeek V5 Flash (Projected)** | CSA3 Sparse MoE | ~10B-14B Active | 256K+ Tokens | 450+ tok/s TTFT <40ms | High-speed coding & linting | Projected $0.14 / $0.30 |
 | [DeepSeek V4.1 Flash](/blog/deepseek-v4-1-flash-1017-api-setup/) | 552B Causal Sparse MoE | 8B-16B Active | 128K Tokens | 77.0 DeepSWE | High-throughput low-latency coding | $0.14 / $0.28 (Live on APIVEL) |
 | **DeepSeek V4 Pro** | Flagship Reasoning MoE | 32B Active | 128K Tokens | 78.4 DeepSWE | Complex mathematical proofs | $0.27 / $1.10 (Live on APIVEL) |
+| [DeepSeek Peak/Off-Peak Guide](/blog/deepseek-api-pricing-change-peak-off-peak-guide/) | Flat-Rate Gateway Pool | Multi-Cluster | 128K–1M | Zero 2x UTC surcharge | 24/7 coding & CI pipelines | $0.14 / $0.28 (Flat-Rate) |
 | [Qwen 4-Max (Upcoming)](/blog/qwen-4-release-date-api-roadmap/) | HyperConnection MoE | Scaled Compute | 1M Tokens | Target 78%+ | Monorepo context ingestion | Est. $0.40 / $1.20 |
 | [Claude Sonnet 5](/blog/claude-opus-5-5-price-limits-claude-code/) | Proprietary Dense / MoE | Closed Tier | 200K Tokens | 79.5 HumanEval | High-assurance enterprise apps | $3.00 / $15.00 |
 
-*Note: Pricing and parameters verified via official documentation and telemetry baselines as of October 2026.*
+*Note: Pricing and parameters verified via official documentation and telemetry baselines as of December 2026.*
+
+### DeepSeek V5 API Pricing & V4.1 Flash Upgrade Economics
+
+For engineering teams budgeting 2027 workloads, the critical takeaway from **DeepSeek V5** projections is tier separation. While V5 Pro targets complex multi-step reasoning at an estimated `$0.25 / $0.55` per million tokens, **DeepSeek V5 Flash** aims to hold speed-tier pricing near `$0.14 / $0.30`—mirroring live **DeepSeek V4.1 Flash** ($0.14 input / $0.28 output) while cutting KV-cache bandwidth by 40% via CSA3. Teams that already wire their Cursor, Claude Code, or CI pipelines through APIVEL's unified OpenAI-compatible gateway (`https://apivel.com/v1`) avoid UTC peak-hour 2x multipliers today and can swap in V5 model IDs with a single config line once public weights drop, without re-verifying `+86` SMS or mainland payment cards.
 
 ---
 

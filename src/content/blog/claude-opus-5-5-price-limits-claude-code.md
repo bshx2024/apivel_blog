@@ -1,7 +1,7 @@
 ---
 title: "Claude Opus 5.5 Price, Limits & Claude Code Setup Guide"
-metaTitle: "Claude Opus 5.5 Price, Limits & Claude Code Fix | APIVALE"
-description: "Bypass Claude Opus 5.5 weekly rate limits in Claude Code: see official pricing, thinking token benchmarks vs Sonnet 5.5, and get $0.20 free trial on APIVALE."
+metaTitle: "Claude Opus 5.5 Price, Limits & Claude Code Fix | APIVEL"
+description: "Bypass Claude Opus 5.5 weekly rate limits in Claude Code: see official pricing, thinking token benchmarks vs Sonnet 5.5, and get $0.20 free trial on APIVEL."
 date: "2026-10-20"
 author: "Elena Rostova"
 authorTitle: "Senior LLM Systems Architect & Agent Infrastructure Specialist, apivel"

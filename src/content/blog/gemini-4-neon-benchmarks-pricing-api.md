@@ -4,8 +4,8 @@ metaTitle: "Gemini 4 Neon: Benchmarks, API Pricing & Carbon | APIVEL"
 description: "Explore Gemini 4 Neon AI model: benchmarks vs Carbon & Opus 5.5, $3/$15 API pricing, Hydrogen vs Argon tiers, Antigravity reviews, and APIVEL routing."
 date: "2026-11-26T01:22:00Z"
 author: "Sofia Costa"
-authorTitle: "Senior Cloud & API Gateway Architect, APIVALE"
-authorBio: "Sofia Costa is a Senior Cloud & API Gateway Architect at APIVALE specializing in high-throughput model routing, cross-border payment latency, and cost-optimized multi-agent architectures."
+authorTitle: "Senior Cloud & API Gateway Architect, APIVEL"
+authorBio: "Sofia Costa is a Senior Cloud & API Gateway Architect at APIVEL specializing in high-throughput model routing, cross-border payment latency, and cost-optimized multi-agent architectures."
 image: "/blog/og-cover.png"
 tags: ["Gemini 4 Neon", "API Pricing", "Benchmarks", "Google Antigravity", "APIVEL"]
 keyTakeaways:
@@ -201,7 +201,7 @@ Route complex refactoring to `gemini-4-neon` with automated 429 failover to work
 import os, httpx
 from openai import OpenAI
 
-client = OpenAI(api_key=os.environ.get("APIVALE_API_KEY"), base_url="https://apivel.com/v1")
+client = OpenAI(api_key=os.environ.get("APIVEL_API_KEY"), base_url="https://apivel.com/v1")
 
 def run_agent(prompt: str, tier: str = "neon") -> str:
     routes = {

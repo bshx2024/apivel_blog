@@ -1,13 +1,13 @@
 ---
 title: "Kimi K3.1 vs Claude Opus 5.5: Pro Benchmarks, Open Weights & API Pricing"
-metaTitle: "Kimi K3.1 vs Claude Opus 5.5: Benchmarks & Pricing | APIVALE"
-description: "Compare Kimi K3.1 vs Claude Opus 5.5 AI models: 2.8T MoE vs adaptive thinking, Terminal-Bench scores, open weights, API pricing, and routing on APIVALE."
+metaTitle: "Kimi K3.1 vs Claude Opus 5.5: Benchmarks & Pricing | APIVEL"
+description: "Compare Kimi K3.1 vs Claude Opus 5.5 AI models: 2.8T MoE vs adaptive thinking, Terminal-Bench scores, open weights, API pricing, and routing on APIVEL."
 date: "2026-11-25T02:51:00Z"
 author: "Priya Sharma"
-authorTitle: "AI Performance & Distributed Computing Engineer, APIVALE"
+authorTitle: "AI Performance & Distributed Computing Engineer, APIVEL"
 authorBio: "Priya Sharma specializes in foundation model benchmarks, Terminal-Bench and SWE-bench reproduction, inference throughput optimization, and multi-model gateway architectures."
 image: "/blog/og-cover.png"
-tags: ["Kimi K3.1 vs Claude Opus 5.5", "Kimi K3.1 Pro", "Claude Opus 5.5", "Terminal-Bench", "APIVALE"]
+tags: ["Kimi K3.1 vs Claude Opus 5.5", "Kimi K3.1 Pro", "Claude Opus 5.5", "Terminal-Bench", "APIVEL"]
 keyTakeaways:
   - label: "Gateway"
     value: "https://apivel.com/v1"
@@ -28,7 +28,7 @@ keyTakeaways:
     <span>Technical Summary: Kimi K3.1 vs Claude Opus 5.5 AI Models</span>
   </div>
   <p class="text-base text-gray-200 leading-relaxed m-0">
-    Comparing <strong>Kimi K3.1 vs Claude Opus 5.5</strong> pits Moonshot AI's open-weight 2.8T sparse MoE model against Anthropic's proprietary coding specialist. Moonshot's flagship activates 104B parameters with Kimi Delta Attention across a 1,048,576-token window, scoring 65.7% on Terminal-Bench 4.0 and 51.7% on SWE-Marathon v1.1 at $2/$10 per million tokens—half Anthropic's $4/$20 rate card. Anthropic leads Terminal-Bench 4.0 (66.4%) and multi-file refactoring, though mandatory adaptive thinking exhausts five-hour quotas. Routing both AI models through APIVALE's two-tier gateway—offloading 85% of routine diffs to workhorse endpoints—prevents 429 lockouts and cuts spend up to 88% via PayPal Instant Checkout.
+    Comparing <strong>Kimi K3.1 vs Claude Opus 5.5</strong> pits Moonshot AI's open-weight 2.8T sparse MoE model against Anthropic's proprietary coding specialist. Moonshot's flagship activates 104B parameters with Kimi Delta Attention across a 1,048,576-token window, scoring 65.7% on Terminal-Bench 4.0 and 51.7% on SWE-Marathon v1.1 at $2/$10 per million tokens—half Anthropic's $4/$20 rate card. Anthropic leads Terminal-Bench 4.0 (66.4%) and multi-file refactoring, though mandatory adaptive thinking exhausts five-hour quotas. Routing both AI models through APIVEL's two-tier gateway—offloading 85% of routine diffs to workhorse endpoints—prevents 429 lockouts and cuts spend up to 88% via PayPal Instant Checkout.
   </p>
 </div>
 
@@ -38,7 +38,7 @@ Released October 24, 2026 with public Hugging Face checkpoints following Novembe
 
 ```mermaid
 flowchart TD
-    Agent["Claude Code / Cursor"] --> Router{"APIVALE Router"}
+    Agent["Claude Code / Cursor"] --> Router{"APIVEL Router"}
     Router -->|"85% Diffs"| Workhorse["Workhorse ($0.20-$0.80)"]
     Router -->|"1M Video / Open"| Kimi["Moonshot 2.8T MoE ($2/$10)"]
     Router -->|"Deep Refactor"| Opus["Anthropic Flagship ($4/$20)"]
@@ -98,9 +98,9 @@ Developer discussions across `r/ClaudeCode` and `r/LocalLLaMA` highlight operati
 
 Teams prevent surprise lockouts and runaway completion bills by enabling prompt caching ($0.20–$0.50 per million cached input), capping `max_tokens` per tool turn, configuring 90-second gateway timeouts for deep reasoning loops, and failing over automatically across upstream capacity pools whenever either vendor throttles concurrent agent traffic.
 
-## Global API Access & Billing: OpenRouter vs APIVALE
+## Global API Access & Billing: OpenRouter vs APIVEL
 
-Direct vendor billing creates cross-border friction: Moonshot requires `+86` SMS verification and declines many foreign cards, Anthropic enforces strict five-hour rolling caps, and OpenRouter adds platform markups with regional payment blocks. APIVALE unifies both engines behind one OpenAI- and Anthropic-compatible gateway (`apivel.com/v1`) via **PayPal Instant Checkout**, Visa/MasterCard/Amex, and Alipay with **0% FX fees**, zero KYC, and a **$0.20 free trial**.
+Direct vendor billing creates cross-border friction: Moonshot requires `+86` SMS verification and declines many foreign cards, Anthropic enforces strict five-hour rolling caps, and OpenRouter adds platform markups with regional payment blocks. APIVEL unifies both engines behind one OpenAI- and Anthropic-compatible gateway (`apivel.com/v1`) via **PayPal Instant Checkout**, Visa/MasterCard/Amex, and Alipay with **0% FX fees**, zero KYC, and a **$0.20 free trial**.
 
 ## Interactive Cost Calculator: Kimi K3.1 vs Claude Opus 5.5
 
@@ -204,7 +204,7 @@ This Python client routes tasks across both frontier endpoints with automatic wo
 import os, httpx
 from openai import OpenAI
 
-client = OpenAI(api_key=os.environ.get("APIVALE_API_KEY"), base_url="https://apivel.com/v1")
+client = OpenAI(api_key=os.environ.get("APIVEL_API_KEY"), base_url="https://apivel.com/v1")
 
 def route_coding(prompt: str, mode: str = "long_repo") -> str:
     routes = {
@@ -252,19 +252,19 @@ Route requests through our unified gateway (`apivel.com/v1`), supporting OpenAI 
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "Kimi K3.1 vs Claude Opus 5.5: Pro Benchmarks, Open Weights & API Pricing",
-  "description": "Compare Kimi K3.1 vs Claude Opus 5.5 AI models: 2.8T MoE vs adaptive thinking, Terminal-Bench scores, open weights, API pricing, and routing on APIVALE.",
+  "description": "Compare Kimi K3.1 vs Claude Opus 5.5 AI models: 2.8T MoE vs adaptive thinking, Terminal-Bench scores, open weights, API pricing, and routing on APIVEL.",
   "author": {
     "@type": "Person",
     "name": "Priya Sharma",
     "jobTitle": "AI Performance & Distributed Computing Engineer",
     "worksFor": {
       "@type": "Organization",
-      "name": "APIVALE"
+      "name": "APIVEL"
     }
   },
   "publisher": {
     "@type": "Organization",
-    "name": "APIVALE",
+    "name": "APIVEL",
     "url": "https://apivel.com"
   },
   "datePublished": "2026-11-25",
@@ -306,7 +306,7 @@ Route requests through our unified gateway (`apivel.com/v1`), supporting OpenAI 
       "name": "How Do I Access Kimi K3.1 and Claude Opus 5.5 Without Quota Locks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Route both models through APIVALE's OpenAI- and Anthropic-compatible gateway (https://apivel.com/v1) with pay-as-you-go failover, PayPal Instant Checkout, global credit cards, zero KYC, and a $0.20 free trial."
+        "text": "Route both models through APIVEL's OpenAI- and Anthropic-compatible gateway (https://apivel.com/v1) with pay-as-you-go failover, PayPal Instant Checkout, global credit cards, zero KYC, and a $0.20 free trial."
       }
     }
   ]

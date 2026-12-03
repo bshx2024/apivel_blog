@@ -32,6 +32,20 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-03 (Fifth Action: Step 4-7 批处理 — `qwen 4 flash` + `deepseek v5` 加强 + `DeepSeek Harness` 长尾 + 全站统一 `APIVEL`)
+* **分类**：📝🔗⚙️ [低难度词突破、老文价格升级、长尾引流与全站品牌统一]
+* **动作详情**：
+  * **Step 4 (`qwen 4 flash`)**：发布 `/blog/qwen-4-flash-api-pricing-benchmarks/`（瞄准难度 37.1、月搜 1,900），与 `qwen-4-27b-api-pricing-benchmarks.md` 双向互链，组成 Qwen 4 词族。
+  * **Step 5 (`deepseek v5` 加强)**：不新建页，升级 `deepseek-v5-release-date-api-leaks-roadmap.md` 标题/摘要补 `API Pricing`，正文新增 `V5 Pro` vs `V5 Flash` vs `V4.1 Flash` 价格对比表，并从 `deepseek-v4-1-flash-1017-api-setup.md` 注入内链。
+  * **Step 6 (`DeepSeek Harness` 长尾)**：避开 45 万高难主词，首发 `/blog/deepseek-harness-desktop-agent-api-setup/` 专注桌面端与 Agent 接入配置，导流至 `/blog/llm-gateway/` 与 `/blog/deepseek-v4-1-flash-1017-api-setup/`。
+  * **Step 7 (品牌统一)**：全站扫描并统一博客仓库内残留的 `APIVALE` 拼写为 `APIVEL`，消除品牌词分流。
+* **影响页面**：
+  * `https://apivel.com/blog/qwen-4-flash-api-pricing-benchmarks/`
+  * `https://apivel.com/blog/deepseek-harness-desktop-agent-api-setup/`
+  * `https://apivel.com/blog/deepseek-v5-release-date-api-leaks-roadmap/`
+* **14 天因果响应假设**：
+  * `qwen 4 flash` 抢占首页 DR 23 弱位；`deepseek v5` 吃进 8,100 月搜价格意图；全站 `APIVEL` 统一后集中承接品牌词搜索。
+
 ### 2026-12-03 (Fourth Action: Step 3 落地 `qwen 4 27b` 价格与对比博文)
 * **分类**：📝🔗 [高潜中等难度词首发、意图隔离、GEO 选型规则与双向织网]
 * **动作详情**：

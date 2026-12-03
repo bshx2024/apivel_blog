@@ -7,7 +7,7 @@ author: "Elena Rostova"
 authorTitle: "Senior LLM Systems Architect & Agent Infrastructure Specialist, APIVEL"
 authorBio: "Elena Rostova is a Senior LLM Systems Architect at APIVEL specializing in autonomous agent reasoning loops, thinking token budget optimization, and high-concurrency model routing across Cursor and Claude Code workflows."
 image: "/blog/og-cover.png"
-tags: ["AI Coding Impact", "Senior Engineers", "Engineering Salary", "PR Automation", "APIVALE"]
+tags: ["AI Coding Impact", "Senior Engineers", "Engineering Salary", "PR Automation", "APIVEL"]
 keyTakeaways:
   - label: "Gateway"
     value: "https://apivel.com/v1"
@@ -147,7 +147,7 @@ Simulate monthly PR review spend and reclaimed engineering hours below:
       <div id="claudeCost" class="text-lg font-mono font-bold text-rose-400">$38.88/mo</div>
     </div>
     <div>
-      <div class="text-xs text-slate-400 mb-1">APIVALE Two-Tier Cost</div>
+      <div class="text-xs text-slate-400 mb-1">APIVEL Two-Tier Cost</div>
       <div id="apivaleCost" class="text-lg font-mono font-bold text-emerald-400">$1.64/mo</div>
     </div>
   </div>
@@ -181,12 +181,12 @@ document.addEventListener('DOMContentLoaded', updateReviewCalc);
 
 ## Production CI/CD Setup: Automated PR Review Action
 
-Unlike ad-supported developer sandboxes (see our [Freebuff AI coding review](/blog/freebuff-ai-coding-review/)), private commercial repositories require zero-retention API routing with predictable latency and auditability. Wire GitHub Actions or GitLab CI directly to APIVALE's OpenAI-compatible endpoint to flag concurrency flaws, unindexed database queries, and schema breaches automatically before human sign-off—reclaiming nearly thirty senior engineering hours per month on a twelve-person product squad:
+Unlike ad-supported developer sandboxes (see our [Freebuff AI coding review](/blog/freebuff-ai-coding-review/)), private commercial repositories require zero-retention API routing with predictable latency and auditability. Wire GitHub Actions or GitLab CI directly to APIVEL's OpenAI-compatible endpoint to flag concurrency flaws, unindexed database queries, and schema breaches automatically before human sign-off—reclaiming nearly thirty senior engineering hours per month on a twelve-person product squad:
 
 ```python
 import os, requests
 
-API_KEY = os.getenv("APIVALE_API_KEY")
+API_KEY = os.getenv("APIVEL_API_KEY")
 BASE_URL = "https://apivel.com/v1"
 
 def audit_pull_request(diff: str) -> str:
