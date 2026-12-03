@@ -105,7 +105,7 @@ To help you select the best **9Router alternatives**, our benchmark evaluates ar
 | **Local Port Maintenance** | Node.js v22+ required | Docker compose setup | Zero setup | **Zero setup (Direct BaseURL)** |
 | **Protocol Compatibility** | OpenAI `/v1` only | OpenAI `/v1` | OpenAI `/v1` | **Native OpenAI &amp; Anthropic Dual /v1** |
 | **Frontier Chinese Models** | Manual credential aggregation | Manual integration | High retail markup | **Native Qwen 3.7 Max &amp; DeepSeek V4** |
-| **Global Billing &amp; KYC** | None (user manages keys) | None | Stripe / Crypto only | **PayPal Instant Checkout, zero KYC** |
+| **Global Billing &amp; KYC** | None (user manages keys) | None | International cards only | **PayPal Instant Checkout, zero KYC** |
 | **Best For (Honesty Column)** | Free-tier hobbyist pooling | Local model fusion | Broad Western testing | **Production coding agents** |
 
 *Table data verified October 2026. Evaluating local proxy routing and commercial managed proxy alternatives. Also explore our guides on <a href="/blog/claude-opus-5-5-price-limits-claude-code/" class="text-indigo-400 hover:underline">Claude Opus 5.5 rate limits</a>, <a href="/blog/deepseek-v4-1-flash-1017-api-setup/" class="text-indigo-400 hover:underline">DeepSeek V4 API setup</a>, and our <a href="/blog/freebuff-ai-coding-review/" class="text-indigo-400 hover:underline">Freebuff AI coding review</a> comparing ad-supported CLI agents against dedicated gateways.*
@@ -287,7 +287,8 @@ While configuring domestic Chinese models in 9Router requires Mainland China pho
 
 ---
 
-<div class="cta-card my-10 bg-gradient-to-br from-indigo-950/70 via-gray-900 to-emerald-950/50 border border-indigo-500/30 rounded-2xl p-8 shadow-2xl relative overflow-hidden">
+<div class="cta-card">
+<div class="my-10 bg-gradient-to-br from-indigo-950/70 via-gray-900 to-emerald-950/50 border border-indigo-500/30 rounded-2xl p-8 shadow-2xl relative overflow-hidden">
   <div class="absolute -right-10 -top-10 w-40 h-40 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
   
   <div class="relative z-10">
@@ -328,6 +329,7 @@ While configuring domestic Chinese models in 9Router requires Mainland China pho
       </a>
     </div>
   </div>
+</div>
 </div>
 
 <script type="application/ld+json">

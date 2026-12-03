@@ -291,7 +291,8 @@ For organizations needing verifiable model provenance across Anthropic and MoE f
 | **First Deposit Bonus** | No deposit incentives | **+50% Credit Bonus ($5 → $7.50, $29 → $43.50)** |
 | **Wholesale Developer Pack**| Rigid monthly recurring charges | **$29 Developer Pack (40M Tokens, Never Expires)** |
 
-<div class="cta-card my-8 rounded-2xl p-6 bg-gradient-to-br from-indigo-950 to-gray-900 border border-indigo-700">
+<div class="cta-card">
+<div class="my-8 rounded-2xl p-6 bg-gradient-to-br from-indigo-950 to-gray-900 border border-indigo-700">
   <div class="cta-title text-xl font-bold text-white mb-2">
     Bypass Claude Opus 5.5 Weekly Limits & Token Roadblocks
   </div>
@@ -312,6 +313,7 @@ For organizations needing verifiable model provenance across Anthropic and MoE f
       Claim $0.20 Free Trial (No Card Needed) →
     </a>
   </div>
+</div>
 </div>
 
 <script type="application/ld+json">
