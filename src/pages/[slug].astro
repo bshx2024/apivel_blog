@@ -42,7 +42,7 @@ const postMeta = `${slugLower} ${titleLower} ${tagsLower}`;
 
 const isPriceOrBenchmark = /price|cost|saving|benchmark|comparison|versus|vs|deepseek|minimax|rate/i.test(slugLower + ' ' + titleLower);
 const isCliOrSetup = /cli|cursor|windsurf|opencode|connect|setup|config|mcp|guide|access|bypass/i.test(slugLower + ' ' + titleLower);
-const hasCustomWidget = slugLower.includes('qwen-4-27b') || slugLower.includes('deepseek-v4-1-flash') || slugLower.includes('gpt-6-2-cyber') || slugLower.includes('amazon-ergo') || slugLower.includes('seaglass-alpha') || slugLower.includes('deepseek-rewrites-shutdown-scripts-ai') || slugLower.includes('deepseek-api-pricing-adjustment-zh') || slugLower.includes('deepseek-api-pricing-change') || slugLower.includes('deepseek-v5') || slugLower.includes('gpt-6-2-astra-vs-opus-5-5') || slugLower.includes('inkling-2-mini') || slugLower.includes('flashprove') || slugLower.includes('cyber') || slugLower.includes('qwen-4-max') || slugLower.includes('glm-5-4-vs-kimi-k3') || slugLower.includes('kimi-k3-1-vs-claude-opus-5-5') || slugLower.includes('hungerg') || slugLower.includes('claude-opus-5-5-vs-claude-sonnet-5-5') || slugLower.includes('gemini-4-neon') || slugLower.includes('gemini-4-argon') || slugLower.includes('qwen-4-release-date') || slugLower.includes('freellmapi') || slugLower.includes('ai-coding-impact');
+const hasCustomWidget = slugLower.includes('deepseek-harness') || slugLower.includes('qwen-4-flash') || slugLower.includes('qwen-4-27b') || slugLower.includes('deepseek-v4-1-flash') || slugLower.includes('gpt-6-2-cyber') || slugLower.includes('amazon-ergo') || slugLower.includes('seaglass-alpha') || slugLower.includes('deepseek-rewrites-shutdown-scripts-ai') || slugLower.includes('deepseek-api-pricing-adjustment-zh') || slugLower.includes('deepseek-api-pricing-change') || slugLower.includes('deepseek-v5') || slugLower.includes('gpt-6-2-astra-vs-opus-5-5') || slugLower.includes('inkling-2-mini') || slugLower.includes('flashprove') || slugLower.includes('cyber') || slugLower.includes('qwen-4-max') || slugLower.includes('glm-5-4-vs-kimi-k3') || slugLower.includes('kimi-k3-1-vs-claude-opus-5-5') || slugLower.includes('hungerg') || slugLower.includes('claude-opus-5-5-vs-claude-sonnet-5-5') || slugLower.includes('gemini-4-neon') || slugLower.includes('gemini-4-argon') || slugLower.includes('qwen-4-release-date') || slugLower.includes('freellmapi') || slugLower.includes('ai-coding-impact');
 
 let initialModel = 'glm-5.3-flash';
 let targetTopic = 'general';
@@ -162,12 +162,12 @@ const blogPostingSchema = {
 			"author": {
 				"@type": "Person",
 				"name": post.data.author,
-				"jobTitle": post.data.authorTitle || "Technical Specialist, APIVALE",
+				"jobTitle": post.data.authorTitle || "Technical Specialist, APIVEL",
 				"url": "https://apivel.com/about"
 			},
 			"publisher": {
 				"@type": "Organization",
-				"name": "APIVALE",
+				"name": "APIVEL",
 				"url": "https://apivel.com",
 				"logo": {
 					"@type": "ImageObject",
@@ -410,7 +410,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 				</div>
 				<div class="author-box-content">
 					<div class="author-box-title">About {post.data.author}</div>
-					<p>{post.data.authorBio || `${post.data.author} is a technical contributor at APIVALE.`}</p>
+					<p>{post.data.authorBio || `${post.data.author} is a technical contributor at APIVEL.`}</p>
 				</div>
 			</div>
 		</footer>
@@ -707,7 +707,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						zh: {
 							badge: '🚀 1M 极速长文本',
 							title: '想免实名调用文心大模型 5.5 Flash 接口？',
-							desc: '单次吞吐百万级代码库，超 200 tokens/s 解码速度。APIVALE 提供高可用 OpenAI/Anthropic 兼容网关，PayPal 即时充值，送 $0.20 免费体验金。',
+							desc: '单次吞吐百万级代码库，超 200 tokens/s 解码速度。APIVEL 提供高可用 OpenAI/Anthropic 兼容网关，PayPal 即时充值，送 $0.20 免费体验金。',
 							btnText: '立即测试文心 5.5 接口 →',
 							utmCampaign: 'ernie_flash_access'
 						}
@@ -741,7 +741,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						zh: {
 							badge: '⚡ 1M 超长上下文',
 							title: '想免实名调用小米 MiMo-V2.6 Pro 接口？',
-							desc: '1.02 万亿 MoE 架构，单次吞吐百万级代码库。APIVALE 提供高可用 OpenAI/Anthropic 兼容网关，PayPal 即时充值，送 $0.20 免费体验金。',
+							desc: '1.02 万亿 MoE 架构，单次吞吐百万级代码库。APIVEL 提供高可用 OpenAI/Anthropic 兼容网关，PayPal 即时充值，送 $0.20 免费体验金。',
 							btnText: '立即测试 MiMo 接口 →',
 							utmCampaign: 'mimo_access'
 						}
@@ -775,7 +775,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						zh: {
 							badge: '⚡ FlashX 极速多模态',
 							title: '想要免实名高速调用 GLM-5.3-FlashX？',
-							desc: '200 tokens/s 超高吞吐视觉编程，免去 +86 绑定与官方实名门槛。通过 APIVALE 一键登录获取 $0.20 体验金，支持 Playground 与 API 直连。',
+							desc: '200 tokens/s 超高吞吐视觉编程，免去 +86 绑定与官方实名门槛。通过 APIVEL 一键登录获取 $0.20 体验金，支持 Playground 与 API 直连。',
 							btnText: '立即免实名测试 FlashX →',
 							utmCampaign: 'glm53_flashx'
 						}
@@ -809,7 +809,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						zh: {
 							badge: '⚡ Ox Alpha 极速通道',
 							title: '想免实名测试 GLM-5.3-Flash (Ox Alpha)？',
-							desc: '极致性价比编程模型，跳过复杂的国内实名验证。通过 APIVALE 获得 $0.20 免费额度，支持 Playground 在线测试与 API 直连。',
+							desc: '极致性价比编程模型，跳过复杂的国内实名验证。通过 APIVEL 获得 $0.20 免费额度，支持 Playground 在线测试与 API 直连。',
 							btnText: '立即免实名测试 GLM-5.3-Flash →',
 							utmCampaign: 'glm53_flash'
 						}
@@ -843,7 +843,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						zh: {
 							badge: '💡 免实名通道',
 							title: '想免实名测试 Zhipu AI / GLM 模型？',
-							desc: '通过 APIVALE 绕过复杂的实名墙与 +86 手机绑定。绑定 GitHub 即可获得 $0.20 免费额度 (首充加赠 50%)，支持在浏览器中即开即用进行测试！',
+							desc: '通过 APIVEL 绕过复杂的实名墙与 +86 手机绑定。绑定 GitHub 即可获得 $0.20 免费额度 (首充加赠 50%)，支持在浏览器中即开即用进行测试！',
 							btnText: '立即免登录体验 Playground →',
 							utmCampaign: 'zhipu_bypass'
 						}
@@ -877,7 +877,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						zh: {
 							badge: '🎨 原生 RGBA & 多图编辑',
 							title: '想免实名调用 Qwen-Image-2.1 图像接口？',
-							desc: '单模型整合文生图与局部编辑，原生输出透明 PNG。APIVALE 提供高并发生图 API，彻底告别本地爆显存，PayPal 充值即送 $0.20 体验额度。',
+							desc: '单模型整合文生图与局部编辑，原生输出透明 PNG。APIVEL 提供高并发生图 API，彻底告别本地爆显存，PayPal 充值即送 $0.20 体验额度。',
 							btnText: '立即开启免费测试 →',
 							utmCampaign: 'qwen_image'
 						}
@@ -911,7 +911,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						zh: {
 							badge: '🎙️ Omni 全模态通道',
 							title: '想免实名体验 Qwen3.8-Omni-Flash 语音视觉多模态？',
-							desc: '原生音视频全模态低延迟交互，免去繁琐实名审核。通过 APIVALE 一键登录获取 $0.20 体验金，支持控制台 Playground 与 API 调用。',
+							desc: '原生音视频全模态低延迟交互，免去繁琐实名审核。通过 APIVEL 一键登录获取 $0.20 体验金，支持控制台 Playground 与 API 调用。',
 							btnText: '立即体验 Omni-Flash →',
 							utmCampaign: 'qwen_omni'
 						}
@@ -945,7 +945,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						zh: {
 							badge: '⚡ 100万 超长上下文',
 							title: '想按量即用免实名调用 Qwen4-Max？',
-							desc: '2.4 万亿 MoE 架构搭配 328B N-gram 嵌入层。APIVALE 提供高可用 OpenAI/Anthropic 兼容网关，PayPal 即时充值，送 $0.20 免费试用金。',
+							desc: '2.4 万亿 MoE 架构搭配 328B N-gram 嵌入层。APIVEL 提供高可用 OpenAI/Anthropic 兼容网关，PayPal 即时充值，送 $0.20 免费试用金。',
 							btnText: '立即免实名测试 Qwen4-Max →',
 							utmCampaign: 'qwen4_max_access'
 						}
@@ -979,7 +979,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						zh: {
 							badge: '💡 免实名通道',
 							title: '想免实名测试阿里千问 Qwen 3.8 接口？',
-							desc: '免去国内手机号绑定与企业实名门槛。通过 APIVALE 获得 $0.20 体验金，支持 Playground 在线调试与 Claude Code / Cursor 直连。',
+							desc: '免去国内手机号绑定与企业实名门槛。通过 APIVEL 获得 $0.20 体验金，支持 Playground 在线调试与 Claude Code / Cursor 直连。',
 							btnText: '立即体验 Qwen 接口 →',
 							utmCampaign: 'qwen_bypass'
 						}
@@ -1013,7 +1013,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						zh: {
 							badge: '💡 免实名通道',
 							title: '想免实名测试 DeepSeek-V4 高并发接口？',
-							desc: '免去官方实名认证与高峰期限流阻碍。通过 APIVALE 一键登录即可获得 $0.20 体验金，支持控制台 Playground 与 API 调用。',
+							desc: '免去官方实名认证与高峰期限流阻碍。通过 APIVEL 一键登录即可获得 $0.20 体验金，支持控制台 Playground 与 API 调用。',
 							btnText: '立即体验 DeepSeek →',
 							utmCampaign: 'deepseek_bypass'
 						}
@@ -1047,7 +1047,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						zh: {
 							badge: '💡 免实名通道',
 							title: '想免实名测试腾讯混元大模型接口？',
-							desc: '免去复杂的云端企业实名流程。通过 APIVALE 一键登录即可获得 $0.20 体验金，直接在网页控制台在线调用与测试。',
+							desc: '免去复杂的云端企业实名流程。通过 APIVEL 一键登录即可获得 $0.20 体验金，直接在网页控制台在线调用与测试。',
 							btnText: '立即体验混元 →',
 							utmCampaign: 'hunyuan_bypass'
 						}
@@ -1115,7 +1115,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						zh: {
 							badge: '⚡ 稳定代理通道',
 							title: '需要稳定免封号的 Gemini 4 Pro / 3.7 接口？',
-							desc: '解决海外绑卡困难与 IP 频频风控问题。APIVALE 提供高可用 OpenAI 兼容端点，注册即送 $0.20 免费体验金。',
+							desc: '解决海外绑卡困难与 IP 频频风控问题。APIVEL 提供高可用 OpenAI 兼容端点，注册即送 $0.20 免费体验金。',
 							btnText: '立即测试 Gemini 接口 →',
 							utmCampaign: 'gemini_access'
 						}
@@ -1183,7 +1183,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						zh: {
 							badge: '⚡ 1M 上下文引擎',
 							title: '想免实名调用 Kimi K3.1 Pro 接口？',
-							desc: '2.8 万亿 MoE 架构，对齐 Claude Opus 5.5。APIVALE 提供高可用 OpenAI/Anthropic 兼容网关，PayPal 即时充值，送 $0.20 免费体验金。',
+							desc: '2.8 万亿 MoE 架构，对齐 Claude Opus 5.5。APIVEL 提供高可用 OpenAI/Anthropic 兼容网关，PayPal 即时充值，送 $0.20 免费体验金。',
 							btnText: '立即测试 Kimi 接口 →',
 							utmCampaign: 'kimi_access'
 						}
@@ -1194,7 +1194,7 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						en: {
 							badge: '💻 BYOK Savings',
 							title: 'Save on Cursor Composer Loops',
-							desc: 'Use your own API keys via APIVALE. Prevent throttling, pay-as-you-go, and get $0.20 free signup bonus.',
+							desc: 'Use your own API keys via APIVEL. Prevent throttling, pay-as-you-go, and get $0.20 free signup bonus.',
 							btnText: 'Get Cursor API Key',
 							utmCampaign: 'cursor_optimization'
 						},
@@ -1210,14 +1210,14 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						en: {
 							badge: '💻 Developer Channel',
 							title: 'Reduce Cursor API Costs by 95%',
-							desc: 'Switch Cursor base URL to APIVALE and use pay-as-you-go keys. Zero monthly fixed subscription, high concurrency, and free trial credit.',
+							desc: 'Switch Cursor base URL to APIVEL and use pay-as-you-go keys. Zero monthly fixed subscription, high concurrency, and free trial credit.',
 							btnText: 'Get Config & Key',
 							utmCampaign: 'cursor_optimization'
 						},
 						zh: {
 							badge: '💻 开发者提效',
 							title: '在 Cursor 中配置你自己的 API Key',
-							desc: '拒绝高额订阅，拒绝限流。使用 APIVALE 代理，支持 PayPal 全球充值，绑定 GitHub 免费体验 $0.20 起步额度。',
+							desc: '拒绝高额订阅，拒绝限流。使用 APIVEL 代理，支持 PayPal 全球充值，绑定 GitHub 免费体验 $0.20 起步额度。',
 							btnText: '立即配置 Cursor 代理 →',
 							utmCampaign: 'cursor_optimization'
 						}
@@ -1228,14 +1228,14 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						en: {
 							badge: '📊 Cost Optimization',
 							title: 'Route GPT-5.6 Smarter, Pay Less',
-							desc: 'Stop routing everything to Sol. Use APIVALE to dynamically switch between Luna, Terra, and Sol — plus Claude and DeepSeek — from a single API key.',
+							desc: 'Stop routing everything to Sol. Use APIVEL to dynamically switch between Luna, Terra, and Sol — plus Claude and DeepSeek — from a single API key.',
 							btnText: 'Try Smart Routing',
 							utmCampaign: 'gpt56_cost'
 						},
 						zh: {
 							badge: '📊 成本优化',
 							title: '动态路由 GPT-5.6，节省 67% 成本',
-							desc: '拒绝全量昂贵推理！通过 APIVALE 智能在 Luna、Terra、Sol 及 Claude 间无缝分流，GitHub 登录送 $0.20。',
+							desc: '拒绝全量昂贵推理！通过 APIVEL 智能在 Luna、Terra、Sol 及 Claude 间无缝分流，GitHub 登录送 $0.20。',
 							btnText: '一键体验智能路由 →',
 							utmCampaign: 'gpt56_cost'
 						}
@@ -1244,14 +1244,14 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 						en: {
 							badge: '📊 Cost Optimization',
 							title: 'Cut Your GPT-5.6 Bill by 8x',
-							desc: 'Route simple tasks to Luna ($1/M), keep complex reasoning on Sol ($5/M). One APIVALE key, 10+ models, real-time cost tracking. Get $0.20 free to start.',
+							desc: 'Route simple tasks to Luna ($1/M), keep complex reasoning on Sol ($5/M). One APIVEL key, 10+ models, real-time cost tracking. Get $0.20 free to start.',
 							btnText: 'Start Saving Costs',
 							utmCampaign: 'gpt56_cost'
 						},
 						zh: {
 							badge: '📊 智能调度通道',
 							title: '如何将 GPT-5.6 API 成本降低 8 倍？',
-							desc: '轻量任务走 Luna，深度推理走 Sol。单一 APIVALE 密钥聚合 10+ 款主流模型，新用户注册即享 $0.20 免费测试金。',
+							desc: '轻量任务走 Luna，深度推理走 Sol。单一 APIVEL 密钥聚合 10+ 款主流模型，新用户注册即享 $0.20 免费测试金。',
 							btnText: '立即开始降本增效 →',
 							utmCampaign: 'gpt56_cost'
 						}

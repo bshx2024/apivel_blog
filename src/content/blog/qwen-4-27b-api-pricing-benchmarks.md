@@ -33,7 +33,7 @@ keyTakeaways:
   </p>
 </div>
 
-Engineers searching for **Qwen 4 27B** pricing, context limits, and OpenAI SDK integration are planning how Alibaba's upcoming 27B open-weights tier fits into production coding stacks, multi-file IDE agents, and continuous integration pipelines. Rather than repeating launch-timeline rumors covered in our [Qwen 4 Release Date & Roadmap Guide](/blog/qwen-4-release-date-api-roadmap/), this technical breakdown focuses on **per-million-token pricing anchors, context architecture, head-to-head comparisons against Qwen 3.8 Max, and drop-in Python SDK routing**.
+Engineers searching for **Qwen 4 27B** pricing, context limits, and OpenAI SDK integration are planning how Alibaba's upcoming 27B open-weights tier fits into production coding stacks, multi-file IDE agents, and continuous integration pipelines. Rather than repeating launch-timeline rumors covered in our [Qwen 4 Release Date & Roadmap Guide](/blog/qwen-4-release-date-api-roadmap/) or speed-tier specs in our [Qwen 4 Flash Pricing Guide](/blog/qwen-4-flash-api-pricing-benchmarks/), this technical breakdown focuses on **per-million-token pricing anchors, context architecture, head-to-head comparisons against Qwen 3.8 Max, and drop-in Python SDK routing**.
 
 ```mermaid
 flowchart TD

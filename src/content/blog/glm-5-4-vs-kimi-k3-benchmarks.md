@@ -1,13 +1,13 @@
 ---
 title: "GLM 5.4 vs Kimi K3: Loop Architecture, Benchmarks & API Pricing"
-metaTitle: "GLM 5.4 vs Kimi K3: Benchmarks & API Pricing | APIVALE"
-description: "Compare GLM 5.4 vs Kimi K3 AI models: Loop Transformer vs 2.8T MoE, King Bench coding scores, open weights, API pricing, and two-tier routing on APIVALE."
+metaTitle: "GLM 5.4 vs Kimi K3: Benchmarks & API Pricing | APIVEL"
+description: "Compare GLM 5.4 vs Kimi K3 AI models: Loop Transformer vs 2.8T MoE, King Bench coding scores, open weights, API pricing, and two-tier routing on APIVEL."
 date: "2026-11-25T02:30:00Z"
 author: "Alex Rivera"
-authorTitle: "Lead AI Systems Architect, APIVALE"
-authorBio: "Lead AI Systems Architect at APIVALE."
+authorTitle: "Lead AI Systems Architect, APIVEL"
+authorBio: "Lead AI Systems Architect at APIVEL."
 image: "/blog/og-cover.png"
-tags: ["GLM 5.4 vs Kimi K3", "APIVALE"]
+tags: ["GLM 5.4 vs Kimi K3", "APIVEL"]
 keyTakeaways:
   - label: "Gateway"
     value: "https://apivel.com/v1"
@@ -28,7 +28,7 @@ keyTakeaways:
     <span>Technical Summary: GLM 5.4 vs Kimi K3 AI Models</span>
   </div>
   <p class="text-base text-gray-200 leading-relaxed m-0">
-    Comparing <strong>GLM 5.4 vs Kimi K3</strong> pits Zhipu AI's recurrent <strong>Loop Transformer</strong> against Moonshot AI's 2.8-trillion-parameter sparse MoE model. Released late November 2026, Zhipu's 750B checkpoint cycles a 28-layer block twice per pass, scoring 33.2/60 on King Bench 4 (vs 32.2/60) at an effective ~$0.80/$2.40 Coding Plan rate—though weights remain plan-gated and prone to 60–90s thinking stalls. Moonshot's K3.1 Pro ships public MXFP4 weights on Hugging Face, native video input, and 65.7% Terminal-Bench 4.0 precision at $2.00/$10.00. Routing both through APIVALE's two-tier gateway—offloading 85% of routine diffs to workhorse endpoints—eliminates +86 phone locks and cuts token spend up to 86% via instant PayPal checkout.
+    Comparing <strong>GLM 5.4 vs Kimi K3</strong> pits Zhipu AI's recurrent <strong>Loop Transformer</strong> against Moonshot AI's 2.8-trillion-parameter sparse MoE model. Released late November 2026, Zhipu's 750B checkpoint cycles a 28-layer block twice per pass, scoring 33.2/60 on King Bench 4 (vs 32.2/60) at an effective ~$0.80/$2.40 Coding Plan rate—though weights remain plan-gated and prone to 60–90s thinking stalls. Moonshot's K3.1 Pro ships public MXFP4 weights on Hugging Face, native video input, and 65.7% Terminal-Bench 4.0 precision at $2.00/$10.00. Routing both through APIVEL's two-tier gateway—offloading 85% of routine diffs to workhorse endpoints—eliminates +86 phone locks and cuts token spend up to 86% via instant PayPal checkout.
   </p>
 </div>
 
@@ -38,7 +38,7 @@ Deployed November 23, 2026, Zhipu's flagship prioritizes generalized coding and 
 
 ```mermaid
 flowchart TD
-    Agent["Claude Code / Cursor"] --> Router{"APIVALE Router"}
+    Agent["Claude Code / Cursor"] --> Router{"APIVEL Router"}
     Router -->|"85% Diffs"| Workhorse["Workhorse ($0.20/M+)"]
     Router -->|"15% Debug"| GLM["Loop Transformer"]
     Router -->|"1M Video"| Kimi["2.8T MoE"]
@@ -97,9 +97,9 @@ Developer telemetry on `r/LocalLLaMA` and `r/ClaudeCode` surfaces real productio
 
 Recurrent loops demand client timeouts above 75 seconds, while Moonshot's sparse MoE benefits from prompt caching ($0.20–$0.50 per million cached input) and strict `max_tokens` caps.
 
-## Global API Access & Billing: OpenRouter vs APIVALE
+## Global API Access & Billing: OpenRouter vs APIVEL
 
-Mainland portals create immediate onboarding friction: Zhipu Coding Plans require a `+86` phone number and routinely decline foreign cards, while OpenRouter adds regional card blocks and variable markups. APIVALE unifies both engines behind one OpenAI/Anthropic gateway (`apivel.com/v1`) with **PayPal Instant Checkout**, global Visa/MasterCard/Amex, Alipay, **0% FX fees**, zero KYC, and a **$0.20 free trial**.
+Mainland portals create immediate onboarding friction: Zhipu Coding Plans require a `+86` phone number and routinely decline foreign cards, while OpenRouter adds regional card blocks and variable markups. APIVEL unifies both engines behind one OpenAI/Anthropic gateway (`apivel.com/v1`) with **PayPal Instant Checkout**, global Visa/MasterCard/Amex, Alipay, **0% FX fees**, zero KYC, and a **$0.20 free trial**.
 
 ## Interactive GLM 5.4 vs Kimi K3 Cost Simulator
 
@@ -204,7 +204,7 @@ import os, httpx
 from openai import OpenAI
 
 client = OpenAI(
-    api_key=os.environ.get("APIVALE_API_KEY"),
+    api_key=os.environ.get("APIVEL_API_KEY"),
     base_url="https://apivel.com/v1",
 )
 
@@ -247,26 +247,26 @@ Yes. Zhipu's Coding Plans deliver an effective ~$0.80 input and ~$2.40 output pe
 
 ### How Do I Access GLM 5.4 and Kimi K3 API Without a Chinese Phone Number?
 
-Global engineers bypass `+86` SMS verification and card declines via APIVALE's unified gateway (`apivel.com/v1`), supporting OpenAI/Anthropic SDKs, **PayPal Instant Checkout**, global cards, Alipay, zero KYC, and a **$0.20 free trial**.
+Global engineers bypass `+86` SMS verification and card declines via APIVEL's unified gateway (`apivel.com/v1`), supporting OpenAI/Anthropic SDKs, **PayPal Instant Checkout**, global cards, Alipay, zero KYC, and a **$0.20 free trial**.
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "GLM 5.4 vs Kimi K3: Loop Architecture, Benchmarks & API Pricing",
-  "description": "Compare GLM 5.4 vs Kimi K3 AI models: Loop Transformer vs 2.8T MoE, King Bench coding scores, open weights, API pricing, and two-tier routing on APIVALE.",
+  "description": "Compare GLM 5.4 vs Kimi K3 AI models: Loop Transformer vs 2.8T MoE, King Bench coding scores, open weights, API pricing, and two-tier routing on APIVEL.",
   "author": {
     "@type": "Person",
     "name": "Alex Rivera",
     "jobTitle": "Lead AI Systems Architect",
     "worksFor": {
       "@type": "Organization",
-      "name": "APIVALE"
+      "name": "APIVEL"
     }
   },
   "publisher": {
     "@type": "Organization",
-    "name": "APIVALE",
+    "name": "APIVEL",
     "url": "https://apivel.com"
   },
   "datePublished": "2026-11-25",
@@ -308,7 +308,7 @@ Global engineers bypass `+86` SMS verification and card declines via APIVALE's u
       "name": "How Do I Access GLM 5.4 and Kimi K3 API Without a Chinese Phone Number?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Developers bypass mainland +86 SMS verification and card declines using APIVALE's OpenAI- and Anthropic-compatible gateway (https://apivel.com/v1) with PayPal Instant Checkout, global credit cards, zero KYC, and a $0.20 free signup trial."
+        "text": "Developers bypass mainland +86 SMS verification and card declines using APIVEL's OpenAI- and Anthropic-compatible gateway (https://apivel.com/v1) with PayPal Instant Checkout, global credit cards, zero KYC, and a $0.20 free signup trial."
       }
     }
   ]

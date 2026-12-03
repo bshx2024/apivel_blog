@@ -1,12 +1,12 @@
 ---
 title: "Gemini 4 Carbon API: Price, Benchmarks & Access Guide"
-metaTitle: "Gemini 4 Carbon API: Price, Benchmarks & Access | APIVALE"
-description: "Get Gemini 4 Carbon API access: verified reasoning benchmarks, official $4/$20 token pricing vs Opus 5.5, and instant setup with $0.20 free credit on APIVALE."
+metaTitle: "Gemini 4 Carbon API: Price, Benchmarks & Access | APIVEL"
+description: "Get Gemini 4 Carbon API access: verified reasoning benchmarks, official $4/$20 token pricing vs Opus 5.5, and instant setup with $0.20 free credit on APIVEL."
 date: "2026-10-29"
 author: "Alex Rivera"
-authorTitle: "Senior AI Infrastructure Engineer, APIVALE"
-authorBio: "Alex Rivera is a Senior AI Infrastructure Engineer at APIVALE specializing in high-throughput LLM gateway routing, model cost optimization, and developer toolchain performance."
-tags: ["Gemini 4 Carbon", "Gemini 4 Argon", "Google DeepMind", "API Pricing", "Benchmarks", "Opus 5.5", "Reddit", "Reasoning Tokens", "APIVALE", "PayPal", "Qwen 3.8 Max", "DeepSeek V4"]
+authorTitle: "Senior AI Infrastructure Engineer, APIVEL"
+authorBio: "Alex Rivera is a Senior AI Infrastructure Engineer at APIVEL specializing in high-throughput LLM gateway routing, model cost optimization, and developer toolchain performance."
+tags: ["Gemini 4 Carbon", "Gemini 4 Argon", "Google DeepMind", "API Pricing", "Benchmarks", "Opus 5.5", "Reddit", "Reasoning Tokens", "APIVEL", "PayPal", "Qwen 3.8 Max", "DeepSeek V4"]
 image: "/blog/og-cover.png"
 lang: "en"
 keyTakeaways:
@@ -32,7 +32,7 @@ While Carbon leads the Artificial Analysis v5.0 index, developers face immediate
 
 ```mermaid
 graph TD
-    A["Developer Agent<br/>(Cursor / Claude Code / Windsurf)"] -->|"OpenAI / Anthropic Base URL"| B["APIVALE Unified Gateway<br/>https://apivel.com/v1"]
+    A["Developer Agent<br/>(Cursor / Claude Code / Windsurf)"] -->|"OpenAI / Anthropic Base URL"| B["APIVEL Unified Gateway<br/>https://apivel.com/v1"]
     B -->|"Heavy Architecture Tasks ($4.00 / $20.00)"| C["Gemini 4 Carbon (1M Context)"]
     B -->|"Sub-Agent Coding & Linting ($0.48 / 1M)"| D["Qwen 3.8 Max / DeepSeek V4"]
     B -->|"High-Throughput Fast Passes ($0.10 / 1M)"| E["MiniMax M3.1 Flash"]
@@ -99,7 +99,7 @@ The table below contrasts Carbon against Anthropic's flagship and top high-effic
 | Model ID | Input / 1M | Output / 1M | Thinking Token Billing | Context Window | Native Protocol | PayPal & Zero-KYC | Best For |
 | :--- | :--- | :--- | :--- | :--- | :--- | :---: | :--- |
 | **Gemini 4 Carbon** | $2.00 ($4.00) | $10.00 ($20.00) | Full Output Rate | 1,000,000 | Google REST / Vertex | No (GCP Only) | Cyberdefense & Formal Logic |
-| [Claude Opus 5.5](/blog/claude-opus-5-5-price-limits-claude-code/) | $4.00 | $20.00 | Billed Output | 200,000 | Anthropic Messages | Via APIVALE Gateway | Complex Monorepo Refactoring |
+| [Claude Opus 5.5](/blog/claude-opus-5-5-price-limits-claude-code/) | $4.00 | $20.00 | Billed Output | 200,000 | Anthropic Messages | Via APIVEL Gateway | Complex Monorepo Refactoring |
 | [Qwen 3.8 Max](/blog/qwen-4-release-date-api-roadmap/) | **$0.48** | **$0.80** | Optimized Output | 128,000 | OpenAI / Anthropic | **Yes (Instant)** | **High-Throughput Autonomous Agents** |
 | [DeepSeek V4](/blog/deepseek-v4-1-flash-1017-api-setup/) | **$0.14** | **$0.28** | Unmetered CoT | 128,000 | OpenAI / Anthropic | **Yes (Instant)** | **Budget Multi-Turn Loop Workhorse** |
 | [MiniMax M3.1 Flash](/blog/minimax-m3-flash-api-setup-benchmark/)| **$0.10** | **$0.10** | Linear | 1,000,000 | OpenAI Compatible | **Yes (Instant)** | **Massive Document & Log Parsing** |
@@ -135,10 +135,10 @@ Rather than routing every lightweight task through a $20.00/1M model, teams depl
 
 ### Claude Code & Cursor Failover Configuration
 
-Through APIVALE's unified endpoint, configure standard CLI clients to access both frontier models and budget workhorses via zero-KYC PayPal billing:
+Through APIVEL's unified endpoint, configure standard CLI clients to access both frontier models and budget workhorses via zero-KYC PayPal billing:
 
 ```bash
-# 1. Export unified APIVALE endpoint (Anthropic protocol compatible)
+# 1. Export unified APIVEL endpoint (Anthropic protocol compatible)
 export ANTHROPIC_BASE_URL="https://apivel.com/v1"
 export ANTHROPIC_API_KEY="sk-apivale-prod-live-checkout"
 
@@ -208,7 +208,7 @@ Calculate expected savings by comparing full Carbon invocation costs against a t
 
   <div class="mt-4 flex justify-end">
     <a rel="nofollow" href="https://apivel.com/sign-up?redirect=%2Fdashboard%3Fquickstart%3Dtrue&from_blog=gemini-4-carbon-price-benchmarks-api" class="inline-flex items-center gap-1 text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
-      Deploy Tiered Routing on APIVALE with PayPal &rarr;
+      Deploy Tiered Routing on APIVEL with PayPal &rarr;
     </a>
   </div>
 </div>
@@ -265,7 +265,7 @@ Access is initially gated under Google's Fairwind cybersecurity program. Direct 
 **Qwen 3.8 Max ($0.48 / $0.80)** and **DeepSeek V4 ($0.14 / $0.28)** slash costs by 85%–95% while supporting native OpenAI and Anthropic endpoint configurations.
 
 ### Can I pay for Gemini 4 Carbon alternatives with PayPal?
-Google Cloud rejects standard PayPal checkouts. On **APIVALE**, top up account balances via **PayPal Instant Checkout**, global credit cards, and Alipay with zero KYC barriers.
+Google Cloud rejects standard PayPal checkouts. On **APIVEL**, top up account balances via **PayPal Instant Checkout**, global credit cards, and Alipay with zero KYC barriers.
 
 ---
 

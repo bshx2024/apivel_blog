@@ -1,12 +1,12 @@
 ---
 title: "Kimi K3.1 Pro Pricing, Benchmarks & API Access Guide"
-metaTitle: "Kimi K3.1 Pro Pricing, Benchmarks & API Access | APIVALE"
+metaTitle: "Kimi K3.1 Pro Pricing, Benchmarks & API Access | APIVEL"
 description: "Complete Kimi K3.1 Pro review: pricing ($2/$10), Artificial Analysis benchmarks, Reddit feedback, and instant API access via PayPal with zero KYC."
 date: "2026-10-24"
 author: "Kenji Tanaka"
-authorTitle: "AI Developer Relations Engineer, APIVALE"
-authorBio: "Kenji Tanaka is an AI Developer Relations Engineer at APIVALE specializing in autonomous coding agents, multi-agent terminal workflows, and cross-border API routing."
-tags: ["Kimi K3.1 Pro", "Kimi K3", "Moonshot AI", "API Pricing", "Benchmarks", "Terminal-Bench", "Reddit", "Claude Code", "Cursor", "APIVALE", "PayPal"]
+authorTitle: "AI Developer Relations Engineer, APIVEL"
+authorBio: "Kenji Tanaka is an AI Developer Relations Engineer at APIVEL specializing in autonomous coding agents, multi-agent terminal workflows, and cross-border API routing."
+tags: ["Kimi K3.1 Pro", "Kimi K3", "Moonshot AI", "API Pricing", "Benchmarks", "Terminal-Bench", "Reddit", "Claude Code", "Cursor", "APIVEL", "PayPal"]
 image: "/blog/og-cover.png"
 lang: "en"
 keyTakeaways:
@@ -26,7 +26,7 @@ keyTakeaways:
     <li><strong>2.8T MoE Backbone:</strong> Kimi K3.1 Pro deploys a 2.8T MoE architecture (~104B active) with a native 1,000,000-token window.</li>
     <li><strong>Near-Opus Precision:</strong> Scores <strong>65.7% on Terminal-Bench 4.0</strong>, challenging closed frontier models and beating GPT-6 Astra (58.2%).</li>
     <li><strong>Commercial Token Rates:</strong> Priced at <strong>$2.00/1M input</strong> and <strong>$10.00/1M output</strong>, with a low-latency Highspeed variant ($20.00/1M output).</li>
-    <li><strong>Global Zero-KYC Access:</strong> Bypass mainland +86 phone and card checks via <a rel="nofollow" href="https://apivel.com/sign-up?redirect=%2Fdashboard%3Fquickstart%3Dtrue&from_blog=kimi-k3-1-pro-pricing-benchmarks-api-access" class="text-emerald-400 hover:underline font-semibold">APIVALE with instant PayPal billing and a $0.20 free trial</a>.</li>
+    <li><strong>Global Zero-KYC Access:</strong> Bypass mainland +86 phone and card checks via <a rel="nofollow" href="https://apivel.com/sign-up?redirect=%2Fdashboard%3Fquickstart%3Dtrue&from_blog=kimi-k3-1-pro-pricing-benchmarks-api-access" class="text-emerald-400 hover:underline font-semibold">APIVEL with instant PayPal billing and a $0.20 free trial</a>.</li>
   </ul>
 </div>
 
@@ -42,7 +42,7 @@ Although open weights are slated for **November 4, 2026**, self-hosting a 2.8T M
 
 ```mermaid
 graph TD
-    A["Developer Environment<br/>(Claude Code / Cursor / Windsurf)"] -->|"OPENAI_BASE_URL or<br/>ANTHROPIC_BASE_URL"| B["APIVALE Unified Gateway<br/>https://apivel.com/v1"]
+    A["Developer Environment<br/>(Claude Code / Cursor / Windsurf)"] -->|"OPENAI_BASE_URL or<br/>ANTHROPIC_BASE_URL"| B["APIVEL Unified Gateway<br/>https://apivel.com/v1"]
     B -->|"1M Context · KDA Linear Attention"| C["Kimi K3.1 Pro ($2.00 / $10.00)"]
     B -->|"Highspeed 2-3× Throughput"| D["K3.1 Pro Highspeed ($20.00)"]
     B -->|"Failover Routing"| E["Claude Opus 5.5 ($4.00 / $20.00)"]
@@ -88,7 +88,7 @@ Commercial pricing competes directly with frontier developer tiers:
 
 With a 1M window, coding tools resend file trees and AST diffs. A 15-turn task with 40k tokens context generates ~600k input tokens ($1.20) and 15k output tokens ($0.15).
 
-**APIVALE Cost-Optimization Strategy:**
+**APIVEL Cost-Optimization Strategy:**
 * **$0.20 Instant Sandbox Credit:** Test prompts upon registration with zero KYC or credit card required.
 * **+50% First Deposit Bonus:** Deposit $29 to receive $43.50 in compute (or deposit $5 to receive $7.50).
 * **$29 Developer Special Pack:** 40,000,000 non-expiring tokens (56% discount) via PayPal Instant Checkout.
@@ -114,7 +114,7 @@ Developer discussions highlight key operational considerations:
 
 ### Production Edge Cases & Mitigation Strategies
 
-* **5-Hour Rolling Limits (429):** APIVALE load-balances requests across enterprise capacity pools to prevent agent loop freezes.
+* **5-Hour Rolling Limits (429):** APIVEL load-balances requests across enterprise capacity pools to prevent agent loop freezes.
 * **Long-Context Timeouts (504):** Built-in heartbeat pulses maintain connection stability during complex inter-token reasoning.
 * **Mainland KYC & +86 Phone Barriers:** Global billing accepts PayPal and credit cards with zero domestic identity verification.
 
@@ -122,7 +122,7 @@ Developer discussions highlight key operational considerations:
 
 ## 5. Instant API Access: 5-Minute Setup for Claude Code & Cursor
 
-Developers access endpoints without mainland Chinese credentials via APIVALE's unified protocol layer.
+Developers access endpoints without mainland Chinese credentials via APIVEL's unified protocol layer.
 
 ### Resilient Python Integration (with Exponential Backoff)
 
@@ -130,12 +130,12 @@ Developers access endpoints without mainland Chinese credentials via APIVALE's u
 import os, time, requests
 from typing import Optional
 
-APIVALE_BASE_URL = "https://apivel.com/v1"
-APIVALE_API_KEY = os.getenv("APIVALE_API_KEY", "sk-apivel-your-api-key")
+APIVEL_BASE_URL = "https://apivel.com/v1"
+APIVEL_API_KEY = os.getenv("APIVEL_API_KEY", "sk-apivel-your-api-key")
 
 def query_k31_pro(prompt: str, max_retries: int = 3) -> Optional[str]:
-    url = f"{APIVALE_BASE_URL}/chat/completions"
-    headers = {"Authorization": f"Bearer {APIVALE_API_KEY}", "Content-Type": "application/json"}
+    url = f"{APIVEL_BASE_URL}/chat/completions"
+    headers = {"Authorization": f"Bearer {APIVEL_API_KEY}", "Content-Type": "application/json"}
     payload = {"model": "infer/kimi-k3.1-pro", "messages": [{"role": "user", "content": prompt}], "temperature": 0.2}
     for attempt in range(1, max_retries + 1):
         try:
@@ -155,7 +155,7 @@ if __name__ == "__main__":
 ### Configuring Claude Code CLI
 
 ```bash
-# Export APIVALE Anthropic gateway and API Key
+# Export APIVEL Anthropic gateway and API Key
 export ANTHROPIC_BASE_URL="https://apivel.com/anthropic"
 export ANTHROPIC_API_KEY="sk-apivel-your-api-key"
 export CLAUDE_CODE_MODEL="infer/kimi-k3.1-pro"
@@ -167,7 +167,7 @@ claude
 
 In Cursor or Windsurf (**Settings $\rightarrow$ Models**):
 1. Enable **Override OpenAI Base URL**: `https://apivel.com/v1`
-2. Enter your APIVALE key in the API Key field.
+2. Enter your APIVEL key in the API Key field.
 3. In Model List, add: `infer/kimi-k3.1-pro` (or `infer/kimi-k3.1-pro-highspeed`).
 
 ---
@@ -181,7 +181,7 @@ Standard endpoints cost **$2.00/1M input** and **$10.00/1M output** ($0.50/1M ca
 Weights drop on **November 4, 2026**. However, self-hosting requires >1.4TB VRAM, making hosted cloud API routing the practical choice for most teams.
 
 ### How do international developers sign up without a Chinese phone number?
-Global developers access endpoints via **APIVALE's unified gateway** (`https://apivel.com/v1`) using instant PayPal checkout, major cards, and a $0.20 free signup trial with zero KYC.
+Global developers access endpoints via **APIVEL's unified gateway** (`https://apivel.com/v1`) using instant PayPal checkout, major cards, and a $0.20 free signup trial with zero KYC.
 
 ---
 
@@ -230,7 +230,7 @@ Global developers access endpoints via **APIVALE's unified gateway** (`https://a
       "name": "How do international developers sign up without a Chinese phone number?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Global developers can bypass domestic Chinese +86 phone requirements by routing through APIVALE (https://apivel.com/v1), which accepts PayPal and international cards with zero KYC verification and provides a $0.20 free signup trial."
+        "text": "Global developers can bypass domestic Chinese +86 phone requirements by routing through APIVEL (https://apivel.com/v1), which accepts PayPal and international cards with zero KYC verification and provides a $0.20 free signup trial."
       }
     }
   ]

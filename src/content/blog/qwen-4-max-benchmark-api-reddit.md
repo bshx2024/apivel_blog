@@ -1,12 +1,12 @@
 ---
 title: "Qwen 4 Max (Qwen4-Max) Benchmark, 27B Release & API Access Guide"
-metaTitle: "Qwen 4 Max (Qwen4-Max) Benchmark & API: 27B Guide | APIVALE"
+metaTitle: "Qwen 4 Max (Qwen4-Max) Benchmark & API: 27B Guide | APIVEL"
 description: "Full Qwen 4 Max (Qwen4-Max) benchmark analysis across Terminal-Bench 4.0, MoE specs, Qwen 4 27B release date on HuggingFace, and pay-as-you-go API access."
 date: "2026-11-16"
 author: "Alex Rivera"
-authorTitle: "Principal Distributed Systems Engineer, APIVALE"
+authorTitle: "Principal Distributed Systems Engineer, APIVEL"
 authorBio: "Alex Rivera specializes in distributed consensus, massive MoE model routing, and latency optimization across frontier Chinese and Western foundation models."
-tags: ["Qwen 4 Max", "Qwen4-Max", "Qwen 4 Benchmark", "Qwen 4 27B", "Qwen 4 Release Date", "Qwen 4 Flash", "DashScope", "Cursor", "Claude Code", "APIVALE", "PayPal"]
+tags: ["Qwen 4 Max", "Qwen4-Max", "Qwen 4 Benchmark", "Qwen 4 27B", "Qwen 4 Release Date", "Qwen 4 Flash", "DashScope", "Cursor", "Claude Code", "APIVEL", "PayPal"]
 image: "/blog/og-cover.png"
 lang: "en"
 keyTakeaways:
@@ -23,7 +23,7 @@ keyTakeaways:
 <div class="my-6 border-l-4 border-indigo-500 bg-gray-900 rounded-r-lg p-5">
   <span class="text-xs font-bold uppercase tracking-wider text-indigo-400">Definition & Key Takeaways</span>
   <div class="mt-1 text-md font-semibold text-white">Qwen 4 Max (Qwen4-Max) Frontier MoE & API Access</div>
-  <p class="mt-2 text-sm text-gray-300"><strong>Qwen 4 Max</strong> (stylized as <strong>Qwen4-Max</strong>) is Alibaba's flagship multimodal MoE model featuring 2.4-trillion parameters (71B active), 1M context, and 393k output quotas. Connect Cursor and Claude Code to Qwen 4 Max via <a rel="nofollow" href="https://apivel.com/?from_blog=qwen-4-max-benchmark-api-reddit" class="text-indigo-400 hover:underline font-semibold">APIVALE</a> with zero-KYC pay-as-you-go access.</p>
+  <p class="mt-2 text-sm text-gray-300"><strong>Qwen 4 Max</strong> (stylized as <strong>Qwen4-Max</strong>) is Alibaba's flagship multimodal MoE model featuring 2.4-trillion parameters (71B active), 1M context, and 393k output quotas. Connect Cursor and Claude Code to Qwen 4 Max via <a rel="nofollow" href="https://apivel.com/?from_blog=qwen-4-max-benchmark-api-reddit" class="text-indigo-400 hover:underline font-semibold">APIVEL</a> with zero-KYC pay-as-you-go access.</p>
   <ul class="mt-3 space-y-1 list-disc list-inside text-xs text-gray-300">
     <li><strong>Terminal-Bench 4.0:</strong> 48.5% score with 48.2% lower token consumption versus Qwen 3.8 Max.</li>
     <li><strong>Open-Weights Roadmap:</strong> <code>Qwen 4 27B</code> & <code>Qwen 4 Flash</code> launch post-preview.</li>
@@ -115,8 +115,8 @@ Alibaba Cloud restricts official Qwen 4 Max access to subscription-based Token P
 2. **Strict Identity Verification (KYC):** Account activation demands regional ID and Chinese phone verification.
 3. **Usage Restrictions:** Official terms restrict Token Plan keys to interactive IDEs, barring background automated pipelines.
 
-### The APIVALE Solution: Zero-KYC Global Pay-as-You-Go Gateway
-**APIVALE** provides direct proxy routing to Qwen 4 Max (Qwen4-Max) endpoints:
+### The APIVEL Solution: Zero-KYC Global Pay-as-You-Go Gateway
+**APIVEL** provides direct proxy routing to Qwen 4 Max (Qwen4-Max) endpoints:
 
 * **True Pay-as-You-Go:** Pay strictly for tokens consumed ($1.50/M input, $4.50/M output) with zero subscriptions.
 * **Frictionless Payment:** Instant PayPal checkout and global card support with 0% foreign transaction fees.
@@ -156,7 +156,7 @@ Estimate your monthly spend and compute the optimal `max_tokens` allocation to p
 
   <div class="mt-6 grid grid-cols-2 gap-4 rounded-lg bg-gray-800/60 p-4 sm:grid-cols-4">
     <div>
-      <div class="text-xs text-gray-400">APIVALE Cost</div>
+      <div class="text-xs text-gray-400">APIVEL Cost</div>
       <div id="stat-calc-cost" class="text-lg font-bold text-emerald-400">$37.50</div>
     </div>
     <div>
@@ -252,7 +252,7 @@ import openai
 
 client = openai.OpenAI(
     base_url="https://apivel.com/v1",
-    api_key=os.environ.get("APIVALE_API_KEY", "sk-apivel-live-key")
+    api_key=os.environ.get("APIVEL_API_KEY", "sk-apivel-live-key")
 )
 
 def execute_agentic_task(prompt: str) -> str:
@@ -289,7 +289,7 @@ Alibaba has scheduled the release of open weights for Qwen 4 27B and Qwen 4 Flas
 Qwen 4 Max shares `max_tokens` between reasoning and code generation. Production tools should allocate `max_tokens: 32768`.
 
 ### Can international developers access Qwen 4 Max without Chinese phone verification?
-Yes. Developers can bypass mainland KYC and Token Plan locks via APIVALE (`https://apivel.com/v1`) using pay-as-you-go billing and instant PayPal checkout.
+Yes. Developers can bypass mainland KYC and Token Plan locks via APIVEL (`https://apivel.com/v1`) using pay-as-you-go billing and instant PayPal checkout.
 
 ---
 
@@ -343,7 +343,7 @@ Yes. Developers can bypass mainland KYC and Token Plan locks via APIVALE (`https
       },
       "publisher": {
         "@type": "Organization",
-        "name": "APIVALE",
+        "name": "APIVEL",
         "url": "https://apivel.com",
         "logo": {
           "@type": "ImageObject",
@@ -389,7 +389,7 @@ Yes. Developers can bypass mainland KYC and Token Plan locks via APIVALE (`https
           "name": "Can international developers access Qwen 4 Max without Chinese phone verification?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Developers can bypass mainland KYC and Token Plan subscription lock-in via APIVALE's global API gateway at https://apivel.com/v1, utilizing pay-as-you-go billing with instant PayPal checkout."
+            "text": "Yes. Developers can bypass mainland KYC and Token Plan subscription lock-in via APIVEL's global API gateway at https://apivel.com/v1, utilizing pay-as-you-go billing with instant PayPal checkout."
           }
         }
       ]
