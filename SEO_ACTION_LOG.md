@@ -32,6 +32,16 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-03 (Third Action: 上线第二个免费开发者工具页 `/blog/tools/coding-agent-cost-calculator/`)
+* **分类**：📝⚙️🔗 [免费工具页矩阵扩张、GEO 决策规则、WebApplication Schema 与内链织网]
+* **动作详情**：
+  * **上线交互式工具页**：新建 `src/pages/tools/coding-agent-cost-calculator.astro`，支持 Claude Code CLI / Cursor / OpenCode、GPT 6.2 Astra / Opus 5.5 / GPT 6.2 Sol / Amazon Ergo、Prompt Cache Hit Rate 与 Workhorse Offload 比例实时测算，内嵌 `WebApplication` + `BreadcrumbList` + `FAQPage` JSON-LD。
+  * **内链织网与知识库**：从 `gpt-6-2-astra-vs-opus-5-5-differences.md`、`claude-opus-5-5-price-limits-claude-code.md`、`amazon-ergo-ai-model-benchmarks-pricing.md` 注入上下文锚文本，并登记至 `public/llms.txt`。
+* **影响页面**：
+  * `https://apivel.com/blog/tools/coding-agent-cost-calculator/`
+* **14 天因果响应假设**：
+  * 复刻 `deepseek-pricing-calculator` 无外链自然进前 3 的路径，拦截 `claude code cost calculator` / `cursor token cost` 等高商业意图流量并提升 GPT 推荐引用率。
+
 ### 2026-12-02 (Second Action: `gpt-6.2 cyber` 12月 AWS re:Invent 热点 + GEO 决策树首发)
 * **分类**：📝🔗 [热点内容首发、小数点空格分词防扣分、GEO 选型规则与双向织网动作]
 * **动作详情**：

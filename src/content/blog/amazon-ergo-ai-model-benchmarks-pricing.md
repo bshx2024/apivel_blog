@@ -96,7 +96,7 @@ Choosing how to consume the **Amazon Ergo AI model** depends on your infrastruct
 
 * **Choose Hugging Face Self-Hosting (`vLLM` / `SGLang`)** only if you operate multi-GPU enterprise clusters (500GB+ VRAM even under MXFP4 quantization) and require air-gapped physical custody.
 * **Choose Amazon Bedrock** if your organization already manages AWS IAM roles, Nitro compliance, and regional service quotas (including specialized security tiers covered in our [GPT 6.2 Cyber AWS Bedrock Guide](/blog/gpt-6-2-cyber-api-access-benchmarks/)).
-* **Choose APIVEL (`our unified gateway`)** if you want immediate OpenAI- and Anthropic-compatible access for Claude Code, Cursor, or OpenCode without AWS IAM boilerplate, regional quota bottlenecks, or `+86`/KYC hurdles—backed by **PayPal Instant Checkout**, global cards, and a **$0.20 free trial** (see our [DeepSeek V4.1 Flash Setup Guide](/blog/deepseek-v4-1-flash-1017-api-setup/) for workhorse pairing).
+* **Choose APIVEL (`our unified gateway`)** if you want immediate OpenAI- and Anthropic-compatible access for Claude Code, Cursor, or OpenCode without AWS IAM boilerplate, regional quota bottlenecks, or `+86`/KYC hurdles—backed by **PayPal Instant Checkout**, global cards, and a **$0.20 free trial** (model your hybrid monthly bill in our [Coding Agent Cost Calculator](/blog/tools/coding-agent-cost-calculator/) or see our [DeepSeek V4.1 Flash Setup Guide](/blog/deepseek-v4-1-flash-1017-api-setup/) for workhorse pairing).
 
 ## Interactive Ergo 1.0 Cost & Hybrid Routing Calculator
 

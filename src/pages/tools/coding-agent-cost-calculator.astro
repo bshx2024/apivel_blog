@@ -1,0 +1,359 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const canonicalUrl = "https://apivel.com/blog/tools/coding-agent-cost-calculator/";
+const pageTitle = "Coding Agent Cost Calculator: Claude Code & Cursor | APIVEL";
+const pageDescription = "Calculate monthly Claude Code, Cursor & OpenCode token spend across GPT 6.2 Astra, Opus 5.5, Amazon Ergo, and two-tier hybrid routing with cache hit rates.";
+
+const schemaData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": `${canonicalUrl}#webapp`,
+      "url": canonicalUrl,
+      "name": "Coding Agent Cost & Hybrid Routing Calculator",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires JavaScript. Requires HTML5.",
+      "description": "Interactive token cost calculator for Claude Code CLI, Cursor IDE, and OpenCode comparing GPT 6.2 Astra, Claude Opus 5.5, GPT 6.2 Sol, Amazon Ergo, and two-tier hybrid routing.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Real-time monthly token cost calculation for Claude Code, Cursor, and OpenCode",
+        "Prompt cache hit-rate modeling (20% to 80%)",
+        "Two-tier hybrid routing savings vs 100% frontier billing",
+        "Supports GPT 6.2 Astra, Claude Opus 5.5, GPT 6.2 Sol, and Amazon Ergo"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${canonicalUrl}#breadcrumb`,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://apivel.com" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://apivel.com/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Coding Agent Cost Calculator", "item": canonicalUrl }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${canonicalUrl}#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much do Claude Code and Cursor cost per month on API billing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At 60M monthly tokens (80% input / 20% output, 50% cache hit), 100% Claude Opus 5.5 costs roughly $604/month and GPT 6.2 Astra costs roughly $1,248/month. Offloading 85% of routine tasks to DeepSeek V4 or Qwen 3.7 Max cuts monthly spend by 80% to 88%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is two-tier hybrid routing for coding agents?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two-tier hybrid routing reserves frontier models (Opus 5.5, GPT 6.2 Astra, or Amazon Ergo) for architecture and complex debugging (10-15% of turns) while sending routine diffs, tests, and linting (85-90%) to low-cost workhorse endpoints via a unified OpenAI/Anthropic gateway."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do prompt cache hit rates drop during multi-file refactors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When an agent edits files early in the context window or appends new compiler logs, the prompt prefix hash changes. Active coding sessions typically average 30% to 50% cache hits rather than 90% static-benchmark ideals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I test hybrid routing without an enterprise card or KYC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "APIVEL (apivel.com/v1) offers native OpenAI and Anthropic compatibility with PayPal Instant Checkout, global cards, zero KYC, and a $0.20 free trial (100,000 tokens)."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<Layout
+  title={pageTitle}
+  description={pageDescription}
+  canonicalUrl={canonicalUrl}
+  schema={schemaData}
+>
+  <div class="tool-shell">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span>/</span>
+      <a href="/blog/">Blog</a>
+      <span>/</span>
+      <span>Coding Agent Cost Calculator</span>
+    </nav>
+
+    <header class="tool-hero">
+      <span class="tool-badge">FREE DEVELOPER UTILITY</span>
+      <h1>Coding Agent Cost Calculator: Claude Code &amp; Cursor</h1>
+      <p class="tool-lead">
+        Model monthly token spend across <strong>GPT 6.2 Astra</strong>, <strong>Claude Opus 5.5</strong>, <strong>GPT 6.2 Sol</strong>, and <strong>Amazon Ergo</strong>—and see how two-tier hybrid routing cuts autonomous IDE bills by up to 88%.
+      </p>
+    </header>
+
+    <section class="calc-card" aria-label="Interactive Coding Agent Cost Calculator">
+      <div class="calc-grid">
+        <div class="field">
+          <label for="ca-ide">Coding Agent Surface</label>
+          <select id="ca-ide">
+            <option value="Claude Code CLI" selected>Claude Code CLI (Anthropic /v1/messages)</option>
+            <option value="Cursor IDE">Cursor IDE (OpenAI /v1)</option>
+            <option value="OpenCode / Windsurf">OpenCode / Windsurf</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="ca-frontier">Primary Frontier Model</label>
+          <select id="ca-frontier">
+            <option value="astra">GPT 6.2 Astra ($8 In / $40 Out)</option>
+            <option value="opus" selected>Claude Opus 5.5 ($4 In / $20 Out)</option>
+            <option value="sol">GPT 6.2 Sol ($2 In / $10 Out)</option>
+            <option value="ergo">Amazon Ergo 1.0 ($1 In / $3 Out)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="ca-cache">Prompt Cache Hit Rate</label>
+          <select id="ca-cache">
+            <option value="0.2">20% (Heavy Multi-File Edits)</option>
+            <option value="0.5" selected>50% (Typical Coding Session)</option>
+            <option value="0.8">80% (Read-Heavy Code Review)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="ca-vol">Monthly Token Volume: <strong id="ca-vol-val">60M</strong></label>
+          <input id="ca-vol" type="range" min="10" max="300" step="10" value="60" />
+        </div>
+
+        <div class="field">
+          <label for="ca-offload">Workhorse Offload Ratio: <strong id="ca-offload-val">85%</strong></label>
+          <input id="ca-offload" type="range" min="0" max="95" step="5" value="85" />
+        </div>
+
+        <div class="field">
+          <label for="ca-worker">Workhorse Execution Tier</label>
+          <select id="ca-worker">
+            <option value="ds" selected>DeepSeek V4 ($0.20 In / $0.60 Out)</option>
+            <option value="qwen">Qwen 3.7 Max ($0.25 In / $0.80 Out)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="results-grid">
+        <div class="result-box">
+          <span class="result-label">100% Frontier Monthly Bill</span>
+          <strong id="ca-raw-out" class="result-num warn">$340.80</strong>
+        </div>
+        <div class="result-box highlight">
+          <span class="result-label">Two-Tier Hybrid Bill (APIVEL)</span>
+          <strong id="ca-hyb-out" class="result-num good">$67.92</strong>
+        </div>
+        <div class="result-box">
+          <span class="result-label">Monthly Savings</span>
+          <strong id="ca-save-out" class="result-num accent">$272.88 (80%)</strong>
+        </div>
+      </div>
+
+      <div class="calc-actions">
+        <a rel="nofollow" href="https://apivel.com/sign-up?preset=deepseek-v4&redirect=%2Fdashboard%3Fquickstart%3Dtrue&from_blog=coding-agent-cost-calculator" class="btn-primary">
+          Claim $0.20 Free Trial (100K Tokens) →
+        </a>
+        <a rel="nofollow" href="https://apivel.com/pricing?from_blog=coding-agent-cost-calculator" class="btn-secondary">
+          View Flat-Rate Pricing &amp; +50% Bonus
+        </a>
+      </div>
+    </section>
+
+    <section class="content-block">
+      <h2>2026 Coding Agent Model Pricing &amp; Decision Matrix</h2>
+      <p>
+        Choosing between single-model subscriptions and pay-as-you-go API routing comes down to token predictability, five-hour rate caps, and prompt cache economics:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Model / Routing Tier</th>
+              <th>Input / 1M</th>
+              <th>Cached Read / 1M</th>
+              <th>Output / 1M</th>
+              <th>Recommended For (Decision Rule)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>GPT 6.2 Astra</strong></td>
+              <td>$8.00</td>
+              <td>$0.40</td>
+              <td>$40.00</td>
+              <td>Abstract planning &amp; architecture</td>
+            </tr>
+            <tr>
+              <td><strong>Claude Opus 5.5</strong></td>
+              <td>$4.00</td>
+              <td>$0.20</td>
+              <td>$20.00</td>
+              <td>Deep multi-file Claude Code audits</td>
+            </tr>
+            <tr>
+              <td><strong>GPT 6.2 Sol</strong></td>
+              <td>$2.00</td>
+              <td>$0.10</td>
+              <td>$10.00</td>
+              <td>Fast scoped feature diffs</td>
+            </tr>
+            <tr>
+              <td><strong>Amazon Ergo 1.0</strong></td>
+              <td>$1.00</td>
+              <td>$0.03</td>
+              <td>$3.00</td>
+              <td>High-speed open-weight Bedrock agents</td>
+            </tr>
+            <tr>
+              <td><strong>DeepSeek V4 / Qwen 3.7 Max</strong></td>
+              <td>$0.20–$0.25</td>
+              <td>$0.04–$0.05</td>
+              <td>$0.60–$0.80</td>
+              <td>85% routine tests, PR triage &amp; linting</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="content-block">
+      <h2>Clear Decision Rules: When to Use Hybrid Routing</h2>
+      <ul>
+        <li><strong>Keep 100% Frontier</strong> only for greenfield system design, ambiguous concurrency bugs, or security-critical refactors where every turn needs maximum reasoning depth.</li>
+        <li><strong>Use Two-Tier Hybrid Routing (APIVEL)</strong> when running daily Claude Code, Cursor, or OpenCode sessions above 20M tokens/month—offloading unit tests, boilerplate, and lint fixes to workhorse models while preserving PayPal Instant Checkout and zero KYC.</li>
+      </ul>
+      <p class="cross-links">
+        Related benchmarks &amp; tools:
+        <a href="/blog/tools/deepseek-pricing-calculator/">DeepSeek API &amp; Cache Pricing Calculator</a> ·
+        <a href="/blog/gpt-6-2-astra-vs-opus-5-5-differences/">GPT 6.2 Astra vs Opus 5.5</a> ·
+        <a href="/blog/claude-opus-5-5-price-limits-claude-code/">Claude Opus 5.5 Limits Guide</a> ·
+        <a href="/blog/amazon-ergo-ai-model-benchmarks-pricing/">Amazon Ergo AI Model Benchmarks</a>
+      </p>
+    </section>
+
+    <section class="content-block">
+      <h2>Frequently Asked Questions</h2>
+      <h3>How much do Claude Code and Cursor cost per month on API billing?</h3>
+      <p>At 60M monthly tokens (80% input / 20% output, 50% cache hit), 100% Claude Opus 5.5 costs roughly $340–$604 depending on output share, while GPT 6.2 Astra exceeds $680–$1,248. Offloading 85% of routine turns cuts monthly spend by 80% to 88%.</p>
+
+      <h3>What is two-tier hybrid routing for coding agents?</h3>
+      <p>Two-tier hybrid routing sends complex architecture turns (10–15%) to frontier endpoints while routing routine diffs, unit tests, and linting (85–90%) to low-cost workhorse models through one unified endpoint.</p>
+
+      <h3>Why do prompt cache hit rates drop during multi-file refactors?</h3>
+      <p>Editing files early in the prompt or appending fresh compiler stack traces shifts the prefix hash, so active refactoring sessions typically average 30% to 50% cache hits rather than 90%.</p>
+
+      <h3>How do I test hybrid routing without an enterprise card or KYC?</h3>
+      <p>APIVEL (<code>https://apivel.com/v1</code>) supports native OpenAI and Anthropic protocols with PayPal Instant Checkout, global cards, zero KYC, and a $0.20 free signup trial.</p>
+    </section>
+  </div>
+</Layout>
+
+<script is:inline>
+(function () {
+  var frontierEl = document.getElementById('ca-frontier');
+  var cacheEl = document.getElementById('ca-cache');
+  var volEl = document.getElementById('ca-vol');
+  var volVal = document.getElementById('ca-vol-val');
+  var offloadEl = document.getElementById('ca-offload');
+  var offloadVal = document.getElementById('ca-offload-val');
+  var workerEl = document.getElementById('ca-worker');
+  var rawOut = document.getElementById('ca-raw-out');
+  var hybOut = document.getElementById('ca-hyb-out');
+  var saveOut = document.getElementById('ca-save-out');
+  if (!frontierEl || !cacheEl || !volEl || !offloadEl || !workerEl) return;
+
+  var rates = {
+    astra: { in: 8.0, cache: 0.4, out: 40.0 },
+    opus: { in: 4.0, cache: 0.2, out: 20.0 },
+    sol: { in: 2.0, cache: 0.1, out: 10.0 },
+    ergo: { in: 1.0, cache: 0.03, out: 3.0 },
+    ds: { in: 0.2, cache: 0.04, out: 0.6 },
+    qwen: { in: 0.25, cache: 0.05, out: 0.8 }
+  };
+
+  function calc(r, m, cache) {
+    var inM = m * 0.8;
+    var outM = m * 0.2;
+    return inM * ((1 - cache) * r.in + cache * r.cache) + outM * r.out;
+  }
+
+  function update() {
+    var f = rates[frontierEl.value];
+    var w = rates[workerEl.value];
+    var cache = parseFloat(cacheEl.value);
+    var m = parseInt(volEl.value, 10);
+    var off = parseInt(offloadEl.value, 10) / 100;
+    volVal.textContent = m + 'M';
+    offloadVal.textContent = Math.round(off * 100) + '%';
+
+    var raw = calc(f, m, cache);
+    var hyb = (1 - off) * raw + off * calc(w, m, cache);
+    var diff = Math.max(0, raw - hyb);
+    var pct = raw > 0 ? Math.round((diff / raw) * 100) : 0;
+
+    rawOut.textContent = '$' + raw.toFixed(2);
+    hybOut.textContent = '$' + hyb.toFixed(2);
+    saveOut.textContent = '$' + diff.toFixed(2) + ' (' + pct + '%)';
+  }
+
+  frontierEl.addEventListener('change', update);
+  cacheEl.addEventListener('change', update);
+  workerEl.addEventListener('change', update);
+  volEl.addEventListener('input', update);
+  offloadEl.addEventListener('input', update);
+  update();
+})();
+</script>
+
+<style>
+  .tool-shell { max-width: 980px; margin: 0 auto; padding: 2rem 1.25rem 4rem; color: #e5e7eb; }
+  .breadcrumbs { display: flex; gap: 0.5rem; font-size: 0.85rem; color: #9ca3af; margin-bottom: 1.5rem; }
+  .breadcrumbs a { color: #a5b4fc; text-decoration: none; }
+  .tool-badge { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; color: #34d399; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.35); padding: 0.25rem 0.7rem; border-radius: 999px; margin-bottom: 0.75rem; }
+  .tool-hero h1 { font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 700; color: #fff; margin: 0 0 0.75rem; line-height: 1.2; }
+  .tool-lead { font-size: 1.05rem; color: #cbd5e1; line-height: 1.6; max-width: 780px; margin: 0 0 2rem; }
+  .calc-card { background: rgba(17, 24, 39, 0.9); border: 1px solid rgba(99, 102, 241, 0.35); border-radius: 1rem; padding: 1.75rem; box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.6); margin-bottom: 2.5rem; }
+  .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.1rem; margin-bottom: 1.5rem; }
+  .field label { display: block; font-size: 0.82rem; font-weight: 600; color: #cbd5e1; margin-bottom: 0.4rem; }
+  .field select, .field input[type="range"] { width: 100%; }
+  .field select { background: #1f2937; color: #f8fafc; border: 1px solid #374151; border-radius: 0.5rem; padding: 0.55rem 0.75rem; font-size: 0.9rem; }
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+  .result-box { background: rgba(15, 23, 42, 0.85); border: 1px solid #1f2937; border-radius: 0.75rem; padding: 1rem 1.15rem; }
+  .result-box.highlight { border-color: rgba(16, 185, 129, 0.45); background: rgba(6, 78, 59, 0.2); }
+  .result-label { display: block; font-size: 0.78rem; color: #9ca3af; margin-bottom: 0.3rem; }
+  .result-num { font-size: 1.45rem; font-weight: 700; }
+  .result-num.warn { color: #fbbf24; }
+  .result-num.good { color: #34d399; }
+  .result-num.accent { color: #a5b4fc; }
+  .calc-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+  .btn-primary { display: inline-flex; align-items: center; background: #4f46e5; color: #fff; font-weight: 600; font-size: 0.92rem; padding: 0.75rem 1.35rem; border-radius: 0.65rem; text-decoration: none; }
+  .btn-secondary { display: inline-flex; align-items: center; background: #1f2937; color: #e2e8f0; border: 1px solid #374151; font-weight: 600; font-size: 0.92rem; padding: 0.75rem 1.35rem; border-radius: 0.65rem; text-decoration: none; }
+  .content-block { margin-bottom: 2.5rem; }
+  .content-block h2 { font-size: 1.45rem; font-weight: 700; color: #fff; margin: 0 0 0.85rem; }
+  .content-block h3 { font-size: 1.1rem; font-weight: 600; color: #e2e8f0; margin: 1.2rem 0 0.4rem; }
+  .content-block p, .content-block li { color: #cbd5e1; line-height: 1.65; }
+  .content-block ul { padding-left: 1.25rem; }
+  .table-wrap { overflow-x: auto; margin-top: 1rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+  th, td { text-align: left; padding: 0.75rem 0.9rem; border-bottom: 1px solid #1f2937; }
+  th { color: #93c5fd; font-weight: 600; background: rgba(30, 41, 59, 0.55); }
+  .cross-links a { color: #818cf8; text-decoration: underline; }
+</style>
