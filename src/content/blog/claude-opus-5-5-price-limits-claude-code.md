@@ -77,7 +77,7 @@ Fixed monthly plans rely on pooled compute quotas governed by strict 5-hour slid
 * **Over-Engineering Tunnel Vision:** Community discussions highlight that Opus 5.5 occasionally over-engineers solutions—generating multi-layered abstractions and defensive wrappers for straightforward utility scripts—burning through quota reserves.
 * **Zero Spillover Protection:** Once the weekly cap triggers, official subscription interfaces do not allow automated per-token overage billing. Work ceases entirely until the scheduled weekly reset. This dynamic mirrors the quota burn and polling bugs observed in OpenAI's unannounced canary tests (see our [GPT-6.2 Astra benchmarks, pricing, and Reddit telemetry analysis](/blog/gpt-6-2-astra-benchmarks-price-reddit/)), where unthrottled agentic loops quickly exhaust fixed subscription tiers.
 
-Through [apivel](https://apivel.com/?from_blog=claude-opus-5-5-price-limits-claude-code), requests route via unthrottled enterprise tier channels using pure **pay-as-you-go billing**. You pay strictly for the exact tokens consumed with zero weekly shutoffs and zero forced downtime.
+Through [apivel](https://apivel.com/?from_blog=claude-opus-5-5-price-limits-claude-code), requests route via unthrottled enterprise tier channels using pure **pay-as-you-go billing**. You pay strictly for the exact tokens consumed with zero weekly shutoffs and zero forced downtime (estimate your monthly hybrid savings with our [Coding Agent Cost Calculator](/blog/tools/coding-agent-cost-calculator/)).
 
 ---
 
