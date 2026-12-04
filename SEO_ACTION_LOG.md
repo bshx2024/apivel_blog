@@ -32,6 +32,16 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-04 (First Action: `minimax m4` 2.74T MoE 首发评测 + GEO 决策树上线)
+* **分类**：📝🔗 [首发蓝海热点、GEO 选型规则、可交互模拟器与双向织网]
+* **动作详情**：
+  * **热点首发**：针对 2026-12-03 发布的 **MiniMax M4**（2.74T MoE / 66B active / 1M 上下文 / $0.80-$3.10 定价 / 27-30 开源榜第一 / 开源权重待放行），上线 `/blog/minimax-m4-benchmarks-pricing-api-guide/`。
+  * **作者轮换与织网**：轮换为 `Kenji Tanaka`；加入 `hasCustomWidget` 去重；与 `minimax-m3-flash-api-setup-benchmark.md`、`amazon-ergo-ai-model-benchmarks-pricing.md` 双向互链，并同步更新 `public/llms.txt`。
+* **影响页面**：
+  * `https://apivel.com/blog/minimax-m4-benchmarks-pricing-api-guide/`
+* **14 天因果响应假设**：
+  * 抢占 `minimax m4`、`minimax m4 benchmark`、`minimax m4 pricing` 早期流量，并将受困于 `+86` 实名与 always-on 思维 Token 消耗的开发者引导至 APIVEL 混合路由。
+
 ### 2026-12-03 (Fifth Action: Step 4-7 批处理 — `qwen 4 flash` + `deepseek v5` 加强 + `DeepSeek Harness` 长尾 + 全站统一 `APIVEL`)
 * **分类**：📝🔗⚙️ [低难度词突破、老文价格升级、长尾引流与全站品牌统一]
 * **动作详情**：
