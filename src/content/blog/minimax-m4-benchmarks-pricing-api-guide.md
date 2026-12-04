@@ -90,7 +90,7 @@ This architecture is not necessarily the cheapest option for every task. It is p
 
 ## Interactive MiniMax M4 Cost & Task Budget Calculator
 
-Model monthly token spend using official M4 API pricing ($0.80 input, $0.05 cached, $3.10 output) versus $3/$15 mid-tier baselines and an editorial 85% Flash-offload split. **Reproducible formula**: `80% input` (split by cache hit rate at `$0.80` uncached / `$0.05` cached) + `20% output` (`$3.10`). At the default `50M` tokens and `50%` cache hit rate: `(20M × $0.80) + (20M × $0.05) + (10M × $3.10) = $48.00`:
+Model monthly token spend using official M4 API pricing ($0.80 input, $0.05 cached, $3.10 output) versus $3/$15 mid-tier baselines and an editorial 85% Flash-offload split. **Reproducible formula**: `80% input` (split by cache hit rate at `$0.80` uncached / `$0.05` cached) + `20% output` (`$3.10`). At the default `50M` tokens and `50%` cache hit rate: `(20M × $0.80) + (20M × $0.05) + (10M × $3.10) = $48.00`, versus `$213.00` for the `$3/$15` baseline at the same `50%` cache rate (`$0.15` cached input, `~78%` difference):
 
 <div class="my-8 rounded-xl border border-indigo-500/30 bg-gray-900/90 p-6 shadow-xl">
   <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
