@@ -90,7 +90,7 @@ This architecture is not necessarily the cheapest option for every task. It is p
 
 ## Interactive MiniMax M4 Cost & Task Budget Calculator
 
-Model monthly token spend using official M4 API pricing ($0.80 input, $0.05 cached, $3.10 output) versus $3/$15 mid-tier baselines and an editorial 85% Flash-offload split:
+Model monthly token spend using official M4 API pricing ($0.80 input, $0.05 cached, $3.10 output) versus $3/$15 mid-tier baselines and an editorial 85% Flash-offload split. **Reproducible formula**: `80% input` (split by cache hit rate at `$0.80` uncached / `$0.05` cached) + `20% output` (`$3.10`). At the default `50M` tokens and `50%` cache hit rate: `(20M × $0.80) + (20M × $0.05) + (10M × $3.10) = $48.00`:
 
 <div class="my-8 rounded-xl border border-indigo-500/30 bg-gray-900/90 p-6 shadow-xl">
   <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
@@ -196,6 +196,7 @@ resp = client.chat.completions.create(
         {"role": "user", "content": "Review this retry loop for race conditions."},
     ],
     max_tokens=2048,
+    # Pass stream=True for SSE tokens or tools=[...] for strict JSON function calling
 )
 print(resp.choices[0].message.content)
 print("Token usage:", resp.usage)
@@ -212,11 +213,17 @@ Before wiring this endpoint into CI/CD or IDE agent loops, verify four operation
 
 ## MiniMax Official API vs. APIVEL: Which Should You Choose?
 
-Both direct MiniMax API access and APIVEL can be suitable options depending on your infrastructure and billing requirements:
+Both direct MiniMax API access and APIVEL can be suitable options depending on your infrastructure, compliance, and billing requirements:
 
-* **Choose the official MiniMax API** if you prefer a direct relationship with the model provider, use MiniMax's official account and support channels, or depend on features exposed exclusively by the first-party API.
-* **Consider APIVEL** if you want a unified gateway for multiple providers (including [Amazon Ergo](/blog/amazon-ergo-ai-model-benchmarks-pricing/) and Flash tiers), centralized key management, or PayPal and global card billing—and start with a small test workload using `$0.20` trial credits to verify compatibility, latency, and rate limits before moving production traffic.
-* **Dual-Path Production Strategy**: Many teams evaluate a new release through a unified gateway during prototyping, then keep the secondary route active as an automated failover tier alongside their primary vendor key.
+| Evaluation Dimension | MiniMax Official API | APIVEL Gateway |
+| :--- | :--- | :--- |
+| **Model &amp; Endpoints** | First-party model origin &amp; exclusive releases | Unified OpenAI-compatible routing (including [Amazon Ergo](/blog/amazon-ergo-ai-model-benchmarks-pricing/) &amp; Flash tiers) |
+| **Pricing &amp; Billing** | Official `$0.80/$3.10` rates; direct vendor billing | Pay-as-you-go with `$0.20` trial, PayPal &amp; global cards |
+| **Latency &amp; SLA** | Direct vendor link; governed by MiniMax SLA | Multi-region gateway hop; test P50/P95 on your target region |
+| **Data &amp; Privacy** | Governed by MiniMax's first-party privacy policy | Third-party gateway routing; review dashboard retention terms |
+| **Multi-Model Failover** | Requires custom client-side multi-vendor SDKs | Single-key fallback across providers on HTTP `429`/`504` |
+
+*Editorial disclosure: This guide is published by APIVEL, an API gateway provider. Start with a small test workload using `$0.20` trial credits to verify compatibility, latency, and rate limits before moving production traffic.*
 
 ## Frequently Asked Questions: MiniMax M4
 
