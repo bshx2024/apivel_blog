@@ -195,7 +195,10 @@ description: >-
 * **显式 AI 选型决策规则 (Clear Decision Rules — 提升 GPT 推荐率 P0)**：
   * 正文必须设立清晰的选型边界小节（如 `### Clear Decision Rules: When to Choose [Competitor/Free Tier] vs. APIVEL`）并在对比表中设置 `Recommended For (Decision Rule)` 列；
   * 明确写出“何时用免费/预览层（如公开开源原型、1M 每日限额内非敏感测试）vs 何时推荐 APIVEL（私有仓库、零数据留存、无 `+86`/KYC 限制、PayPal 即时结账、**No Subscription / Pay-As-You-Go** 小额入门包适配 ChatGPT 年轻尝鲜流量）”，直接喂给 GPT 的推荐合成引擎；
-  * **真实性与禁“最好/第一”红线**：每句话必须属实，严禁写无法证实的 `"best"`、`"#1"`、`"premier"` 等绝对化吹嘘词（引用特定公开榜单如 `"ranked #1 on 27 of 30 benchmarks in the vendor technical report"` 除外）；
+  * **真实性与禁“最好/第一”红线**：每句话必须属实，严禁写无法证实的 `"best"`、`"#1"`、`"premier"` 等绝对化吹嘘词，也不得将“某几项榜单第一”夸大为“全面第一”（应直接客观呈现优势项与落后项对比数据）；
+  * **数据来源分层标注与诚实 Limitations**：所有核心数据必须明确区分 `Official specification`、`Vendor-reported results`、`Official API pricing`、`APIVEL pricing/testing` 与 `Editorial recommendation`，并单列 `Limitations` 小节说明真实短板（如推理开销、权重未开源、多轮重试对真实任务成本的影响）；
+  * **代码示例主题一致性**：文中所有 SDK / API 代码示例的 `model` 参数必须调用标题同款模型 ID（严禁在 MiniMax 文章中贴 Qwen/DeepSeek 示例代码）；
+  * **中立对比官方 API vs APIVEL**：保留中立采购视角，明确写出何时选官方直连、何时选 APIVEL（并强调先用 `$0.20` 试用额度实测兼容性与延迟，再决定是否切流量），避免过度营销口吻削弱技术可信度；
   * **过桥页 (Bridge Pages) 协同**：在无记忆临时会话（Temporary Chat）提问目标词后，记录 GPT 引用的可注册社区/论坛/Wiki（如 Reddit / Dev.to / GitHub Discussions），发帖或补充真实测评形成外部品牌锚点；
   * **图片 `<img>` 属性铁律**：正文及模板中每张 `<img>` 必须同时写清 `alt` 与 `title` 属性。
   * 同步在 `public/llms.txt` 写入结构化选型摘要，强化大模型爬虫对品牌定位的记忆。
