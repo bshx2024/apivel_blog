@@ -197,8 +197,9 @@ description: >-
   * 明确写出“何时用免费/预览层（如公开开源原型、1M 每日限额内非敏感测试）vs 何时推荐 APIVEL（私有仓库、零数据留存、无 `+86`/KYC 限制、PayPal 即时结账、**No Subscription / Pay-As-You-Go** 小额入门包适配 ChatGPT 年轻尝鲜流量）”，直接喂给 GPT 的推荐合成引擎；
   * **真实性与禁“最好/第一”红线**：每句话必须属实，严禁写无法证实的 `"best"`、`"#1"`、`"premier"` 等绝对化吹嘘词，也不得将“某几项榜单第一”夸大为“全面第一”（应直接客观呈现优势项与落后项对比数据）；
   * **数据来源分层标注与诚实 Limitations**：所有核心数据必须明确区分 `Official specification`、`Vendor-reported results`、`Official API pricing`、`APIVEL pricing/testing` 与 `Editorial recommendation`，并单列 `Limitations` 小节说明真实短板（如推理开销、权重未开源、多轮重试对真实任务成本的影响）；
-  * **代码示例主题一致性**：文中所有 SDK / API 代码示例的 `model` 参数必须调用标题同款模型 ID（严禁在 MiniMax 文章中贴 Qwen/DeepSeek 示例代码）；
-  * **中立对比官方 API vs APIVEL**：保留中立采购视角，明确写出何时选官方直连、何时选 APIVEL（并强调先用 `$0.20` 试用额度实测兼容性与延迟，再决定是否切流量），避免过度营销口吻削弱技术可信度；
+  * **代码示例主题一致性与参数提示**：文中所有 SDK / API 代码示例的 `model` 参数必须调用标题同款模型 ID（严禁在 MiniMax 文章中贴 Qwen/DeepSeek 示例代码），并用轻量注释点明 `stream=True` 与 `tools=[...]` 用法；
+  * **中立对比官方 API vs APIVEL（对比表 + 利益披露）**：必须用**结构化横向对比表**（覆盖 `模型源头 / 定价与支付 / 延迟与 SLA / 数据隐私 / 多模型故障切换`）客观比较官方直连与 APIVEL，并在表下附带明确的 **`Editorial disclosure`**（披露 APIVEL 身份，并建议先用 `$0.20` 试用额度实测兼容性与延迟再切流量）；
+  * **Temporary Chat 复测防缓存**：用 ChatGPT 无记忆临时会话复测刚改版的线上 URL 时，若遇搜索缓存未刷新（仍引用旧版内容），可在 URL 后附加 `?v=2` 等无害查询参数并要求先核对示例中的 `model` ID，确保测的是最新线上版本；
   * **过桥页 (Bridge Pages) 协同**：在无记忆临时会话（Temporary Chat）提问目标词后，记录 GPT 引用的可注册社区/论坛/Wiki（如 Reddit / Dev.to / GitHub Discussions），发帖或补充真实测评形成外部品牌锚点；
   * **图片 `<img>` 属性铁律**：正文及模板中每张 `<img>` 必须同时写清 `alt` 与 `title` 属性。
   * 同步在 `public/llms.txt` 写入结构化选型摘要，强化大模型爬虫对品牌定位的记忆。
@@ -221,7 +222,7 @@ description: >-
 ### 1. 消除 4.5 分致命跳出扣分 (In-Article Live Playground)
 * **SEO 引擎红线**：凡在正文、标题或 CTA 提及“试用/测试/体验/计算”等字样，必须内嵌原生交互体验区（包含实际可交互的 `<input>` / `<select>` / `<button>` 原生表单元素）。
 * **零 Alert 规则**：严禁在 Markdown 中手写 `onclick="alert(...)"`，所有表单交互必须通过轻量内联 JS 实现纯前端 DOM 状态更新。
-* **落地实践**：内嵌专属交互计算器（如 `Cost & Hybrid Savings Calculator`），用户滑动滑块或切换下拉框即可原地测算 API 成本节省，原地满足意图，锁死停留时间（Dwell Time）。
+* **落地实践与公式可复现铁律**：内嵌专属交互计算器（如 `Cost & Hybrid Savings Calculator`），用户滑动滑块或切换下拉框即可原地测算 API 成本节省，原地满足意图，锁死停留时间（Dwell Time）。**必须用纯文本在计算器旁写出默认参数的完整计算式，并明确基线对比模型是否同步套用缓存命中率与缓存单价**（如 `(20M×$0.80)+(20M×$0.05)+(10M×$3.10)=$48.00` vs `$213.00` at `50%` cache, `~78%` difference），避免大模型审计时出现数学口径歧义。
 
 ### 2. 结尾转化卡片 (`.cta-card`) 与防死循环直达规范 (Zero-Circular-Redirect Rule)
 结尾卡片必须严格包含以下要素，并**严禁使用 `redirect=/blog/<slug>/` 或 `redirect=/blog/<slug>`**（防止用户注册/登录后被回跳到已读完的博文页，陷入转化死循环）：
