@@ -121,7 +121,7 @@ const remainingPosts = sortedPosts.length > 1 ? sortedPosts.slice(1) : [];
 										<div class="card-author">
 											<div class="author-avatar">
 												{authorAvatars[featuredPost.data.author] ? (
-													<img src={authorAvatars[featuredPost.data.author]} alt={featuredPost.data.author} class="avatar-img" />
+													<img src={authorAvatars[featuredPost.data.author]} alt={featuredPost.data.author} title={featuredPost.data.author} class="avatar-img" />
 												) : (
 													featuredPost.data.author.split(' ').map(n => n[0]).join('')
 												)}
@@ -205,7 +205,7 @@ const remainingPosts = sortedPosts.length > 1 ? sortedPosts.slice(1) : [];
 											<div class="card-author">
 												<div class="author-avatar">
 													{avatarUrl ? (
-														<img src={avatarUrl} alt={post.data.author} class="avatar-img" />
+														<img src={avatarUrl} alt={post.data.author} title={post.data.author} class="avatar-img" />
 													) : (
 														post.data.author.split(' ').map(n => n[0]).join('')
 													)}
