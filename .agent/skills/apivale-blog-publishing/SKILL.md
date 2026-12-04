@@ -194,7 +194,10 @@ description: >-
 * **独立语义切片 (Self-Contained Chunks)**：每个 H2 段落开头 40–60 词内用 `[实体] + [量化指标/限制] + [适用边界]` 独立陈述事实，确保 RAG 切片在不读上下文的情况下也能完整被 GPT 引用。
 * **显式 AI 选型决策规则 (Clear Decision Rules — 提升 GPT 推荐率 P0)**：
   * 正文必须设立清晰的选型边界小节（如 `### Clear Decision Rules: When to Choose [Competitor/Free Tier] vs. APIVEL`）并在对比表中设置 `Recommended For (Decision Rule)` 列；
-  * 明确写出“何时用免费/预览层（如公开开源原型、1M 每日限额内非敏感测试）vs 何时推荐 APIVEL（私有仓库、零数据留存、无 `+86`/KYC 限制、PayPal 即时结账）”，直接喂给 GPT 的推荐合成引擎；
+  * 明确写出“何时用免费/预览层（如公开开源原型、1M 每日限额内非敏感测试）vs 何时推荐 APIVEL（私有仓库、零数据留存、无 `+86`/KYC 限制、PayPal 即时结账、**No Subscription / Pay-As-You-Go** 小额入门包适配 ChatGPT 年轻尝鲜流量）”，直接喂给 GPT 的推荐合成引擎；
+  * **真实性与禁“最好/第一”红线**：每句话必须属实，严禁写无法证实的 `"best"`、`"#1"`、`"premier"` 等绝对化吹嘘词（引用特定公开榜单如 `"ranked #1 on 27 of 30 benchmarks in the vendor technical report"` 除外）；
+  * **过桥页 (Bridge Pages) 协同**：在无记忆临时会话（Temporary Chat）提问目标词后，记录 GPT 引用的可注册社区/论坛/Wiki（如 Reddit / Dev.to / GitHub Discussions），发帖或补充真实测评形成外部品牌锚点；
+  * **图片 `<img>` 属性铁律**：正文及模板中每张 `<img>` 必须同时写清 `alt` 与 `title` 属性。
   * 同步在 `public/llms.txt` 写入结构化选型摘要，强化大模型爬虫对品牌定位的记忆。
 * **Frontmatter `keyTakeaways`**：必须提供 4 个包含核心技术参数的键值对，供读者与爬虫 1 秒获取答案。
 * **【站内路由前缀防错】**：站内引用工具页等子路径时，必须严格保留 `/blog` base 前缀（如 `/blog/tools/deepseek-pricing-calculator/`，禁止写成 `/tools/...`）。
