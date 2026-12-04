@@ -38,7 +38,7 @@ keyTakeaways:
 
 Before its public release, developers routed over 200 trillion tokens through an anonymous model dubbed **"Space Bunny"** on OpenRouter. When revealed in October as **MiniMax M3.1 Flash**, it immediately ignited debate across engineering communities: *What does 428B MoE mean for real-world inference? Is it still free? Does it truly beat DeepSeek on SWE tasks? And how does censorship affect developer workloads?* 
 
-Below is an engineering breakdown addressing these questions, followed by a 5-minute setup guide for Claude Code CLI and Cursor via [apivel](https://apivel.com/sign-up?redirect=%2Fdashboard%3Fquickstart%3Dtrue&from_blog=minimax-m3-flash-api-setup-benchmark).
+Below is an engineering breakdown addressing these questions (for the newer December 2026 flagship, see our [MiniMax M4 2.74T MoE Benchmarks & Pricing Guide](/blog/minimax-m4-benchmarks-pricing-api-guide/)), followed by a 5-minute setup guide for Claude Code CLI and Cursor via [apivel](https://apivel.com/sign-up?redirect=%2Fdashboard%3Fquickstart%3Dtrue&from_blog=minimax-m3-flash-api-setup-benchmark).
 
 ```mermaid
 graph TD

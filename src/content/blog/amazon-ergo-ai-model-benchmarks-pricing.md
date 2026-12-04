@@ -59,7 +59,7 @@ Key operational specs from Amazon's launch disclosures include:
 
 ## Benchmarks & Pricing: Amazon Ergo vs. Opus 5.5 & Open Weights
 
-On coding evaluations, **Amazon Ergo** leads U.S. open-weight releases on public SWE tasks while trailing proprietary flagships on internal long-horizon enterprise suites (see our [Claude Opus 5.5 Limits Guide](/blog/claude-opus-5-5-price-limits-claude-code/), [GLM 5.4 vs Claude Opus 5.5 Benchmarks](/blog/glm-5-4-vs-claude-opus-5-5-benchmarks/), and [Kimi K3.1 vs Opus 5.5 Benchmarks](/blog/kimi-k3-1-vs-claude-opus-5-5-benchmarks/) for full comparisons):
+On coding evaluations, **Amazon Ergo** leads U.S. open-weight releases on public SWE tasks while trailing proprietary flagships on internal long-horizon enterprise suites (see our [Claude Opus 5.5 Limits Guide](/blog/claude-opus-5-5-price-limits-claude-code/), [GLM 5.4 vs Claude Opus 5.5 Benchmarks](/blog/glm-5-4-vs-claude-opus-5-5-benchmarks/), [MiniMax M4 Benchmarks & Pricing](/blog/minimax-m4-benchmarks-pricing-api-guide/), and [Kimi K3.1 vs Opus 5.5 Benchmarks](/blog/kimi-k3-1-vs-claude-opus-5-5-benchmarks/) for full comparisons):
 
 | Model / Endpoint | DeepSWE | FrontierSWE v2 | Input / Output (1M) | Speed (tok/s) | Recommended For (Decision Rule) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
