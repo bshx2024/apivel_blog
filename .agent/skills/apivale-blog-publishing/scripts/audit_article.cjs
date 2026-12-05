@@ -123,9 +123,10 @@ function auditArticle(filePath) {
     warnings.push('Payment Compliance: No PayPal mention found! Master SOP requires explicit PayPal instant checkout endorsement.');
   }
 
-  // Check Interactive element (<select, <input)
-  if (!/<input/i.test(content) || !/<select/i.test(content)) {
-    errors.push('Doorway Page Risk: Missing in-article interactive playground (<input> and <select>)! Will trigger 4.5 pt deduction.');
+  // Check Interactive elements (<select>, <input>, <button> with >= 3 total controls)
+  const interactiveCount = (content.match(/<(input|select|button)\b/gi) || []).length;
+  if (!/<input/i.test(content) || !/<select/i.test(content) || !/<button/i.test(content) || interactiveCount < 3) {
+    errors.push(`Doorway Page Risk: Interactive playground needs <input>, <select>, and <button type="button"> (>=3 controls, found ${interactiveCount})! Otherwise Page Coach deducts 4.5 pts.`);
   }
 
   // Check .cta-card
