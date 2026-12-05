@@ -35,7 +35,7 @@ keyTakeaways:
 
 Developers searching for **Qwen4-35B-A3B API** pricing, context limits, and local VRAM requirements need a clear procurement answer: when does a 3B-active MoE endpoint replace heavier 27B–72B tiers, and when should you route directly to [Qwen4-Max](/blog/qwen-4-max-benchmark-api-reddit/)?
 
-Backed by the [Qwen4-35B-A3B Hugging Face Repository](https://huggingface.co/Qwen/Qwen4-35B-A3B) and [OpenRouter Model Listing](https://openrouter.ai/qwen/qwen4-35b-a3b), this guide separates **official specifications**, **third-party benchmarks**, and **editorial routing recommendations**.
+Backed by the [Qwen4-35B-A3B Hugging Face Repository](https://huggingface.co/Qwen/Qwen4-35B-A3B) and [OpenRouter Model Listing](https://openrouter.ai/qwen/qwen4-35b-a3b), this guide separates **official specifications**, **third-party benchmarks**, and **editorial routing recommendations**. *Editorial disclosure: Published by APIVEL (an API gateway provider); verify live rates and policies on your target host.*
 
 ```mermaid
 flowchart TD
@@ -51,7 +51,7 @@ flowchart TD
 
 Per the official [Hugging Face model card](https://huggingface.co/Qwen/Qwen4-35B-A3B), the 35B-A3B checkpoint pairs sparse MoE routing with a hybrid linear-and-sparse attention stack designed for long-context efficiency:
 
-* **Active Parameter Footprint** *(Official specification)*: 35B total parameters with **3B active parameters per forward pass**, supplemented by a ~20B n-gram embedding table and a 2B Multi-Token Prediction (MTP) module.
+* **Active Parameter Footprint** *(Official specification)*: ~35B main parameters with **~3.8B active parameters per token** (commonly simplified as 3B-active), supplemented by a ~20.5B n-gram embedding table and a ~2B Multi-Token Prediction (MTP) module.
 * **Gated DeltaNet + QSA Layout** *(Official specification)*: 40 transformer layers arranged in a 3:1 ratio of Gated DeltaNet linear attention blocks to Qwen Sparse Attention (QSA) blocks, shrinking KV-cache memory across **1M-token** sessions.
 * **Multimodal &amp; Open Weights** *(Official specification)*: Native text, image, and video processing under **Apache 2.0**, with day-0 support in vLLM, SGLang, Ollama, LM Studio, and `llama.cpp`.
 
@@ -63,12 +63,12 @@ Independent evaluations and managed API marketplaces position **Qwen4-35B-A3B** 
 
 | Metric / Benchmark | Qwen4-35B-A3B | Peer Reference | Source &amp; Label |
 | :--- | :--- | :--- | :--- |
-| **Cloud API Pricing** | **$0.06 In / $0.36 Out** | Qwen4-Max: $1.50 / $4.50 | Market rate ([OpenRouter](https://openrouter.ai/qwen/qwen4-35b-a3b)) |
-| **DataAnalyticsBench** | **~79% (34/43 tasks)** | ~$0.15/run (~15s median/q) | Third-party (Plotly evaluation) |
-| **Under-150B Open Tier** | **Top-ranked vs. Qwen3.8-27B** | Outperforms 27B dense peers | Third-party (Artificial Analysis) |
-| **Local 4-Bit Quantization** | **21–25 GB VRAM/RAM** | Fits RTX 4090/5090 or Mac Studio | Community GGUF (Unsloth / `llama.cpp`) |
+| **Cloud API Pricing** | **$0.06 In / $0.36 Out** (`$0.003` cache read / `$0.075` write) | Qwen4-Max: $1.50 / $4.50 | Provider-level ([OpenRouter](https://openrouter.ai/qwen/qwen4-35b-a3b)) |
+| **DataAnalyticsBench** | **79% (34/43 tasks) · Rank 48/65** | Audits `1/3`, Hidden Patterns `1/5`, ~$0.15/run | Third-party (Plotly evaluation) |
+| **Under-150B Open Tier** | **Competitive vs. Qwen3.8-27B** | Outperforms 27B dense peers on throughput | Third-party (Artificial Analysis) |
+| **Local 4-Bit Quantization** | **21–25 GB weights (~34 GB full)** | 24GB GPU + RAM offload, or 64GB Mac | Community GGUF &amp; Plotly notes |
 
-*Methodology note: Managed rates ($0.06/$0.36 per 1M tokens) reflect standard serverless API tiers as of December 5, 2026; dedicated enterprise endpoints or custom rate limits may vary by provider.*
+*Methodology note: Provider-level rates ($0.06/$0.36 per 1M tokens) reflect OpenRouter listings as of December 5, 2026; dedicated enterprise tiers vary. On Plotly's DataAnalyticsBench, Qwen4-35B-A3B offers competitive low-cost analytics throughput rather than state-of-the-art accuracy.*
 
 ## Decision Matrix: When to Use Qwen4-35B-A3B API (and When Not To)
 
@@ -85,7 +85,7 @@ This 3B-active architecture excels at structured, high-volume workloads where to
 ### Key Limitations to Weigh Before Deploying
 
 1. **3B Active Reasoning Ceiling**: On ambiguous multi-file coding tickets or formal verification, 3B active parameters can require more retries than dense 72B+ or flagship MoE models—always track **Cost Per Successful Task**.
-2. **21–25 GB Local Memory Floor**: Although the n-gram embedding table offloads cleanly, 4-bit GGUF builds still exceed 16GB consumer GPUs, pushing smaller laptops toward cloud APIs.
+2. **21–25 GB Core Weights (~34 GB Full Load)**: Quantized 4-bit GGUF weights take 21–25 GB, while full n-gram loading and runtime KV-cache overhead reach ~34 GB—requiring a 24GB GPU with RAM offload or 64GB unified memory, pushing 16GB laptops toward cloud APIs.
 3. **Gateway Feature Parity**: Verify whether your chosen API host exposes native video inputs and exact 1M-context window limits before cutting over production pipelines.
 
 ## Interactive Qwen4-35B-A3B API Cost Calculator
