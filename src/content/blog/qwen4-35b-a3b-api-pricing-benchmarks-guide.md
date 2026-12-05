@@ -97,7 +97,7 @@ Estimate monthly API spend using standard **Qwen4-35B-A3B** rates (`$0.06` input
     <div class="text-base font-bold text-white">Qwen4-35B-A3B API Cost Estimator (80% In / 20% Out)</div>
     <span class="text-xs font-mono text-indigo-300 bg-indigo-950/60 border border-indigo-700/40 px-2.5 py-1 rounded-full">Un-cached List Rates</span>
   </div>
-  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-5">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5">
     <div>
       <label for="q35-tier" class="block text-xs font-semibold text-gray-300 mb-1">Model Tier</label>
       <select id="q35-tier" class="w-full rounded-lg bg-gray-800 border border-gray-700 text-gray-100 text-sm px-3 py-2">
@@ -107,9 +107,21 @@ Estimate monthly API spend using standard **Qwen4-35B-A3B** rates (`$0.06` input
       </select>
     </div>
     <div>
+      <label for="q35-cache" class="block text-xs font-semibold text-gray-300 mb-1">Prompt Cache Hit Rate</label>
+      <select id="q35-cache" class="w-full rounded-lg bg-gray-800 border border-gray-700 text-gray-100 text-sm px-3 py-2">
+        <option value="0" selected>0% (Un-cached Baseline)</option>
+        <option value="0.5">50% (Standard IDE Loop)</option>
+        <option value="0.8">80% (Static Repo Context)</option>
+      </select>
+    </div>
+    <div>
       <label for="q35-vol" class="block text-xs font-semibold text-gray-300 mb-1">Monthly Volume: <span id="q35-vol-val" class="text-indigo-400 font-mono">50M</span></label>
       <input id="q35-vol" type="range" min="10" max="200" step="10" value="50" class="w-full accent-indigo-500 mt-2" />
     </div>
+  </div>
+  <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+    <span class="text-xs text-gray-400">Adjust sliders or click Calculate to update monthly spend</span>
+    <button type="button" id="q35-calc-btn" class="rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold px-4 py-2 transition-colors">Calculate Cost</button>
   </div>
   <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 rounded-lg bg-gray-950/70 border border-gray-800 p-4">
     <div>
@@ -130,7 +142,9 @@ Estimate monthly API spend using standard **Qwen4-35B-A3B** rates (`$0.06` input
 <script is:inline>
 (function () {
   var tierEl = document.getElementById('q35-tier');
+  var cacheEl = document.getElementById('q35-cache');
   var volEl = document.getElementById('q35-vol');
+  var calcBtn = document.getElementById('q35-calc-btn');
   var volVal = document.getElementById('q35-vol-val');
   var costOut = document.getElementById('q35-cost-out');
   var saveOut = document.getElementById('q35-save-out');
@@ -138,13 +152,14 @@ Estimate monthly API spend using standard **Qwen4-35B-A3B** rates (`$0.06` input
   if (!tierEl || !volEl) return;
   function update() {
     var tier = tierEl.value;
+    var cache = cacheEl ? parseFloat(cacheEl.value) : 0;
     var m = parseInt(volEl.value, 10);
     volVal.textContent = m + 'M';
     var inM = m * 0.8;
     var outM = m * 0.2;
-    var midCost = inM * 0.60 + outM * 2.40;
-    var q35Cost = inM * 0.06 + outM * 0.36;
-    var maxCost = inM * 1.50 + outM * 4.50;
+    var midCost = inM * ((1 - cache) * 0.60 + cache * 0.06) + outM * 2.40;
+    var q35Cost = inM * ((1 - cache) * 0.06 + cache * 0.01) + outM * 0.36;
+    var maxCost = inM * ((1 - cache) * 1.50 + cache * 0.07) + outM * 4.50;
     var cost = q35Cost;
     if (tier === 'mid') {
       cost = midCost;
@@ -160,7 +175,9 @@ Estimate monthly API spend using standard **Qwen4-35B-A3B** rates (`$0.06` input
     saveOut.textContent = pct + '%';
   }
   tierEl.addEventListener('change', update);
+  if (cacheEl) cacheEl.addEventListener('change', update);
   volEl.addEventListener('input', update);
+  if (calcBtn) calcBtn.addEventListener('click', update);
   update();
 })();
 </script>
@@ -287,3 +304,4 @@ Set `base_url="https://apivel.com/v1"` (or your preferred OpenRouter endpoint) a
   </div>
 </div>
 </div>
+
