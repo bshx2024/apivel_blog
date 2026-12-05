@@ -420,7 +420,7 @@ bun scripts/check-no-circular.cjs
 
 ### Gate 4: 知识库与动作日志归档
 1. **GEO 知识库更新**：在 `public/llms.txt` 的 `## Core Model & Persistent Agent Guides` 下登记新文章的权威大模型检索摘要。
-2. **动作日志归档**：在 `SEO_ACTION_LOG.md` 记录立项背景、主攻词、优化动作与 14 天因果响应假设。
+2. **动作日志归档（含发布后外链与收录冷启动自动记账）**：在 `SEO_ACTION_LOG.md` 记录立项背景、主攻词、优化动作与 14 天因果响应假设；**每次完成发布后的 GSC/Bing 提交、Hugging Face / Reddit 过桥页留评或比价目录站入驻邮件外联后，也必须自动在 `SEO_ACTION_LOG.md` 补记一行动作记录并推送至 `origin main`**，确保 14 天复盘链路不断档。
 3. **关键词计划同步**：在 `KEYWORD_PLAN.md` 将状态更新为 `Published`。
 
 ### Gate 5: 编译测试与强制远程推送 (Windows 环境防坑指南与自动化部署)
