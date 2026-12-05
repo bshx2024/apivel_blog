@@ -24,6 +24,8 @@ keyTakeaways:
     highlight: true
 ---
 
+*Editorial disclosure: Published by APIVEL, an API gateway provider; trial credits and gateway packs in this guide are APIVEL commercial offers.*
+
 <div class="my-8 rounded-xl border border-primary/20 bg-primary/5 p-6 backdrop-blur-sm">
   <div class="flex items-center gap-2 text-primary font-semibold text-lg mb-2">
     <span>Quick Verdict: Qwen4-35B-A3B API Evaluation &amp; Deployment Guide</span>
@@ -35,7 +37,7 @@ keyTakeaways:
 
 Developers searching for **Qwen4-35B-A3B API** pricing, context limits, and local VRAM requirements need a clear procurement answer: when does a 3B-active MoE endpoint replace heavier 27B–72B tiers, and when should you route directly to [Qwen4-Max](/blog/qwen-4-max-benchmark-api-reddit/)?
 
-Backed by the [Qwen4-35B-A3B Hugging Face Repository](https://huggingface.co/Qwen/Qwen4-35B-A3B) and [OpenRouter Model Listing](https://openrouter.ai/qwen/qwen4-35b-a3b), this guide separates **official specifications**, **third-party benchmarks**, and **editorial routing recommendations**. *Editorial disclosure: Published by APIVEL (an API gateway provider); verify live rates and policies on your target host.*
+Backed by the [Qwen4-35B-A3B Hugging Face Repository](https://huggingface.co/Qwen/Qwen4-35B-A3B) and [OpenRouter Model Listing](https://openrouter.ai/qwen/qwen4-35b-a3b), this guide separates **official specifications**, **third-party benchmarks**, and **editorial routing recommendations**.
 
 ```mermaid
 flowchart TD
@@ -85,7 +87,7 @@ This 3B-active architecture excels at structured, high-volume workloads where to
 ### Key Limitations to Weigh Before Deploying
 
 1. **3B Active Reasoning Ceiling**: On ambiguous multi-file coding tickets or formal verification, 3B active parameters can require more retries than dense 72B+ or flagship MoE models—always track **Cost Per Successful Task**.
-2. **21–25 GB Core Weights (~34 GB Full Load)**: Quantized 4-bit GGUF weights take 21–25 GB, while full n-gram loading and runtime KV-cache overhead reach ~34 GB—requiring a 24GB GPU with RAM offload or 64GB unified memory, pushing 16GB laptops toward cloud APIs.
+2. **21–25 GB Core Weights (~34 GB Full Weights + KV-Cache)**: Specific 4-bit GGUF core weights occupy 21–25 GB, while full 4-bit weights including embedding/MTP parameters total ~34 GB—plus separate runtime KV-cache and compute buffers, requiring 24GB GPUs with RAM offload or 64GB unified memory.
 3. **Gateway Feature Parity**: Verify whether your chosen API host exposes native video inputs and exact 1M-context window limits before cutting over production pipelines.
 
 ## Interactive Qwen4-35B-A3B API Cost Calculator
