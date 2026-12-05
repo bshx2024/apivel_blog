@@ -32,6 +32,18 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-05 (Second Action: `Qwen4-35B-A3B` 过桥页外链、比价站入驻申请与收录提交)
+* **分类**：🔗📊 [过桥页外链、GEO 引用源拓展与双端收录]
+* **动作详情**：
+  * **收录提交**：完成 GSC (`URL Inspection → Request Indexing`) 与 Bing (`URL Submission`) 提交。
+  * **Hugging Face 过桥页**：在 `huggingface.co/Qwen/Qwen4-35B-A3B` Community 发布技术讨论帖 `#73`（附内页链接），并在账号主页 (`penghua-ai`) 挂载 `https://apivel.com`。
+  * **比价聚合站入驻外联**：向 ChatGPT 核心引用源 **ProviderBench** (`marius@eyloo.com`) 与 **Respan** (`team@respan.ai`) 发送供应商收录申请邮件（突出 PayPal、零 KYC 与 `$0.20` 试用）。
+* **影响页面**：
+  * `https://apivel.com/blog/qwen4-35b-a3b-api-pricing-benchmarks-guide/`
+  * `https://apivel.com`
+* **14 天因果响应假设**：
+  * 加速新页面进入 Google / Bing / `OAI-SearchBot` 索引，并通过 Hugging Face 讨论区与比价目录站建立外部品牌锚点，提升 ChatGPT 检索推荐率。
+
 ### 2026-12-05 (First Action: `Qwen4-35B-A3B API` 35B MoE/3B Active 评测与选型指南上线)
 * **分类**：📝🔗 [高性价比 MoE 热点首发、GEO 诚实架构、可复现计算器与双向织网]
 * **动作详情**：
