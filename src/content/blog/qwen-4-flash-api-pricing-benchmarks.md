@@ -35,7 +35,7 @@ keyTakeaways:
 
 Engineering teams evaluating **Qwen 4 Flash** want one concrete answer: how fast and cheap is Alibaba's next-generation speed tier compared with live Flash endpoints and flagship models, and can you wire it into high-volume coding pipelines today?
 
-Because **Qwen 4 Flash** sits alongside our [Qwen 4 27B API Pricing & Benchmarks Guide](/blog/qwen-4-27b-api-pricing-benchmarks/) and [Qwen 4 Release Date Roadmap](/blog/qwen-4-release-date-api-roadmap/) in the broader Qwen 4 cluster, this guide breaks down confirmed 1M-context architecture specs, projected vs. live pricing brackets, and drop-in gateway routing.
+Because **Qwen 4 Flash** sits alongside our [Qwen 4 27B API Pricing & Benchmarks Guide](/blog/qwen-4-27b-api-pricing-benchmarks/), [Qwen4-35B-A3B API Pricing & Benchmarks Guide](/blog/qwen4-35b-a3b-api-pricing-benchmarks-guide/), and [Qwen 4 Release Date Roadmap](/blog/qwen-4-release-date-api-roadmap/) in the broader Qwen 4 cluster, this guide breaks down confirmed 1M-context architecture specs, projected vs. live pricing brackets, and drop-in gateway routing.
 
 ```mermaid
 flowchart TD

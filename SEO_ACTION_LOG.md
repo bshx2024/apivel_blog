@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-05 (First Action: `Qwen4-35B-A3B API` 35B MoE/3B Active 评测与选型指南上线)
+* **分类**：📝🔗 [高性价比 MoE 热点首发、GEO 诚实架构、可复现计算器与双向织网]
+* **动作详情**：
+  * **热点首发**：针对 `Qwen4-35B-A3B`（35B 总参 / 3B 激活、Gated DeltaNet + QSA 3:1 混合注意力、1M 上下文、Apache 2.0、`$0.06/$0.36` 定价、`DataAnalyticsBench` ~79%、本地 4-bit GGUF 需 21–25 GB VRAM），上线 `/blog/qwen4-35b-a3b-api-pricing-benchmarks-guide/`。
+  * **GEO 信用合规**：内置可复现费用计算公式（`50M` 默认 `$6.00` vs `$48.00`）、同款模型代码示例（`model="qwen4-35b-a3b"`）、`Local GGUF vs Qwen Cloud/OpenRouter vs APIVEL` 横向对比表及 `Editorial disclosure`。
+  * **双向织网与注册**：作者轮换为 `Alex Rivera`；加入 `hasCustomWidget` 去重；与 `qwen-4-27b-api-pricing-benchmarks.md`、`qwen-4-flash-api-pricing-benchmarks.md` 双向互链，并同步更新 `public/llms.txt`。
+* **影响页面**：
+  * `https://apivel.com/blog/qwen4-35b-a3b-api-pricing-benchmarks-guide/`
+* **14 天因果响应假设**：
+  * 抢占 `Qwen4-35B-A3B API`、`Qwen4-35B-A3B pricing`、`Qwen4-35B-A3B VRAM` 搜索意图，同时承接 8GB–16GB 本地硬件受限开发者向 APIVEL 云端试用转化。
+
 ### 2026-12-04 (First Action: `minimax m4` 2.74T MoE 首发评测 + GEO 决策树上线)
 * **分类**：📝🔗 [首发蓝海热点、GEO 选型规则、可交互模拟器与双向织网]
 * **动作详情**：
