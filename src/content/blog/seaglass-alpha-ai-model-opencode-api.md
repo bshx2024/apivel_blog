@@ -33,7 +33,7 @@ keyTakeaways:
   </p>
 </div>
 
-Developers evaluating **Seaglass Alpha** across `r/opencode` and terminal coding forums are testing the latest stealth LLM drop on OpenCode Zen. Positioned alongside earlier anonymous previews like Tidepool Alpha and our [HungerG AI Model investigation](/blog/hungerg-ai-model-qoder-opencode-api/), `seaglass-alpha-free` pairs a 1M-token context window with strong multi-file reasoning at zero upfront cost.
+Developers evaluating **Seaglass Alpha** across `r/opencode` and terminal coding forums are testing the latest stealth LLM drop on OpenCode Zen. Positioned alongside earlier anonymous previews like Tidepool Alpha, our [Tinsel Alpha API Guide](/blog/tinsel-alpha-api-specs-free-limits-guide/), and our [HungerG AI Model investigation](/blog/hungerg-ai-model-qoder-opencode-api/), `seaglass-alpha-free` pairs a 1M-token context window with strong multi-file reasoning at zero upfront cost.
 
 Before wiring an unnamed stealth endpoint into daily engineering workflows, however, teams need clarity on three operational realities: daily token ceilings, confidentiality system prompts, and prompt-training data retention.
 
