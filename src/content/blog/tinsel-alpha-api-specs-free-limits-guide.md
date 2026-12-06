@@ -77,7 +77,7 @@ In day-to-day agent loops, pairing a frontier planner with this stealth worker k
 
 ### Key Limitations Before Shipping to Production
 
-1. **Prompt Retention for Evaluation**: Free stealth endpoints log prompts and completions for model feedback—never send proprietary source code, API keys, or regulated customer files.
+1. **Prompt Retention &amp; Sharing ([Stealth EULA](https://openrouter.ai/terms/stealth))**: Free stealth endpoints may retain and share prompts/completions with the anonymous model provider for evaluation (even when listed as not used for training)—never send proprietary source code, API keys, or regulated customer files.
 2. **Locked Max Reasoning Latency**: At roughly ~25 tokens/second with max thinking enabled, interactive IDE autocomplete feels sluggish compared with dedicated Flash tiers.
 3. **Ephemeral Availability &amp; Geo-Gating**: Stealth previews regularly sunset, rename, or enforce regional blocks without migration notice, requiring a fallback endpoint in production harnesses.
 
@@ -92,7 +92,7 @@ In day-to-day agent loops, pairing a frontier planner with this stealth worker k
 
 ## Interactive Tinsel Alpha Cost &amp; Privacy Fallback Estimator
 
-Compare **$0** stealth preview usage against a **50/50 Hybrid split** (keeping public tests on free preview and private repos on a `$0.15/$0.47` zero-retention Flash pool) and **100% Zero-Retention**. **Reproducible formula**: `80% input` + `20% output`, un-cached. At `50M` monthly tokens: `100% Stealth Free = $0.00` (with prompt retention), `50/50 Hybrid = (20M × $0.15) + (5M × $0.47) = $5.35`, and `100% Zero-Retention = (40M × $0.15) + (10M × $0.47) = $10.70`:
+Compare **$0** stealth preview usage against a **50/50 Hybrid split by token volume** (keeping public tests on free preview and private repos on a `$0.15/$0.47` zero-retention Flash pool) and **100% Zero-Retention**. **Reproducible formula**: `80% input` + `20% output`, un-cached, split `50/50` by token volume. At `50M` monthly tokens: `100% Stealth Free = $0.00` (with prompt retention), `50/50 Hybrid = (20M × $0.15) + (5M × $0.47) = $5.35`, and `100% Zero-Retention = (40M × $0.15) + (10M × $0.47) = $10.70`:
 
 <div class="my-8 rounded-xl border border-indigo-500/30 bg-gray-900/90 p-6 shadow-xl">
   <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
@@ -225,7 +225,7 @@ print("Usage:", resp.usage)
 | :--- | :--- | :--- | :--- |
 | **Model &amp; Origin** | `stealth/tinsel-alpha:free` (undisclosed lab) | Integrated IDE stealth drop | Unified OpenAI-compatible model pool |
 | **Pricing &amp; Billing** | `$0/M` during preview (cards/USDC on OR) | Free promotional IDE quota | Pay-as-you-go (`$0.20` trial, PayPal &amp; cards) |
-| **Prompt Privacy** | Prompts retained for feedback/eval | Preview logging terms apply | Zero-retention commercial gateway policies |
+| **Prompt Privacy** | Retained/shared per Stealth EULA (not for training) | Preview logging terms apply | Zero-retention commercial terms ([Privacy Policy](https://apivel.com/privacy)) |
 | **Latency &amp; SLA** | ~25 tok/s; no uptime SLA; geo-gated | Shared promotional queues | Multi-region routing; test P50/P95 per region |
 | **Failover Readiness** | Sunsets without migration notice | Single harness lock-in | Single-key fallback across Flash &amp; Max tiers |
 
