@@ -1,7 +1,7 @@
 ---
 title: "Qwen 4 35B GGUF: Quantization Sizes, VRAM & Ollama Guide"
 metaTitle: "Qwen 4 35B GGUF: VRAM, Quantization & Setup | APIVEL"
-description: "Qwen 4 35B GGUF guide: Q4_K_M (37.31 GB) vs Q2_K/Q8_0 sizes, 42-46 GB total RAM/VRAM limits, llama.cpp & Ollama setup, n-gram offload, and cloud fallback."
+description: "Qwen 4 35B GGUF guide: bartowski Q4_K_M (37.31 GB) vs ggml-org (32.9 GB / Q2_K 27.9 GB), planning estimates, llama.cpp & Ollama setup, and cloud fallback."
 date: "2026-12-06T21:35:00Z"
 author: "Elena Rostova"
 authorTitle: "Principal Inference & Systems Engineer, APIVEL"
@@ -11,10 +11,10 @@ lang: "en"
 tags: ["Qwen 4 35B GGUF", "Qwen4-35B-A3B-GGUF", "llama.cpp", "Ollama", "Unsloth", "APIVEL"]
 keyTakeaways:
   - label: "Q4_K_M File Size"
-    value: "37.31 GB (Requires ~42–46 GB Combined RAM/VRAM)"
+    value: "37.31 GB (bartowski) / ~32.9 GB (ggml-org PLE lazy-load)"
     isCode: false
   - label: "24GB GPU Option"
-    value: "Q2_K (~17–20 GB) or Partial CPU/RAM Offload via llama.cpp"
+    value: "Partial GPU + System RAM Offload via llama.cpp (-ngl)"
     isCode: false
   - label: "GGUF Maintainers"
     value: "bartowski, ggml-org, unsloth & lmstudio-community"
@@ -31,7 +31,7 @@ keyTakeaways:
     <span>Quick Verdict: Qwen 4 35B GGUF Hardware &amp; Quantization Reality</span>
   </div>
   <p class="text-base text-gray-200 leading-relaxed m-0">
-    Running <strong>Qwen 4 35B GGUF</strong> locally requires sizing for the full ~57B checkpoint footprint—35B main MoE weights plus a ~20.5B n-gram embedding table and ~2B MTP module. Standard <code>Q4_K_M</code> weighs <strong>37.31 GB</strong> and needs <strong>~42–46 GB combined RAM/VRAM</strong> (ideal for 64GB Macs), whereas 24GB GPUs require <code>Q2_K</code> (~17–20 GB), Unsloth's dynamic <code>UD-IQ4_XS</code>, or partial RAM offloading. For cloud serverless pricing instead of local hosting, see our [Qwen4-35B-A3B API Guide](/blog/qwen4-35b-a3b-api-pricing-benchmarks-guide/). <em>Published &amp; verified December 6, 2026.</em>
+    Running <strong>Qwen 4 35B GGUF</strong> locally requires sizing for the full ~57B checkpoint footprint—35B main MoE weights plus a ~20.5B n-gram embedding table and ~2B MTP module. File sizes vary by maintainer: <code>bartowski</code>'s <code>Q4_K_M</code> weighs <strong>37.31 GB</strong> (planning estimate ~42–46 GB with overhead), while <code>ggml-org</code> lists <code>Q4_K_M</code> at <strong>~32.9 GB</strong> with PLE disk lazy-loading and <code>Q2_K</code> at <strong>~27.9 GB</strong>. Single 24GB GPUs require partial RAM offloading. For cloud serverless pricing instead of local hosting, see our [Qwen4-35B-A3B API Guide](/blog/qwen4-35b-a3b-api-pricing-benchmarks-guide/). <em>Published December 6, 2026 (file sizes checked against bartowski &amp; ggml-org listings).</em>
   </p>
 </div>
 
@@ -43,7 +43,7 @@ Backed by official GGUF releases from [bartowski](https://huggingface.co/bartows
 flowchart TD
     Rig["Your Local Machine"] --> Mem{"Combined RAM + VRAM?"}
     Mem -->|"16 GB Laptop"| Cloud["Too Small for Q4_K_M (~37.31 GB)<br/>Use Cloud API Fallback"]
-    Mem -->|"24 GB GPU + 32 GB RAM"| Split["Q2_K (~18 GB) or UD-IQ4_XS<br/>Partial GPU + RAM Offload"]
+    Mem -->|"24 GB GPU + 32 GB RAM"| Split["Partial GPU + System RAM Offload<br/>llama.cpp -ngl · PLE Lazy-Loading"]
     Mem -->|"48–64 GB Mac / Multi-GPU"| Full["Q4_K_M (37.31 GB)<br/>~42–46 GB Total · Smooth Metal/CUDA"]
 ```
 
@@ -51,12 +51,13 @@ flowchart TD
 
 Unlike dense checkpoints, **this GGUF release** bundles both the 35B sparse MoE backbone and the ~20.5B n-gram table. Total memory must cover the quantized file plus runtime KV-cache overhead:
 
-| Quantization Tier | File Size | Min Combined RAM/VRAM | Target Hardware | Source &amp; Label |
+| Quantization Tier | File Size (By Repo) | Planning Estimate (With Overhead) | Target Hardware | Source &amp; Label |
 | :--- | :--- | :--- | :--- | :--- |
-| **`Q2_K` / Low-Bit** | **~17–20 GB** | **~22–25 GB** | Single 24GB GPU (RTX 4090/5090) | Community / Unsloth notes |
-| **`Q4_K_M` (Standard)** | **37.31 GB** | **~42–46 GB** | **64GB Mac Studio / High-RAM PC** | Hugging Face (`bartowski` / `ggml-org`) |
-| **`Q8_0` (Near-Lossless)** | **~60.00 GB** | **~70+ GB** | Dual 48GB GPUs / 96GB+ Mac | Hugging Face (`bartowski`) |
-| **`BF16` (Unquantized)** | **~112.81 GB** | **~130+ GB** | Multi-GPU Enterprise Node | Hugging Face (`ggml-org`) |
+| **`Q2_K` (`ggml-org`)** | **~27.9 GB** | **~33–36 GB** | 24GB GPU + System RAM Offload | Hugging Face (`ggml-org`) |
+| **`Q4_K_M` (`ggml-org`)** | **~32.9 GB** *(PLE lazy-load)* | **~38–42 GB** | 48–64GB Mac / High-RAM PC | Hugging Face (`ggml-org`) |
+| **`Q4_K_M` (`bartowski`)** | **37.31 GB** | **~42–46 GB** | **64GB Mac Studio / High-RAM PC** | Hugging Face (`bartowski`) |
+| **`Q8_0` (`bartowski`)** | **60.00 GB** | **~70+ GB** | Dual 48GB GPUs / 96GB+ Mac | Hugging Face (`bartowski`) |
+| **`BF16` (`bartowski`)** | **112.81 GB** | **~130+ GB** | Multi-GPU Enterprise Node | Hugging Face (`bartowski`) |
 
 ### Which GGUF Repository Should You Download?
 
@@ -68,18 +69,18 @@ Unlike dense checkpoints, **this GGUF release** bundles both the 35B sparse MoE 
 
 On a single 24GB RTX 4090 or 7900 XTX, the 37.31 GB medium 4-bit build cannot fit entirely inside VRAM. However, `llama.cpp` and Ollama still let you run it without buying a second GPU:
 
-1. **Offload N-Gram Tables to System RAM / SSD**: Keep active MoE attention layers on the GPU (`-ngl`) while memory-mapping the large n-gram table in host RAM.
-2. **Use `Q2_K` or Unsloth Dynamic Quants**: Dropping to ~18–22 GB keeps the entire model inside 24GB VRAM, preserving high token/s decode speed by keeping router and attention tensors in higher precision while compressing FFN experts.
+1. **Offload N-Gram Tables to System RAM / SSD**: Keep active MoE attention layers on the GPU (`-ngl`) while memory-mapping or lazy-loading the PLE n-gram table in host RAM/SSD.
+2. **Check Exact Dynamic Quant Sizes**: Before assuming any dynamic quant fits inside a single 24GB VRAM card, verify the exact file size in the Hugging Face repo—even `ggml-org` `Q2_K` sits at ~27.9 GB.
 3. **Compare Against 27B Dense Tiers**: If you strictly need single-card 24GB fit with zero CPU offload, check our [Qwen 4 27B Pricing &amp; Hardware Guide](/blog/qwen-4-27b-api-pricing-benchmarks/).
 
 ### Honest Local Limitations to Expect
 
 * **CPU Offload Latency Cliff**: Once attention layers or KV cache spill over PCIe into system DDR4/DDR5 RAM, generation speed drops sharply from ~40 tok/s down to single-digit tokens/second on long prompts.
-* **Low-Bit Coding Degradation**: Aggressive `Q2_K` compression fits 24GB cards easily, yet multi-file syntax precision and tool-calling reliability degrade noticeably compared with 4-bit or cloud BF16/FP8 endpoints.
+* **Low-Bit Coding Degradation**: Aggressive `Q2_K` (~27.9 GB) compression still exceeds 24GB VRAM while degrading multi-file syntax precision and tool-calling reliability compared with 4-bit or cloud BF16/FP8 endpoints.
 
 ## Interactive Qwen 4 35B GGUF Memory &amp; Hardware Fit Calculator
 
-Check whether your machine can run this local checkpoint smoothly or requires RAM offloading. **Reproducible formula**: `Total Memory = Quant File Size + Base Runtime (~5.0 GB) + KV Overhead (~0.12 GB per 1K context)`. At default 4-bit medium (`37.31 GB`) and `32K` context: `37.31 + 5.0 + (32 × 0.12) = 46.15 GB`:
+Use this **conservative planning estimate** (not a measured hardware minimum) to size your machine. Note that on x86 PCs, VRAM and system RAM are separate pools, and `ggml-org` PLE lazy-loading reduces resident RAM. **Reproducible formula**: `Planning Estimate = Quant File Size + Base Runtime (~5.0 GB) + KV Overhead (~0.12 GB per 1K context)`. At default `bartowski` 4-bit medium (`37.31 GB`) and `32K` context: `37.31 + 5.0 + (32 × 0.12) = 46.15 GB`:
 
 <div class="my-8 rounded-xl border border-indigo-500/30 bg-gray-900/90 p-6 shadow-xl">
   <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
@@ -90,9 +91,10 @@ Check whether your machine can run this local checkpoint smoothly or requires RA
     <div>
       <label for="gg-quant" class="block text-xs font-semibold text-gray-300 mb-1">Quantization Format</label>
       <select id="gg-quant" class="w-full rounded-lg bg-gray-800 border border-gray-700 text-gray-100 text-sm px-3 py-2">
-        <option value="18.5">Q2_K / Low-Bit (~18.5 GB)</option>
-        <option value="37.31" selected>Q4_K_M Standard (37.31 GB)</option>
-        <option value="60.0">Q8_0 High-Precision (60.0 GB)</option>
+        <option value="27.9">Q2_K ggml-org (~27.9 GB)</option>
+        <option value="32.9">Q4_K_M ggml-org (~32.9 GB)</option>
+        <option value="37.31" selected>Q4_K_M bartowski (37.31 GB)</option>
+        <option value="60.0">Q8_0 bartowski (60.00 GB)</option>
       </select>
     </div>
     <div>
@@ -174,37 +176,37 @@ Using `llama.cpp` on a 24GB GPU + 32GB+ RAM workstation, offload the core layers
   -hf bartowski/Qwen4-35B-A3B-GGUF:Q4_K_M \
   --ctx-size 32768 \
   --n-gpu-layers 32 \
-  --flash-attn \
+  --flash-attn on \
   --port 8080
 
-# 2. Or pull a community Ollama GGUF build directly
+# 2. Or pull a community Ollama GGUF build (requires Ollama build with qwen4_moe support)
 ollama run hf.co/unsloth/Qwen4-35B-A3B-GGUF:Q4_K_M
 ```
 
 ### Local GGUF Tuning Checklist
 
-* **Enable Flash Attention (`--flash-attn`)**: Cuts KV-cache memory growth when pushing context past `32K` tokens.
-* **Adjust `-ngl` on 24GB Cards**: Lower `--n-gpu-layers` if you hit CUDA OOM errors so excess layers spill gracefully into system RAM.
+* **Use Recent `llama.cpp` (`qwen4_moe`)**: Ensure your `llama.cpp` or Ollama build supports `qwen4_moe`, and tune `--n-gpu-layers` based on your actual VRAM rather than assuming `32` layers fit 24GB cards.
+* **Enable Flash Attention (`--flash-attn on`)**: Reduces KV-cache memory growth on supported CUDA/Metal backends when pushing context past `32K` tokens.
 * **Verify Checksums &amp; `mmap`**: Keep the GGUF file on an NVMe SSD so `llama.cpp` lazy-loading stays responsive; on 64GB Apple Silicon Macs, Metal unified memory avoids PCIe copies altogether.
 
 ## Local GGUF vs. Cloud API Fallback: Which Fits Your Rig?
 
 | Deployment Option | Memory / Hardware Needed | Cost &amp; Billing | Throughput &amp; Trade-Off |
 | :--- | :--- | :--- | :--- |
-| **Local 4-Bit Medium** | **~42–46 GB RAM/VRAM** | $0 per token (hardware capex) | 100% air-gapped privacy; slower on CPU offload |
-| **Local `Q2_K` / `UD-IQ4_XS`** | **~22–25 GB VRAM** | $0 per token (24GB GPU) | Fast single-GPU decode; slight quality drop |
-| **Cloud API (`qwen4-35b-a3b`)** | **Zero local GPU (16GB laptop OK)** | **$0.06 In / $0.36 Out per 1M** | 1M context without hardware upgrades ([API Guide](/blog/qwen4-35b-a3b-api-pricing-benchmarks-guide/)) |
+| **Local 4-Bit Medium** | **~38–46 GB (planning est.)** | $0 per token (hardware capex) | 100% air-gapped privacy; slower on CPU offload |
+| **Local `Q2_K` (`ggml-org`)** | **~27.9 GB file (~33–36 GB est.)** | $0 per token (offload needed on 24GB) | Lower perplexity; still exceeds 24GB VRAM alone |
+| **Qwen Cloud / OpenRouter** | **Zero local GPU (16GB laptop OK)** | **$0.06 In / $0.36 Out per 1M** | Direct 1M context ([API Guide](/blog/qwen4-35b-a3b-api-pricing-benchmarks-guide/)) |
 | **APIVEL Gateway** | **OpenAI SDK (`apivel.com/v1`)** | `$0.20` trial, PayPal &amp; global cards | Unified failover across Flash &amp; Max tiers |
 
 ## Frequently Asked Questions: Qwen 4 35B GGUF
 
 ### How Big Is the Qwen 4 35B GGUF Q4_K_M File?
 
-The standard `bartowski` and `ggml-org` `Q4_K_M` GGUF file is **37.31 GB**, requiring roughly **42–46 GB of combined RAM and VRAM** once runtime overhead and a 32K KV cache are included.
+The `bartowski` `Q4_K_M` GGUF file is **37.31 GB** (planning estimate ~42–46 GB with runtime and 32K KV overhead), whereas `ggml-org` lists `Q4_K_M` at **~32.9 GB** using PLE disk lazy-loading.
 
 ### Can I Run Qwen 4 35B GGUF on a 24GB RTX 4090?
 
-Yes, either by using **partial GPU + system RAM offloading** (`-ngl` in `llama.cpp`) for the 37.31 GB file, or by choosing a smaller `Q2_K` (~17–20 GB) or Unsloth dynamic `UD-IQ4_XS` quant that fits inside 24GB VRAM.
+Yes, by using **partial GPU + system RAM offloading** (`-ngl` in a `qwen4_moe`-enabled `llama.cpp` build). Even `ggml-org` `Q2_K` is ~27.9 GB, so a single 24GB card cannot hold full weights in VRAM alone.
 
 ### Will This Local Quant Run on a 16GB Laptop?
 
@@ -224,7 +226,7 @@ Use `llama.cpp` (`llama-server`) for fine-grained `-ngl` offloading and Flash At
       "name": "How Big Is the Qwen 4 35B GGUF Q4_K_M File?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The standard bartowski and ggml-org Q4_K_M GGUF file is 37.31 GB, requiring roughly 42-46 GB of combined RAM and VRAM once runtime overhead and a 32K KV cache are included."
+        "text": "The bartowski Q4_K_M GGUF file is 37.31 GB (planning estimate ~42-46 GB with runtime and 32K KV overhead), whereas ggml-org lists Q4_K_M at ~32.9 GB using PLE disk lazy-loading."
       }
     },
     {
@@ -232,7 +234,7 @@ Use `llama.cpp` (`llama-server`) for fine-grained `-ngl` offloading and Flash At
       "name": "Can I Run Qwen 4 35B GGUF on a 24GB RTX 4090?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, either by using partial GPU plus system RAM offloading (-ngl in llama.cpp) for Q4_K_M, or by choosing a smaller Q2_K (~17-20 GB) or Unsloth dynamic UD-IQ4_XS quant."
+        "text": "Yes, by using partial GPU plus system RAM offloading (-ngl in a qwen4_moe-enabled llama.cpp build). Even ggml-org Q2_K is ~27.9 GB, so a single 24GB card cannot hold full weights in VRAM alone."
       }
     },
     {
