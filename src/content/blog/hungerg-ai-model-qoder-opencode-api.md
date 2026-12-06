@@ -34,7 +34,7 @@ keyTakeaways:
 
 Developers investigating **HungerG AI model** across GitHub, Reddit, and terminal forums are tracking the viral stealth LLM that surged across Qoder and OpenCode on November 23, 2026. Free through November 30 (UTC+8), this unannounced coding release pairs a 1M context window with multimodal inspection and ~148 tokens/second throughput with reasoning enabled.
 
-Yet building production tooling directly on an unnamed preview creates operational risk. Without published benchmarks, post-promo pricing, or enforceable data-retention SLAs, teams need a resilient failover path before the seven-day trial expires.
+Yet building production tooling directly on an unnamed preview creates operational risk—much like newer stealth drops covered in our [Tinsel Alpha API Guide](/blog/tinsel-alpha-api-specs-free-limits-guide/). Without published benchmarks, post-promo pricing, or enforceable data-retention SLAs, teams need a resilient failover path before the seven-day trial expires.
 
 ```mermaid
 flowchart TD

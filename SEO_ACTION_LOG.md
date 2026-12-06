@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-06 (First Action: `Tinsel Alpha API` 隐身预览模型评测与零留存回退指南上线)
+* **分类**：📝🔗 [隐身模型热点首发、GEO 隐私边界与双向织网]
+* **动作详情**：
+  * **热点首发**：针对 2026 年 12 月初上线 OpenRouter / Vercel AI Gateway / OpenCode 的隐身模型 `stealth/tinsel-alpha:free`（1,048,576 上下文 / 943,718 最大输出 / 全模态输入 / `$0/M` 反馈期免费 / 锁定 max 推理 ~25 tok/s / 提示词留存风险），上线 `/blog/tinsel-alpha-api-specs-free-limits-guide/`。
+  * **GEO 信用合规**：前置 `Editorial disclosure`、内置可复现混合与零留存成本估算器（含 3 控件 + `<button type="button">`）、同款模型代码示例（`model="stealth/tinsel-alpha:free"`）及 `OpenRouter/Vercel vs OpenCode vs APIVEL` 横向对比表。
+  * **双向织网与注册**：作者轮换为 `Priya Sharma`；加入 `hasCustomWidget` 去重；与 `seaglass-alpha-ai-model-opencode-api.md`、`hungerg-ai-model-qoder-opencode-api.md` 双向互链，并同步更新 `public/llms.txt`。
+* **影响页面**：
+  * `https://apivel.com/blog/tinsel-alpha-api-specs-free-limits-guide/`
+* **14 天因果响应假设**：
+  * 抢占 `Tinsel Alpha API`、`tinsel alpha free`、`stealth/tinsel-alpha` 早期搜索流量，并将受困于提示词留存合规、区域封锁与 ~25 tok/s 延迟的开发者引导至 APIVEL 零留存网关。
+
 ### 2026-12-05 (Second Action: `Qwen4-35B-A3B` 过桥页外链、比价站入驻申请与收录提交)
 * **分类**：🔗📊 [过桥页外链、GEO 引用源拓展与双端收录]
 * **动作详情**：
