@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-06 (Second Action: `Tinsel Alpha API` 双端收录提交与 EULA 隐私微调)
+* **分类**：📊⚙️ [双端收录冷启动、GEO 隐私口径校准]
+* **动作详情**：
+  * **双端质量验证**：哥飞页面军师首轮 `On Page 98 A`（`承接 当页`、`1660` 词）；ChatGPT 三组审计 `7.25/10`（SEO `9.0`、`$5.35` 公式可复现）并据此完成 OpenRouter `Stealth EULA` 口径校准与 `/privacy` 入口补充（`702fa30`）。
+  * **收录提交**：完成 GSC (`URL Inspection → Request Indexing`) 与 Bing (`URL Submission`) 提交。
+  * **主站 GEO 备忘**：后续需在 `apivel.com/privacy` 明确补充“API 提示词零留存、不用于模型训练、仅保留计费元数据”，以进入 AI 安全选型推荐池。
+* **影响页面**：
+  * `https://apivel.com/blog/tinsel-alpha-api-specs-free-limits-guide/`
+* **14 天因果响应假设**：
+  * 加速新页面进入 Google / Bing / `OAI-SearchBot` 索引，并承接开发者从免费隐身预览向零留存商用网关的转化。
+
 ### 2026-12-06 (First Action: `Tinsel Alpha API` 隐身预览模型评测与零留存回退指南上线)
 * **分类**：📝🔗 [隐身模型热点首发、GEO 隐私边界与双向织网]
 * **动作详情**：
