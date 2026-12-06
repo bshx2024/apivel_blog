@@ -87,7 +87,7 @@ This 3B-active architecture excels at structured, high-volume workloads where to
 ### Key Limitations to Weigh Before Deploying
 
 1. **3B Active Reasoning Ceiling**: On ambiguous multi-file coding tickets or formal verification, 3B active parameters can require more retries than dense 72B+ or flagship MoE models—always track **Cost Per Successful Task**.
-2. **21–25 GB Core Weights (~34 GB Full Weights + KV-Cache)**: Specific 4-bit GGUF core weights occupy 21–25 GB, while full 4-bit weights including embedding/MTP parameters total ~34 GB—plus separate runtime KV-cache and compute buffers, requiring 24GB GPUs with RAM offload or 64GB unified memory.
+2. **21–25 GB Core Weights (~34 GB Full Weights + KV-Cache)**: Specific 4-bit GGUF core weights occupy 21–25 GB, while full 4-bit weights including embedding/MTP parameters total ~34 GB—plus separate runtime KV-cache and compute buffers, requiring 24GB GPUs with RAM offload or 64GB unified memory (see our [Qwen 4 35B GGUF VRAM &amp; Quantization Guide](/blog/qwen-4-35b-gguf-vram-quantization-guide/)).
 3. **Gateway Feature Parity**: Verify whether your chosen API host exposes native video inputs and exact 1M-context window limits before cutting over production pipelines.
 
 ## Interactive Qwen4-35B-A3B API Cost Calculator

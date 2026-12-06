@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-06 (Third Action: `qwen 4 35b gguf` 本地量化与显存指南上线，与 API 篇意图隔离)
+* **分类**：📝🔗 [意图隔离防蚕食、GGUF 量化尺寸矩阵、可交互硬件匹配器与双向织网]
+* **动作详情**：
+  * **防蚕食意图隔离**：与昨日 `Qwen4-35B-A3B API`（云端定价/OpenAI SDK）严格错位，本篇聚焦本地 **`qwen 4 35b gguf`**（`Q4_K_M` 37.31 GB / `~42–46 GB` 总内存、`Q2_K` ~17–20 GB、`Q8_0` 60 GB、`bartowski`/`ggml-org`/`unsloth`、`llama.cpp` `-ngl` 卸载与 Ollama 命令），上线 `/blog/qwen-4-35b-gguf-vram-quantization-guide/`。
+  * **GEO 信用与页面军师合规**：前置 `Editorial disclosure`、可复现硬件内存匹配公式（`37.31 + 5.0 + 32×0.12 = 46.15 GB`）及 3 控件 + `<button type="button">`、诚实列出 CPU 卸载掉速与低比特代码退化限制。
+  * **双向织网与注册**：作者轮换为 `Elena Rostova`；加入 `hasCustomWidget` 去重；与 `qwen4-35b-a3b-api-pricing-benchmarks-guide.md` 双向互链，并同步更新 `public/llms.txt`。
+* **影响页面**：
+  * `https://apivel.com/blog/qwen-4-35b-gguf-vram-quantization-guide/`
+* **14 天因果响应假设**：
+  * 承接 `qwen 4 35b gguf`、`qwen 4 35b vram`、`qwen 4 ollama` 本地部署搜索流量，并将 16GB/24GB 显存受限开发者自然分流至 APIVEL 云端试用。
+
 ### 2026-12-06 (Second Action: `Tinsel Alpha API` 双端收录提交与 EULA 隐私微调)
 * **分类**：📊⚙️ [双端收录冷启动、GEO 隐私口径校准]
 * **动作详情**：
