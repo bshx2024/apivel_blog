@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-06 (Fourth Action: `qwen 4 35b gguf` GEO 8.6 校准、双端收录与 Hugging Face 过桥页外链)
+* **分类**：🔗📊 [GEO 真实性校准、双端收录与 Hugging Face 过桥页外链]
+* **动作详情**：
+  * **GEO 精准校准**：按 ChatGPT 审查对齐 `ggml-org` `Q4_K_M` (`36.0 GB` / `21.9 GB` resident) 与 `Q2_K` (`~27.9 GB`)、`bartowski` (`37.31 GB`)，标注 `llama.cpp PR #33626` (`74e7f44`) 并移除 24GB 显存肯定式装入承诺，复测综合分升至 **`8.6/10`**（数据可信度 `9.2/10`，`ec0b305`）。
+  * **收录提交**：完成 GSC (`URL Inspection → Request Indexing`) 与 Bing (`URL Submission`) 提交。
+  * **Hugging Face 过桥页**：在 `huggingface.co/bartowski/Qwen4-35B-A3B-GGUF` Community 发布讨论帖 `#3`（`penghua-ai`），附带内页链接 `https://apivel.com/blog/qwen-4-35b-gguf-vram-quantization-guide/`。
+* **影响页面**：
+  * `https://apivel.com/blog/qwen-4-35b-gguf-vram-quantization-guide/`
+* **14 天因果响应假设**：
+  * 巩固 `qwen 4 35b gguf` 在 Google / Bing / `OAI-SearchBot` 的早期收录与引用权重，通过 `bartowski` 官方 GGUF 讨论区吸引 16GB/24GB 本地显存受限开发者点击。
+
 ### 2026-12-06 (Third Action: `qwen 4 35b gguf` 本地量化与显存指南上线，与 API 篇意图隔离)
 * **分类**：📝🔗 [意图隔离防蚕食、GGUF 量化尺寸矩阵、可交互硬件匹配器与双向织网]
 * **动作详情**：
