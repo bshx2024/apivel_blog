@@ -335,6 +335,12 @@ description: >-
      * **消灭中式书面腔套话**：禁止堆砌 `"In production, however, teams quickly discover..."`、`"highlight clear operational friction"`、`"diverging sharply"` 等教科书式转折；改用硅谷工程博客自然的节奏与短语动词（如 `"In day-to-day engineering, though, two bottlenecks show up fast:"`、`"running neck-and-neck overall while splitting sharply on..."`、`"Hands-on reports from Reddit point to two real friction points:"`）。
      * **句式长短交错与适度缩略**：允许并鼓励在导语、过渡段和问答中使用自然口语连接与缩略（如 `isn't`, `won't`, `though`, `on paper... in practice...`），避免全篇清一色“主语+however+长定语从句”。
      * **发布前强制自检**：每篇新文在跑完 `audit_article.cjs` 后、推送 `origin main` 前，**必须独立通读一遍英文正文**，主动清洗所有“像 AI/中文直译”的表达，确保无需用户提醒即达到英文母语技术博客的丝滑阅读体验。
+  7. **直效营销文案五大铁律 (Direct Response Copywriting Rules — 霍普金斯/科利尔/施瓦茨/卡普尔斯/哈尔伯特)**：
+     * **禁 AI 味空话，只用事实和数字（霍普金斯）**：严禁 `"revolutionize"`, `"game-changer"`, `"in today's fast-paced world"`, `"cutting-edge"`, `"seamless"`, `"unleash"` 等空洞形容词；不写“便宜/很快”，必须写成可核查事实（如 `"$0.06 per 1M input tokens"`, `"~25 tok/s"`, `"3-line OpenAI SDK setup"`）。
+     * **首段接住读者当下痛点（科利尔）**：开头绝不自夸网站有多好，必须先顺着读者搜该词时的焦虑切入（如被官方 `429` 限流、16GB 显存 OOM、提示词留存风险），像开发者之间坦诚交流一样直奔主题。
+     * **按意识阶段先给干货再转化（施瓦茨）**：教程/报错类词先给完整答案和可复制代码；对比/平替类词先给客观对比表、可复现账单计算和迁移步骤，建立技术信任后再自然引出低门槛备用网关。
+     * **标题数字+痛点钩子（卡普尔斯）**：在符合 `50–60` 字符与词频规范的前提下，先构思 3 个不同角度（具体数字/省钱比例 + 痛点解决或好奇心钩子）并择优定稿，也可在交付汇总时附上备选标题。
+     * **滑梯效应排版 + 零门槛临门一脚（哈尔伯特）**：正文导语第一句话简短有力（**≤ 15 个英文单词**）把读者吸进正文；多用短句、短段落（**每段 2–3 行**）、Bullet points 和加粗重点；结尾 CTA 主打**免费试用额度 / 零门槛测试**（`$0.20` free trial credits），绝不硬推高额付费。
 
 ### 8. 带小数点模型版本号与连字符 Title/URL 分词冲突防爆铁律 (消除 URL 覆盖率 75% 丢分，直通 100%)
 * **警报来源**：军师提示 *“△ 关键词出现在 URL（域名或路径）（丢 0.5 分）：URL 中关键词覆盖 75%”*，且“推断词”栏显示截断短语如 `glm-5 4 vs 5 (TH)`。
