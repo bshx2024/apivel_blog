@@ -1,7 +1,7 @@
 ---
 title: "Qwen4 vLLM Setup: FP8 Serving, MTP & GPU Memory Guide"
 metaTitle: "Qwen4 vLLM Setup: FP8 Recipe, MTP & GPU Guide | APIVEL"
-description: "Qwen4 vLLM serving guide: vllm/vllm-openai:qwen4 Docker tags, FP8 ~75 GB VRAM sizing, --enable-expert-parallel flags, MTP config, and cloud break-even."
+description: "Qwen4 vLLM serving guide: vllm/vllm-openai:qwen4 Docker tags, FP8 (39.7 GB GPU + 20.5 GB host RAM) sizing, --max-model-len auto, MTP config, and break-even."
 date: "2026-12-07T08:15:00Z"
 author: "Sofia Costa"
 authorTitle: "Senior Cloud & API Gateway Architect, APIVEL"
@@ -13,8 +13,8 @@ keyTakeaways:
   - label: "Docker Tags"
     value: "vllm/vllm-openai:qwen4 (CUDA) & vllm-openai-rocm:qwen4"
     isCode: true
-  - label: "FP8 VRAM"
-    value: "~75 GB Total on 80GB H100/H200 (Qwen/Qwen4-35B-A3B-FP8)"
+  - label: "FP8 Memory Split"
+    value: "39.7 GB GPU Weights + 20.5 GB Host RAM + ~8 GiB NVFP4 KV"
     isCode: false
   - label: "Key Flags"
     value: "--tool-call-parser qwen4 --reasoning-parser qwen4 + MTP"
@@ -31,11 +31,11 @@ keyTakeaways:
     <span>Quick Verdict: Qwen4 vLLM Serving &amp; GPU Break-Even Reality</span>
   </div>
   <p class="text-base text-gray-200 leading-relaxed m-0">
-    Serving <strong>Qwen4 vLLM</strong> workloads in production relies on day-0 Docker images (<code>vllm/vllm-openai:qwen4</code>) and official FP8 recipes (<code>Qwen/Qwen4-35B-A3B-FP8</code>), which require roughly <strong>75 GB VRAM</strong> on an 80GB H100/H200 node. Dedicated GPUs pay off at high batch concurrency, whereas low-volume traffic (&lt;10M tokens/day) is cheaper on serverless APIs ($0.06/$0.36). For single-PC GGUF builds, see our [Qwen 4 35B GGUF Guide](/blog/qwen-4-35b-gguf-vram-quantization-guide/). <em>Published December 7, 2026.</em>
+    Serving <strong>Qwen4 vLLM</strong> workloads in production relies on day-0 Docker images (<code>vllm/vllm-openai:qwen4</code>) and official FP8 recipes (<code>Qwen/Qwen4-35B-A3B-FP8</code>), splitting <strong>39.7 GB GPU weights</strong> from <strong>20.5 GB host RAM</strong> for the n-gram table (fitting 80GB H100 or DGX Spark nodes). Dedicated GPUs pay off only at massive concurrency, whereas low-volume traffic (&lt;10M tokens/day) is cheaper on serverless APIs ($0.06/$0.36). For single-PC GGUF builds, see our [Qwen 4 35B GGUF Guide](/blog/qwen-4-35b-gguf-vram-quantization-guide/). <em>Published December 7, 2026.</em>
   </p>
 </div>
 
-Serving **Qwen4 vLLM** endpoints hits one immediate wall: roughly 75 GB FP8 VRAM per node.
+Serving **Qwen4 vLLM** endpoints splits memory cleanly: 39.7 GB GPU weights plus 20.5 GB host RAM.
 
 Teams migrating from consumer GPUs often underestimate the ~20B n-gram embedding table and hybrid DeltaNet state. Backed by the official [vLLM Qwen4 Recipe](https://recipes.vllm.ai/Qwen/Qwen4-35B-A3B), this guide covers Docker tags, `vllm serve` flags, GPU memory sizing, and when renting an 80GB GPU beats or loses to serverless APIs.
 
@@ -43,7 +43,7 @@ Teams migrating from consumer GPUs often underestimate the ~20B n-gram embedding
 flowchart TD
     Traffic["Production Traffic Volume"] --> Scale{"Daily Token Volume?"}
     Scale -->|"< 10M Tokens/Day"| Serverless["Serverless API ($0.06/$0.36)<br/>~$36/mo · Zero GPU Idle Cost"]
-    Scale -->|"High Concurrency / Private VPC"| vLLM["Self-Hosted vLLM (FP8 ~75 GB VRAM)<br/>vllm/vllm-openai:qwen4 · MTP + Prefix Cache"]
+    Scale -->|"High Concurrency / Private VPC"| vLLM["Self-Hosted vLLM (FP8: 39.7 GB GPU + 20.5 GB RAM)<br/>vllm/vllm-openai:qwen4 · MTP + Prefix Cache"]
     vLLM -->|"Single 80GB GPU"| TP1["TP=1 + nvfp4 KV Cache<br/>1M Context Enabled"]
     vLLM -->|"Multi-GPU Cluster"| EP["--tensor-parallel-size 2+<br/>--enable-expert-parallel"]
 ```
@@ -52,15 +52,15 @@ flowchart TD
 
 Unlike standard dense transformers, `Qwen/Qwen4-35B-A3B` pairs 35B sparse MoE weights (~3B active per token) with a ~20B n-gram table and 3:1 Gated DeltaNet + Qwen Sparse Attention (QSA) layers:
 
-| Serving Format | Est. GPU VRAM | Recommended Hardware | Source &amp; Notes |
+| Serving Format | GPU Weights | Host RAM (N-Gram) | Recommended Hardware &amp; Notes |
 | :--- | :--- | :--- | :--- |
-| **FP8 (`Qwen4-35B-A3B-FP8`)** | **~75 GB Total** | **1x 80GB H100 / H200** | Vendor/vLLM recipe (incl. KV headroom) |
-| **BF16 (Unquantized)** | **110+ GB** | **Multi-GPU (2x 80GB) / B300** | Full attention alone would hit ~80 GiB |
-| **NVFP4 / FP8 KV Cache** | **Constant DeltaNet state** | Hopper / Blackwell / MI350X | Enables **1M context** on a single 80GB node |
+| **FP8 (`Qwen4-35B-A3B-FP8`)** | **39.7 GB** | **20.5 GB** *(default CPU)* | **1x 80GB H100 or DGX Spark** (plus ~8 GiB NVFP4 KV at 1M) |
+| **BF16 (Unquantized)** | **72.7 GB** | **41.0 GB** *(default CPU)* | **Multi-GPU (2x 80GB) / B300** (plus KV &amp; CUDA graphs) |
+| **NVFP4 / FP8 KV Cache** | **~8 GiB @ 1M** | Constant DeltaNet state | Hopper / Blackwell / MI350X (**1M context** on 1x 80GB node) |
 
 ### Throughput Expectations &amp; Honest Limits
 
-* **Hardware-Dependent Speeds** *(Vendor-reported)*: FP8 single-request decode reaches ~77–190+ tok/s on single-card datacenter setups and up to ~514 tok/s on Blackwell B300 benchmarks with Multi-Token Prediction (MTP) enabled.
+* **Official Hardware Benchmarks** *(Vendor-reported)*: Official vLLM blog telemetry reports up to ~514 tok/s single-request generation on Blackwell B300 setups with Multi-Token Prediction (MTP) enabled; throughput on H100/MI350X varies with batch size and KV configuration.
 * **Kernel Launch Bottleneck**: Because only ~3B parameters fire per token, low-batch decode is dispatch-bound rather than FLOP-bound—always benchmark your actual concurrency before sizing nodes.
 * **Consumer GPU Gap**: If you only have a 24GB RTX 4090 or 64GB Mac, vLLM FP8 won't fit; check our [Qwen4-35B-A3B API Guide](/blog/qwen4-35b-a3b-api-pricing-benchmarks-guide/) for serverless pricing.
 
@@ -75,15 +75,16 @@ Meanwhile, teams choosing between inference engines should match the runtime to 
 Official day-0 containers ship under `vllm/vllm-openai:qwen4` (NVIDIA CUDA) and `vllm/vllm-openai-rocm:qwen4` (AMD ROCm). Run the recipe below on an 80GB GPU with prefix caching, `nvfp4` KV quantization, and native `qwen4` parsers:
 
 ```bash
-export VLLM_USE_RUST_FRONTEND=1
-
 docker run --gpus all --ipc=host -p 8000:8000 \
   -v ~/.cache/huggingface:/root/.cache/huggingface \
+  -e VLLM_USE_RUST_FRONTEND=1 \
   -e HF_TOKEN \
   vllm/vllm-openai:qwen4 \
-  --model Qwen/Qwen4-35B-A3B-FP8 \
+  Qwen/Qwen4-35B-A3B-FP8 \
   --trust-remote-code \
   --enable-prefix-caching \
+  --max-model-len auto \
+  --disable-flashinfer-autotune \
   --tensor-parallel-size 1 \
   --kv-cache-dtype nvfp4 \
   --attention-config.indexer_kv_dtype fp8 \
@@ -110,7 +111,7 @@ Before putting a self-hosted container behind production traffic, check four ope
 
 ## Interactive Qwen4 vLLM GPU vs. Serverless Break-Even Calculator
 
-Compare renting a self-hosted 80GB GPU against `$0.06/$0.36` serverless API billing. **Reproducible formula**: `Monthly GPU = Hourly Rate × Hours/Day × 30`; `Monthly Serverless = Daily M Tokens × 30 × (0.8 × $0.06 + 0.2 × $0.36) = Daily M × 30 × $0.12`. At default `$2.40/hr` (`24 hrs/day`) and `10M` tokens/day: `Self-Hosted = $1,728.00/mo` vs. `Serverless = $36.00/mo` (excludes setup ops and retry variance):
+Compare renting a self-hosted 80GB GPU against `$0.06/$0.36` serverless API reference rates. **Reproducible formula**: `Monthly GPU = Hourly Rate × Hours/Day × 30`; `Monthly Serverless = Daily M Tokens × 30 × (0.8 × $0.06 + 0.2 × $0.36) = Daily M × 30 × $0.12`. At an illustrative `$2.40/hr` (`24 hrs/day`) and `10M` tokens/day: `Self-Hosted = $1,728.00/mo` vs. `Serverless = $36.00/mo`. Note that the `480M tokens/day` crossover is a **cost-only break-even threshold** under an assumed `80/20` split—it does not guarantee a single GPU can sustain 480M tokens/day throughput:
 
 <div class="my-8 rounded-xl border border-indigo-500/30 bg-gray-900/90 p-6 shadow-xl">
   <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
@@ -216,7 +217,7 @@ Use the official day-0 containers: **`vllm/vllm-openai:qwen4`** for NVIDIA CUDA 
 
 ### How Much VRAM Does Qwen4-35B-A3B-FP8 Need in vLLM?
 
-The FP8 checkpoint requires roughly **75 GB total VRAM** on an 80GB GPU (such as an H100 or H200) once runtime buffers and KV cache are included.
+The FP8 checkpoint requires **39.7 GB GPU weights** plus **20.5 GB host RAM** for the n-gram embedding table (and ~8 GiB NVFP4 KV cache at 1M context plus runtime buffers), fitting on an 80GB H100 or DGX Spark node.
 
 ### How Do I Enable Tool Calling and Reasoning in Qwen4 vLLM?
 
@@ -244,7 +245,7 @@ At `$2.40/hr` (`$1,728/mo` for 24/7 uptime) vs. `$0.12` per blended 1M tokens (`
       "name": "How Much VRAM Does Qwen4-35B-A3B-FP8 Need in vLLM?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The FP8 checkpoint requires roughly 75 GB total VRAM on an 80GB GPU (such as an H100 or H200) once runtime buffers and KV cache are included."
+        "text": "The FP8 checkpoint requires 39.7 GB GPU weights plus 20.5 GB host RAM for the n-gram embedding table (and ~8 GiB NVFP4 KV cache at 1M context plus runtime buffers), fitting on an 80GB H100 or DGX Spark node."
       }
     },
     {
