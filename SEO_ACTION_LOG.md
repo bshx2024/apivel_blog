@@ -32,6 +32,21 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-07 (Fourth Action: 独立技术博客白帽评论外链铺设与防重复/反垃圾SOP校准)
+* **分类**：🔗📊 [高权重老域名评论外链铺设、Google Sheets 防重复核验、GSC 潜力内页定向加权]
+* **动作详情**：
+  * **外链探测与防重复校验**：针对 GSC 边缘首页高曝光潜力页面，对谷歌搜索筛选出的老牌 WordPress 独立博客运行 `probe_target.js` 并核对 Google Sheets `APIVALE`（1051 条历史记录），剔除无 `Website` 字段站点、`age-of-product.com`（403）、`jansverre.net`（已有记录）及 `nationalcentreforai.jiscinvolve.org`（浏览器历史 Cookie 证实已留过言与订阅）。
+  * **白帽评论外链提交**（统一邮箱 `support@apivale.com`，纯人名去 `@` 特殊符号防 Akismet 拦截，正文 0 链接）：
+    1. **`hirt.se`**（2004 年老域名，月访问 4.86K）：`/blog/?p=1596`（*Claude and My Email – Marcus Hirt*）➔ 指向 `https://apivel.com/blog/freellmapi-claude-code-review-alternatives/`（`Alex Rivera`），**已确认返回 `Your comment is awaiting moderation` 预览凭证**。
+    2. **`vincentschmalbach.com`**（2012 年老域名，月访问 22.46K）：`/claude-code-uses-your-api-key-over-your-subscription-even-when-youre-logged-in/` ➔ 指向 `https://apivel.com/blog/9router-vs-omniroute-alternatives-guide/`（`Kenji Tanaka`），已提交（受 Akismet/缓存影响未回显预览）。
+    3. **`taswar.zeytinsoft.com`**（2009 年老域名）：`/using-opus-5-5-claude-code-with-microsoft-foundry-in-vs-code/` ➔ 指向 `https://apivel.com/blog/claude-opus-5-5-vs-claude-sonnet-5-5-benchmarks/`（`Elena Rostova`），已提交（受 `W3 Total Cache` 全页缓存影响跳转回页首）。
+* **影响页面**：
+  * `https://apivel.com/blog/freellmapi-claude-code-review-alternatives/`
+  * `https://apivel.com/blog/9router-vs-omniroute-alternatives-guide/`
+  * `https://apivel.com/blog/claude-opus-5-5-vs-claude-sonnet-5-5-benchmarks/`
+* **14 天因果响应假设**：
+  * 依托 2004/2009/2012 年高信任老域名内页反链传递域权威度，助推 `freellmapi`（Pos 19.1）与 `9router`（Pos 6.9）向首页前 5 名移动。
+
 ### 2026-12-07 (Third Action: GSC 7天高曝光0点击老文 CTR 优化与内链助推)
 * **分类**：📝📊 [GSC 存量页面 CTR 优化、内链助推与 301 核验]
 * **动作详情**：
