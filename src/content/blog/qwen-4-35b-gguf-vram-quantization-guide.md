@@ -196,7 +196,7 @@ ollama run hf.co/unsloth/Qwen4-35B-A3B-GGUF:Q4_K_M
 | **Local 4-Bit Medium** | **~38–46 GB (planning est.)** | $0 per token (hardware capex) | 100% air-gapped privacy; slower on CPU offload |
 | **Smaller Local 7B–14B / 27B** | **8–24 GB VRAM** | $0 per token (fits single GPU) | Reliable local speed; lower capacity than 35B-A3B |
 | **Qwen Cloud / OpenRouter** | **Zero local GPU (16GB laptop OK)** | **$0.06 In / $0.36 Out per 1M** | Direct 1M context ([API Guide](/blog/qwen4-35b-a3b-api-pricing-benchmarks-guide/)) |
-| **APIVEL Gateway** | **OpenAI SDK (`apivel.com/v1`)** | `$0.20` trial, PayPal &amp; global cards | Multi-provider routing; commercial gateway option |
+| **APIVEL Gateway** | **OpenAI SDK (`apivel.com/v1`)** | `$0.20` trial, PayPal &amp; global cards | Multi-provider routing ([FreeLLMAPI Alternatives](/blog/freellmapi-claude-code-review-alternatives/) / [GPT-6.2 Sol](/blog/gpt-6-2-sol-api-pricing-benchmarks/)) |
 
 ## Frequently Asked Questions: Qwen 4 35B GGUF
 

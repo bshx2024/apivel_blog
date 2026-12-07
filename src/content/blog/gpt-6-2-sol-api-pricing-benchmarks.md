@@ -1,7 +1,7 @@
 ---
 title: "GPT 6.2 Sol API: Pricing, Benchmarks & Sol 6.1 Differences"
-metaTitle: "GPT 6.2 Sol API: Pricing, Benchmarks & Sol 6.1 | APIVEL"
-description: "GPT 6.2 Sol API review: 1.1M context, 35% faster throughput, $2/$10 pricing vs Sol 6.1 differences, Reddit coding feedback, and hybrid routing."
+metaTitle: "GPT 6.2 Sol API: 35% Faster, $2/$10 & Sol 6.1 Diffs | APIVEL"
+description: "GPT 6.2 Sol vs 6.1: 35% faster output, 28% less fluff, $2/$10 pricing ($0.10 cached), Reddit coding traps, and hybrid routing to cut costs 80%."
 date: "2026-11-19"
 author: "Priya Sharma"
 authorTitle: "Senior AI Infrastructure & Model Evaluation Engineer, APIVEL"
