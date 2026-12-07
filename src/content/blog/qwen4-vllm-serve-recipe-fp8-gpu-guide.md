@@ -207,7 +207,7 @@ Compare renting a self-hosted 80GB GPU against `$0.06/$0.36` serverless API refe
 
 * **Choose Self-Hosted vLLM** when sustained volume crosses ~480M tokens/day, strict air-gapped VPC compliance blocks external egress, or you require custom MTP speculative-decoding tuning.
 * **Choose Qwen Cloud or OpenRouter** when you have low-to-medium volume and prefer direct first-party or marketplace serverless billing without managing GPU clusters.
-* **Choose APIVEL** when you want unified OpenAI-compatible failover across Qwen4, DeepSeek, and Flash tiers, zero KYC, and PayPal Instant Checkout starting from `$0.20` trial credits.
+* **Choose APIVEL** when you want unified OpenAI-compatible failover across Qwen4, [DeepSeek V5](/blog/deepseek-v5-release-date-api-leaks-roadmap/), and Flash tiers—without local proxy overhead covered in our [9Router vs OmniRoute Guide](/blog/9router-vs-omniroute-alternatives-guide/)—plus zero KYC and PayPal Instant Checkout starting from `$0.20` trial credits.
 
 ## Frequently Asked Questions: Qwen4 vLLM
 

@@ -32,6 +32,23 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-07 (Third Action: GSC 7天高曝光0点击老文 CTR 优化与内链助推)
+* **分类**：📝📊 [GSC 存量页面 CTR 优化、内链助推与 301 核验]
+* **动作详情**：
+  * **域名 `301` 核验**：实测 `https://www.apivel.com/refund` 与 `https://www.apivel.com/` 均已返回 `HTTP 301` 跳转至非 `www` 主域（无需额外改动）。
+  * **CTR 标题与摘要升级（不动 URL）**：针对 GSC 7 天高曝光 0 点击的 3 篇潜力页升级卡普尔斯点击钩子：
+    * `freellmapi-claude-code-review-alternatives.md`（76 曝光、Pos 6–10 词）：强化 `safe & legit` 与 `8B model` 摘要钩子。
+    * `9router-vs-omniroute-alternatives-guide.md`（Pos 6.9、18 曝光）：`metaTitle` 升级为 `Latency, Ban Risk & Top Fix`。
+    * `gpt-6-2-sol-api-pricing-benchmarks.md`（Pos 12.1、26 曝光）：`metaTitle` 与 `description` 补齐 `35% Faster`、`28% less fluff`、`$2/$10` 具体数字钩子。
+  * **站内权重助推**：从 `qwen4-vllm-serve-recipe-fp8-gpu-guide.md` 与 `qwen-4-35b-gguf-vram-quantization-guide.md` 注入指向 `deepseek-v5`（24h Pos 9.8）、`9router`、`freellmapi`、`gpt-6-2-sol` 的上下文内链。
+* **影响页面**：
+  * `https://apivel.com/blog/freellmapi-claude-code-review-alternatives/`
+  * `https://apivel.com/blog/9router-vs-omniroute-alternatives-guide/`
+  * `https://apivel.com/blog/gpt-6-2-sol-api-pricing-benchmarks/`
+  * `https://apivel.com/blog/deepseek-v5-release-date-api-leaks-roadmap/`
+* **14 天因果响应假设**：
+  * 推动 `9router`、`freellmapi`、`deepseek-v5`、`gpt-6-2-sol` 从第 6–15 名跨入谷歌首页前 5，显著拉升自然点击率（CTR）。
+
 ### 2026-12-07 (Second Action: `qwen4 vllm` 官方配方校准、双端收录与 Hugging Face FP8 过桥页外链)
 * **分类**：🔗📊 [GEO 官方配方校准、双端收录与 Hugging Face 过桥页外链]
 * **动作详情**：
