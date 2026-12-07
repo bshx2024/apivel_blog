@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-07 (Second Action: `qwen4 vllm` 官方配方校准、双端收录与 Hugging Face FP8 过桥页外链)
+* **分类**：🔗📊 [GEO 官方配方校准、双端收录与 Hugging Face 过桥页外链]
+* **动作详情**：
+  * **GEO 精准校准**：按 vLLM 官方配方修正 FP8 内存拆分（`39.7 GB` GPU 权重 + `20.5 GB` Host RAM + `~8 GiB` NVFP4 KV）与 BF16（`72.7 GB` GPU + `41.0 GB` Host RAM），补全 `-e VLLM_USE_RUST_FRONTEND=1`、`--max-model-len auto` 与 `--disable-flashinfer-autotune`（`3f86751`）。
+  * **收录提交**：完成 GSC (`URL Inspection → Request Indexing`) 与 Bing (`URL Submission`) 提交。
+  * **Hugging Face 过桥页**：在 `huggingface.co/Qwen/Qwen4-35B-A3B-FP8` Community 发布讨论帖 `#9`（`penghua-ai`），附带内页链接 `https://apivel.com/blog/qwen4-vllm-serve-recipe-fp8-gpu-guide/`。
+* **影响页面**：
+  * `https://apivel.com/blog/qwen4-vllm-serve-recipe-fp8-gpu-guide/`
+* **14 天因果响应假设**：
+  * 加速 `qwen4 vllm` 在 Google / Bing / `OAI-SearchBot` 的索引与引用，并通过 Qwen 官方 FP8 仓库讨论区承接 80GB H100 部署工程师的算力对比与试用转化。
+
 ### 2026-12-07 (First Action: `qwen4 vllm` 企业级 FP8 部署与 GPU 盈亏平衡指南上线，防蚕食隔离)
 * **分类**：📝🔗 [意图隔离防蚕食、vLLM FP8/MTP 配方、直效文案与双向织网]
 * **动作详情**：
