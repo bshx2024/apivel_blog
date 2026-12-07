@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-07 (First Action: `qwen4 vllm` 企业级 FP8 部署与 GPU 盈亏平衡指南上线，防蚕食隔离)
+* **分类**：📝🔗 [意图隔离防蚕食、vLLM FP8/MTP 配方、直效文案与双向织网]
+* **动作详情**：
+  * **防蚕食意图隔离**：与 `Qwen4-35B-A3B API`（云端 `$0.06/$0.36`）及 `qwen 4 35b gguf`（本地消费级 `llama.cpp`/Ollama）严格错位，本篇聚焦 **80GB 数据中心 GPU / vLLM 生产部署**（`vllm/vllm-openai:qwen4`、FP8 `~75 GB` VRAM、`--enable-expert-parallel`、`nvfp4` KV 缓存、`--tool-call-parser qwen4`、MTP 投机解码），上线 `/blog/qwen4-vllm-serve-recipe-fp8-gpu-guide/`。
+  * **直效文案与 GEO 合规**：落实霍普金斯/科利尔/施瓦茨/卡普尔斯/哈尔伯特 5 大直效法则（≤15 词痛点首句、零 AI 空话），前置 `Editorial disclosure`，内置可复现 GPU vs. Serverless 盈亏平衡估算器（`$1,728/mo` vs `$36/mo` at `10M/day`，3 控件 + `<button type="button">`）。
+  * **双向织网与注册**：作者轮换为 `Sofia Costa`；加入 `hasCustomWidget` 去重；与 `qwen4-35b-a3b-api-pricing-benchmarks-guide.md` 双向互链并出链 `qwen-4-35b-gguf-vram-quantization-guide.md`，同步更新 `public/llms.txt`。
+* **影响页面**：
+  * `https://apivel.com/blog/qwen4-vllm-serve-recipe-fp8-gpu-guide/`
+* **14 天因果响应假设**：
+  * 抢占 `qwen4 vllm`、`qwen 4 vllm`、`qwen vllm recipe` 搜索意图，并将日均量低于 `~480M tokens/day` 的开发者自然引导至 APIVEL Serverless 试用。
+
 ### 2026-12-06 (Fourth Action: `qwen 4 35b gguf` GEO 8.6 校准、双端收录与 Hugging Face 过桥页外链)
 * **分类**：🔗📊 [GEO 真实性校准、双端收录与 Hugging Face 过桥页外链]
 * **动作详情**：

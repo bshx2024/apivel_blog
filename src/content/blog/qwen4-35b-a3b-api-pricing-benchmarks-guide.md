@@ -212,7 +212,7 @@ print("Token usage:", resp.usage)
 
 ### Production Deployment &amp; Failover Checklist
 
-* **Reserve `max_tokens` Headroom**: Allocate at least `2048` output tokens for structured JSON or multi-step tool outputs to prevent truncated schemas.
+* **Reserve `max_tokens` Headroom**: Allocate at least `2048` output tokens for structured JSON or multi-step tool outputs to prevent truncated schemas. If you decide to self-host on 80GB datacenter GPUs later, see our [Qwen4 vLLM FP8 Serving Guide](/blog/qwen4-vllm-serve-recipe-fp8-gpu-guide/).
 * **Keep System Prefixes Static**: Group static repo context and schemas at the top of `messages` for optimal KV-cache reuse across agent turns.
 * **Automate Escalation on HTTP `429` / `504`**: Pair this endpoint with a fallback route to [Qwen 4 Flash](/blog/qwen-4-flash-api-pricing-benchmarks/) or `Qwen4-Max` so CI pipelines never stall on single-provider rate limits.
 
