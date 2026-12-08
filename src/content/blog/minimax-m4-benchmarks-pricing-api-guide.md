@@ -54,7 +54,7 @@ Per MiniMax's official specification, the model handles text, image, and video i
 * **MSA2 & MFlashKV** *(Official specification)*: Custom KV-cache offloading and sparse attention kernels co-designed for non-Nvidia domestic accelerators (including Huawei Ascend 950DT and T-Head Zhenwu M890).
 * **Open-Weights Status** *(Official specification)*: Available at launch via paid API (`MiniMax-M4`) and developer plans; Hugging Face weights are slated to follow after safety evaluations, alongside a gated Cyber edition.
 
-From a systems perspective, activating only 66B parameters per forward pass keeps decode throughput competitive with mid-sized dense models, while MFlashKV reduces memory bandwidth pressure across 1M-token agent trajectories—making the **$0.05/1M cached input** tier viable for multi-turn repository indexing.
+From a systems perspective, activating only 66B parameters per forward pass keeps decode throughput competitive with mid-sized dense models, while [MiniMax MFlashKV NVMe offloading](/blog/minimax-mflashkv-nvme-kv-cache-guide/) reduces memory bandwidth pressure across 1M-token agent trajectories—making the **$0.05/1M cached input** tier viable for multi-turn repository indexing.
 
 ## MiniMax M4 Benchmark Results (Vendor-Reported vs. Peers)
 

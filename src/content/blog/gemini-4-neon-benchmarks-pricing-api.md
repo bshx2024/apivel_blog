@@ -1,7 +1,7 @@
 ---
 title: "Gemini 4 Neon: Benchmarks, API Pricing & Carbon vs Opus 5.5"
-metaTitle: "Gemini 4 Neon: Benchmarks, API Pricing & Carbon | APIVEL"
-description: "Explore Gemini 4 Neon AI model: benchmarks vs Carbon & Opus 5.5, $3/$15 API pricing, Hydrogen vs Argon tiers, Antigravity reviews, and APIVEL routing."
+metaTitle: "Gemini 4 API Price: Neon vs Carbon & Argon Benchmarks | APIVEL"
+description: "Gemini 4 API price & benchmarks: Neon ($3/$15), Hydrogen ($0.15/$0.60), and Carbon ($4/$20) per-1M token pricing, context window, and APIVEL routing."
 date: "2026-11-26T01:22:00Z"
 author: "Sofia Costa"
 authorTitle: "Senior Cloud & API Gateway Architect, APIVEL"
@@ -28,7 +28,7 @@ keyTakeaways:
     <span>Technical Summary: Google's Balanced Mid-Tier AI Model</span>
   </div>
   <p class="text-base text-gray-200 leading-relaxed m-0">
-    <strong>Gemini 4 Neon</strong> (<code>gemini-4-neon</code>) is Google DeepMind's November 2026 mid-tier reasoning model positioned between fast Hydrogen ($0.15/$0.60) and heavyweight Carbon ($4/$20), directly superseding preview-stage Argon. Priced at $3 input and $15 output per million tokens ($0.15 cached reads), this balanced checkpoint combines a 1,000,000-token context window, four thinking levels (<code>low</code> to <code>xhigh</code>), and roughly double Carbon's generation speed—trading blows with Anthropic's flagship on coding benchmarks. Because high-thinking loops burn Antigravity quotas quickly, routing 85% of routine tasks to workhorse endpoints via APIVEL cuts monthly spend by up to 88% with PayPal Instant Checkout and zero KYC.
+    <strong>Gemini 4 Neon</strong> (<code>gemini-4-neon</code>) is Google DeepMind's November 2026 mid-tier reasoning model positioned between fast Hydrogen ($0.15/$0.60) and heavyweight Carbon ($4/$20), directly superseding preview-stage Argon. Priced at $3 input and $15 output per million tokens ($0.15 cached reads), this balanced checkpoint combines a 1,000,000-token context window, four thinking levels (<code>low</code> to <code>xhigh</code>), and roughly double Carbon's generation speed—trading blows with Anthropic's flagship on coding benchmarks. Because high-thinking loops burn Antigravity quotas quickly, routing 85% of routine tasks to workhorse endpoints via APIVEL cuts monthly spend by up to 88% with PayPal Instant Checkout and transparent USD billing.
   </p>
 </div>
 
