@@ -32,6 +32,20 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-08 (Third Action: 发布 GitHub 开源小工具仓库 `Jason5642/llm-gateway-failover` 承接聚合站外链)
+* **分类**：🔗⚙️ [GitHub 开源生态分发、多模型容灾与 TCO 工具包外链矩阵]
+* **动作详情**：
+  * **开源仓库上线**：发布 MIT 协议仓库 `https://github.com/Jason5642/llm-gateway-failover`（含 `failover_router.py`、`tco_estimator.py`、`setup_claude_code.sh`、`README.md` 与 `LICENSE`）。
+  * **外链与 Topic 配置**：在仓库 About 挂载官网 `https://apivel.com/`，配置 `claude-code`、`deepseek`、`llm-gateway`、`minimax`、`openai-api`、`vllm` 六大 Topic 标签；`README.md` 自然嵌入指向官网及 `9router`、`freellmapi`、`minimax-mflashkv`、`qwen4-vllm` 4 篇内页的上下文链接，供 GitHub 开源聚合站自动抓取与权重传递。
+* **影响页面**：
+  * `https://apivel.com/`
+  * `https://apivel.com/blog/9router-vs-omniroute-alternatives-guide/`
+  * `https://apivel.com/blog/freellmapi-claude-code-review-alternatives/`
+  * `https://apivel.com/blog/minimax-mflashkv-nvme-kv-cache-guide/`
+  * `https://apivel.com/blog/qwen4-vllm-serve-recipe-fp8-gpu-guide/`
+* **14 天因果响应假设**：
+  * 借力 GitHub 自身高权重域及开源聚合爬虫收录效应，为首页及 4 篇核心技术内页建立长期稳定的垂直技术反链。
+
 ### 2026-12-08 (Second Action: `minimax mflashkv` 双端收录、Hugging Face `#23` 与 Dev.to 过桥页外链)
 * **分类**：🔗📊 [双端收录提交、Hugging Face 与 Dev.to 技术过桥页外链]
 * **动作详情**：
