@@ -66,7 +66,7 @@ The model uses a sparse Mixture-of-Experts architecture containing **428 billion
 
 Because inference bills scale with active compute rather than total weights, this checkpoint delivers 400B-grade reasoning at **$0.15 per million input tokens**.
 
-**HuggingFace & Local Deployment Reality:** While model weights are listed on HuggingFace, local deployment is impractical for standard engineering rigs. In FP16/BF16 precision, loading 428B parameters demands ~856GB VRAM; even aggressive INT4 quantization requires >210GB VRAM and induces noticeable reasoning degradation. For standard development, routing through the managed API is the only realistic path.
+**HuggingFace & Local Deployment Reality:** While model weights are listed on HuggingFace, local deployment is impractical for standard engineering rigs. In FP16/BF16 precision, loading 428B parameters demands ~856GB VRAM; even aggressive INT4 quantization requires >210GB VRAM and induces noticeable reasoning degradation (see our [MiniMax MFlashKV NVMe KV cache guide](/blog/minimax-mflashkv-nvme-kv-cache-guide/) for why datacenter Hopper+RDMA hardware is required to offload 1M-context KV state). For standard development, routing through the managed API is the only realistic path.
 
 ---
 

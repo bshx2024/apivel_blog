@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-08 (First Action: `minimax mflashkv` NVMe KV 缓存架构评测与 API 经济学指南上线)
+* **分类**：📝🔗 [零蚕食硬件门槛隔离、GitHub 一手实证、交互式 TCO 估算器与双向织网]
+* **动作详情**：
+  * **防蚕食意图隔离**：与站内 `MiniMax M4`（2.74T MoE 定价评测）和 `MiniMax M3.1 Flash`（428B 编程配置）严格错位，本篇聚焦开源项目 **`MiniMax-AI/MFlashKV`**（MIT 协议、C++17 + `mflashkv_target.ko` 内核模块、4 KiB NVMe 直写、Hopper `sm_90+` / DOCA GPUNetIO / Ascend 950 AIV 硬件门槛、~$1.25/GB SSD vs ~$220/GB HBM 与 99.3% 吞吐宣称），上线 `/blog/minimax-mflashkv-nvme-kv-cache-guide/`。
+  * **工程增益与交互工具**：作者轮换为 `Priya Sharma`；在 `src/pages/[slug].astro` 注册 `hasCustomWidget` 去重；嵌入 3 控件交互式 `MFlashKV Cluster vs. Serverless API Cost Estimator`（含可复现 `$48.00/mo` vs `$1,800/mo` 基线公式）、`r/LocalLLaMA` 真实社区原声卡片、4 问 `FAQPage` JSON-LD 与 `model="minimax-m4"` 流式工具调用代码。
+  * **双向织网与归档**：与 `minimax-m4-benchmarks-pricing-api-guide.md`、`minimax-m3-flash-api-setup-benchmark.md` 完成双向互链，同步更新 `public/llms.txt`。
+* **影响页面**：
+  * `https://apivel.com/blog/minimax-mflashkv-nvme-kv-cache-guide/`
+* **14 天因果响应假设**：
+  * 抢占 `minimax mflashkv`、`mflashkv` 搜索意图，并将无 Hopper+DOCA 集群的开发者自然引导至 APIVEL `minimax-m4` Serverless API（`$0.20` 试用额度 + PayPal 即时结账）。
+
 ### 2026-12-07 (Fourth Action: 独立技术博客白帽评论外链铺设与防重复/反垃圾SOP校准)
 * **分类**：🔗📊 [高权重老域名评论外链铺设、Google Sheets 防重复核验、GSC 潜力内页定向加权]
 * **动作详情**：
