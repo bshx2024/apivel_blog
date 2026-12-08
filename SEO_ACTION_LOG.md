@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-08 (Second Action: `minimax mflashkv` 双端收录、Hugging Face `#23` 与 Dev.to 过桥页外链)
+* **分类**：🔗📊 [双端收录提交、Hugging Face 与 Dev.to 技术过桥页外链]
+* **动作详情**：
+  * **双端收录**：完成 GSC (`URL Inspection → Request Indexing`) 与 Bing (`URL Submission`) 提交。
+  * **Hugging Face 过桥页**：在 `huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash` Community 发布硬件门槛讨论帖 `#23`（`penghua-ai`），附带内页链接 `https://apivel.com/blog/minimax-mflashkv-nvme-kv-cache-guide/`。
+  * **Dev.to 过桥页**：新开通 Dev.to 账号（`jason5642`）并发布约 300 词 `MFlashKV` Hopper+DOCA 硬件门槛短随笔（标签 `#llm` `#cuda` `#nvme` `#minimax`），正文内链指向 `https://apivel.com/blog/minimax-mflashkv-nvme-kv-cache-guide/`。
+* **影响页面**：
+  * `https://apivel.com/blog/minimax-mflashkv-nvme-kv-cache-guide/`
+* **14 天因果响应假设**：
+  * 加速 `minimax mflashkv` 在 Google / Bing / `OAI-SearchBot` 的冷启动收录，并通过 Hugging Face + Dev.to 双技术社区外部锚点提升排名与 AI 引用率。
+
 ### 2026-12-08 (First Action: `minimax mflashkv` NVMe KV 缓存架构评测与 API 经济学指南上线)
 * **分类**：📝🔗 [零蚕食硬件门槛隔离、GitHub 一手实证、交互式 TCO 估算器与双向织网]
 * **动作详情**：
