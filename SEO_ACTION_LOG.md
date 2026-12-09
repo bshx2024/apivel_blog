@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-09 (First Action: `Muse Ember 1.1 API` 1M 多模态执行模型评测与 429 容灾指南上线)
+* **分类**：📝🔗 [Meta AI 免费预览新模型首发、实体防撞车、交互式成本对比器与双向织网]
+* **动作详情**：
+  * **防撞车与下拉意图覆盖**：针对 `Muse Ember 1.1 API`（`meta/muse-ember-1.1:free`、1,048,576 上下文、524,288 最大输出、全模态输入），Title/MetaTitle/Description 严格绑定 `Meta AI model` 隔离 `Muse 2 EEG` 脑电头环与 `Muse` 乐队歧义，完整吸收 `vs Muse Spark 1.3`、`$0.10/$0.50`（`$0.004` 缓存读）、`open source / Hugging Face` 与 `429` 限流容灾意图。
+  * **工程增益与交互工具**：作者轮换为 `Alex Rivera`；在 `src/pages/[slug].astro` 注册 `hasCustomWidget` 去重；嵌入 3 控件交互式 `Muse Ember 1.1 vs. Muse Spark 1.3 Monthly Cost Estimator`（可复现公式 `$7.08/mo` vs `$70.50/mo`）、OpenRouter 官方注册表引用框、4 问 `FAQPage` JSON-LD 与带 `429` 自动降级的 Python 流式代码（`model="meta/muse-ember-1.1:free"`）。
+  * **双向织网与归档**：与 `tinsel-alpha-api-specs-free-limits-guide.md`、`freellmapi-claude-code-review-alternatives.md` 完成双向互链，同步更新 `public/llms.txt`。
+* **影响页面**：
+  * `https://apivel.com/blog/muse-ember-1-1-api-pricing-benchmarks-guide/`
+* **14 天因果响应假设**：
+  * 抢占 `Muse Ember 1.1 API`、`muse ember`、`muse ember vs spark 1.3` 早期搜索流量，并将受困于 `:free` 共享池 `429` 限流的开发者自然引导至 APIVEL 托管网关（`$0.20` 试用额度 + PayPal 即时结账）。
+
 ### 2026-12-08 (Third Action: 发布 GitHub 开源小工具仓库 `Jason5642/llm-gateway-failover` 承接聚合站外链)
 * **分类**：🔗⚙️ [GitHub 开源生态分发、多模型容灾与 TCO 工具包外链矩阵]
 * **动作详情**：

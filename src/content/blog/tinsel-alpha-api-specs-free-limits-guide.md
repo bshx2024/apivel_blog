@@ -56,7 +56,7 @@ Because the originating lab remains undisclosed during this stealth window, conf
 * **Full Multimodal Input** *(Provider-listed)*: Accepts **text, images, video, audio, and PDFs/files**, returning structured text or JSON tool calls.
 * **Locked Reasoning &amp; Worker Role** *(Early developer testing)*: Built-in reasoning defaults to **maximum effort** and cannot be toggled off during preview, positioning it as an execution worker for focused code edits, document extraction, and parallel tool use.
 
-Similar to earlier anonymous drops covered in our [Seaglass Alpha AI Model Guide](/blog/seaglass-alpha-ai-model-opencode-api/) and [HungerG AI Model Investigation](/blog/hungerg-ai-model-qoder-opencode-api/), free stealth previews prioritize feedback collection over long-term SLA guarantees.
+Similar to earlier anonymous drops covered in our [Seaglass Alpha AI Model Guide](/blog/seaglass-alpha-ai-model-opencode-api/), [HungerG AI Model Investigation](/blog/hungerg-ai-model-qoder-opencode-api/), and [Muse Ember 1.1 API Guide](/blog/muse-ember-1-1-api-pricing-benchmarks-guide/), free stealth previews prioritize feedback collection over long-term SLA guarantees.
 
 ## Tinsel Alpha Performance, Latency &amp; Known Limitations
 
