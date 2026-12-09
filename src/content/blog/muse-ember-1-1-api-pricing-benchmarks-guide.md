@@ -36,7 +36,7 @@ keyTakeaways:
   </p>
 </div>
 
-**Muse Ember 1.1 API** gives developers a free 1M-context multimodal execution model for high-volume agent subtasks.
+**Muse Ember 1.1** gives developers a free 1M-context multimodal execution endpoint for high-volume agent subtasks.
 
 Running autonomous coding loops in Claude Code CLI, Cursor, or custom tool-calling pipelines gets expensive fast when every file-search or log-parsing step hits a flagship reasoning tier. Meta built the **Muse Ember 1.1** checkpoint specifically to absorb that repetitive workload—handling long-context retrieval, structured extraction, and quick code edits without flagship token overhead.
 
@@ -52,7 +52,7 @@ flowchart LR
 
 ## Muse Ember 1.1 API Specs, Modalities & Ecosystem Status
 
-Official registry metadata confirms **Muse Ember 1.1 API** supports **1,048,576 input tokens**, **524,288 output tokens**, and five input modalities (`text`, `image`, `audio`, `video`, `file`).
+Official registry metadata confirms **Muse Ember 1.1** supports **1,048,576 input tokens**, **524,288 output tokens**, and five input modalities (`text`, `image`, `audio`, `video`, `file`).
 
 Unlike text-only lightweight models, this Meta AI execution checkpoint accepts five input modalities natively while emitting text completions. That means teams can pass repository screenshots, PDF architecture specs, audio notes, or short UI walkthrough videos alongside code diffs inside a single 1M-token request without running separate transcription or OCR pre-processors. As of December 9, 2026, it is distributed solely as a hosted API checkpoint (`meta/muse-ember-1.1:free` on OpenRouter with 2 upstream providers) rather than open weights on Hugging Face. If you also evaluate zero-cost stealth drops, compare this hosted-only setup against our <a href="/blog/tinsel-alpha-api-specs-free-limits-guide/">1M-context free preview limits guide</a>.
 
@@ -62,7 +62,7 @@ Unlike text-only lightweight models, this Meta AI execution checkpoint accepts f
 
 ## Muse Ember 1.1 vs. Muse Spark 1.3 & Paid Tiers
 
-Comparing this lightweight execution checkpoint against `Muse Spark 1.3` shows a **12.5x input cost gap** between rapid tool routing and flagship multi-agent reasoning. In practice, using the flagship tier for every directory scan, test-log summary, or schema extraction wastes budget; reserving `Spark 1.3` for cross-file architectural planning while routing routine subtasks to Meta's worker tier keeps overall agent bills predictable.
+Comparing this lightweight execution checkpoint against `Muse Spark 1.3` shows a **12.5x input cost gap** between rapid tool routing and flagship multi-agent reasoning. In practice, using the flagship tier for every directory scan, test-log summary, or schema extraction wastes budget; reserving that heavyweight reasoning tier for cross-file architectural planning while routing routine subtasks to Meta's worker tier keeps overall agent bills predictable across high-volume continuous integration workflows.
 
 | Model / Tier | Input / Output (Per Million) | Cached Input | Context / Max Output | Recommended For (Decision Rule) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -93,7 +93,7 @@ Comparing this lightweight execution checkpoint against `Muse Spark 1.3` shows a
 
 ## Interactive Ember 1.1 vs. Spark 1.3 Cost Estimator
 
-Calculate monthly spend when offloading 80% of agent volume to Meta's lightweight execution tier vs. running everything on `Spark 1.3`.
+Calculate monthly spend when offloading 80% of agent volume to Meta's lightweight execution tier vs. running everything on the flagship reasoning tier.
 
 <div class="my-6 rounded-xl border border-primary/30 bg-card p-5" id="ember-calc">
   <div class="font-bold text-white text-base mb-3">Ember 1.1 vs. Spark 1.3 Monthly Cost Estimator</div>
@@ -106,8 +106,8 @@ Calculate monthly spend when offloading 80% of agent volume to Meta's lightweigh
       <label for="em-tier" class="block text-xs font-medium text-muted-foreground mb-1">Execution Strategy</label>
       <select id="em-tier" class="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-white">
         <option value="ember-paid">Muse Ember Paid ($0.10/$0.50)</option>
-        <option value="hybrid">80% Ember + 20% Spark 1.3 Hybrid</option>
-        <option value="spark-only">100% Muse Spark 1.3 ($1.25/$4.25)</option>
+        <option value="hybrid">80% Ember + 20% Flagship Hybrid</option>
+        <option value="spark-only">100% Flagship Tier ($1.25/$4.25)</option>
       </select>
     </div>
     <div>
@@ -142,9 +142,9 @@ Calculate monthly spend when offloading 80% of agent volume to Meta's lightweigh
 })();
 </script>
 
-**Reproducible baseline formula (50M tokens, 80/20 split, 50% cache)**: `(20M uncached × $0.10) + (20M cached × $0.004) + (10M output × $0.50) = $7.08/mo` on paid Muse Ember, versus `(20M × $1.25) + (20M × $0.15) + (10M × $4.25) = $70.50/mo` on Spark 1.3.
+**Reproducible baseline formula (50M tokens, 80/20 split, 50% cache)**: `(20M uncached × $0.10) + (20M cached × $0.004) + (10M output × $0.50) = $7.08/mo` on paid Muse Ember, versus `(20M × $1.25) + (20M × $0.15) + (10M × $4.25) = $70.50/mo` on the flagship reasoning tier.
 
-## Production Python Failover for Ember 1.1 API
+## Production Python Failover &amp; 429 Rate-Limit Routing
 
 Use the OpenAI-compatible client below to call the free preview endpoint with streaming and tool calling, automatically falling back to paid execution through `apivel.com/v1` on `429` rate limits:
 
@@ -186,11 +186,11 @@ No. As of December 9, 2026, this Meta AI checkpoint is only available as a hoste
 
 The lightweight execution checkpoint is built for high-volume coding subtasks, document parsing, and tool routing, whereas `Muse Spark 1.3` is a heavier multimodal reasoning model ($1.25/$4.25 per million tokens) designed for long-running multi-agent planning and complex refactors.
 
-### How Much Does the Ember 1.1 API Cost After the Free Tier?
+### How Much Does the Paid Endpoint Cost After the Free Tier?
 
 The `meta/muse-ember-1.1:free` preview tier costs $0 per million tokens with shared rate limits, while the paid `meta/muse-ember` baseline is priced at $0.10 per million input tokens, $0.50 per million output tokens, and $0.004 for cached reads.
 
-### How Do Developers Avoid 429 Rate Limits on the Free Muse Ember 1.1 API?
+### How Do Developers Avoid 429 Rate Limits on the Free Endpoint?
 
 Wrap your OpenAI SDK calls in a failover loop that catches HTTP `429` responses and routes overflow to paid execution or backup workhorse models through `apivel.com/v1` with PayPal Instant Checkout and a $0.20 starter trial.
 
