@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-09 (Third Action: `happywan api` 阿里 AI 视频模型规格、接入现状与编排指南上线)
+* **分类**：📝🔗 [AI 视频模型新词首发、实体防撞车、交互式编排成本计算器与双向织网]
+* **动作详情**：
+  * **防撞车与下拉意图覆盖**：针对 `happywan api` / `happy wan api`（阿里合并 HappyHorse 与 Wan 3.0 团队推出的 45 秒 1080p 原生音频 AI 视频模型），Title/MetaTitle/Description 严格绑定 `Alibaba AI video model` 隔离 `Happy Money` 借贷 API 歧义，诚实披露截至 2026-12-09 OpenRouter 与 Hugging Face 尚无公开无门槛 REST 端点。
+  * **工程增益与交互工具**：作者轮换为 `Sofia Costa`；在 `src/pages/[slug].astro` 注册 `hasCustomWidget` 去重；嵌入 3 控件交互式 `Video Storyboard & Multi-Shot Orchestration Cost Estimator`（可复现公式 `$2.49/mo` vs `$52.80/mo` at 500x45s clips）、DashScope 海外拒卡原声卡片、4 问 `FAQPage` JSON-LD 与 `infer/qwen3.7-max` 45s 分镜 JSON 流式 Python 代码。
+  * **双向织网与归档**：与 `qwen-4-release-date-api-roadmap.md`、`minimax-m4-benchmarks-pricing-api-guide.md` 完成双向互链，同步更新 `public/llms.txt`。
+* **影响页面**：
+  * `https://apivel.com/blog/happywan-api-specs-access-pricing-guide/`
+* **14 天因果响应假设**：
+  * 抢占 `happywan api`、`happy wan api`、`happywan` 早期英文搜索流量，并将受困于 DashScope `+86` 与外卡封锁的视频流编排开发者引导至 APIVEL 网关。
+
 ### 2026-12-09 (Second Action: `Muse Ember 1.1 API` 100 A 校准、双端收录与 Dev.to 过桥页外链)
 * **分类**：🔗📊 [100 A 推断词校准、双端收录与 Dev.to 技术过桥页外链]
 * **动作详情**：

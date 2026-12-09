@@ -77,7 +77,7 @@ This architecture is not necessarily the cheapest option for every task. It is p
 | :--- | :--- | :--- |
 | **Long-Horizon Coding Agent** | **Worth testing** | Strong tool use, but benchmark against Opus 5.5 on SWE tasks |
 | **Institutional Finance Agent** | **Worth testing** | Competitive Frontier Finance (64.1) &amp; analytical tooling |
-| **GUI / Computer Use** | **Worth testing** | 80.0 OSWorld v2.1 with native image/video perception |
+| **GUI / Computer Use** | **Worth testing** | 80.0 OSWorld v2.1 with native image/video perception (pair with [HappyWan API](/blog/happywan-api-specs-access-pricing-guide/) for video output) |
 | **Simple Text Classification** | **Not priority** | Always-on reasoning tokens add unnecessary latency &amp; spend |
 | **High-Frequency Autocomplete** | **Not priority** | Use lighter [MiniMax M3.1 Flash](/blog/minimax-m3-flash-api-setup-benchmark/) instead |
 | **High-Stakes Security Audit** | **Benchmark first** | Never rely on aggregate benchmark tables alone |

@@ -50,3 +50,4 @@
 | 2026-12-07 | `https://www.vincentschmalbach.com/claude-code-uses-your-api-key-over-your-subscription-even-when-youre-logged-in/` | `Kenji Tanaka` / `support@apivale.com` | `https://apivel.com/blog/9router-vs-omniroute-alternatives-guide/` | ⏳ 待审或被 Akismet 过滤（游客态暂未放出） |
 | 2026-12-07 | `https://taswar.zeytinsoft.com/using-opus-5-5-claude-code-with-microsoft-foundry-in-vs-code/` | `Elena Rostova` / `support@apivale.com` | `https://apivel.com/blog/claude-opus-5-5-vs-claude-sonnet-5-5-benchmarks/` | ⏳ 待审或受 `w3tc` 缓存影响（游客态暂未放出） |
 | 早前历史 | `https://nationalcentreforai.jiscinvolve.org/wp/2025/01/28/deepseek-initial-advice/` | `Alex @ APIVEL` / `support@apivel.com` | `https://apivel.com/deepseek-api-pricing` | ❌ 未放出（高校站严审，已订阅该帖） |
+
