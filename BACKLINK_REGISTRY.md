@@ -1,0 +1,52 @@
+# APIVEL 外部链接与过桥页台账 (Backlink & Bridge Page Registry)
+
+> 本文件统一记录所有已发布或已提交的外部链接、技术社区过桥页、开源仓库及博客评论，方便随时查阅、复测放行状态及避免同域名重复提交。
+
+---
+
+## 一、常用外链账号资产
+
+| 平台 | 账号 / 用户名 | 主页 / 用途 | 备注 |
+| :--- | :--- | :--- | :--- |
+| **Hugging Face** | `penghua-ai` | `https://huggingface.co/penghua-ai` | 已挂载官网 `https://apivel.com`，模型仓库 Community 过桥页首选 |
+| **Dev.to** | `jason5642` | `https://dev.to/jason5642` | GitHub 授权开通，300 词技术随笔即时公开收录 |
+| **GitHub** | `Jason5642` | `https://github.com/Jason5642` | 开源小工具仓库分发与聚合站外链 |
+
+---
+
+## 二、已公开生效外链（即时可见 · Googlebot / ChatGPT 可抓）
+
+### 1. Hugging Face Community 讨论帖
+
+| 日期 | 所在仓库 / 讨论帖链接 | 指向的 APIVEL 目标页 | 核验状态 |
+| :--- | :--- | :--- | :--- |
+| 2026-12-08 | `https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash/discussions/23` | `https://apivel.com/blog/minimax-mflashkv-nvme-kv-cache-guide/` | ✅ 已公开 (`HTTP 200`) |
+| 2026-12-07 | `https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/discussions/9` | `https://apivel.com/blog/qwen4-vllm-serve-recipe-fp8-gpu-guide/` | ✅ 已公开 (`HTTP 200`) |
+| 2026-12-06 | `https://huggingface.co/bartowski/Qwen4-35B-A3B-GGUF/discussions/3` | `https://apivel.com/blog/qwen-4-35b-gguf-vram-quantization-guide/` | ✅ 已公开 (`HTTP 200`) |
+| 2026-12-05 | `https://huggingface.co/Qwen/Qwen4-35B-A3B/discussions/73` | `https://apivel.com/blog/qwen4-35b-a3b-api-pricing-benchmarks-guide/` | ✅ 已公开 (`HTTP 200`) |
+
+### 2. Dev.to 技术随笔（`jason5642`）
+
+| 日期 | 文章链接 | 指向的 APIVEL 目标页 | 核验状态 |
+| :--- | :--- | :--- | :--- |
+| 2026-12-09 | `https://dev.to/jason5642/avoiding-429-rate-limits-on-metas-free-muse-ember-11-api-in-coding-agents-3711` | `https://apivel.com/blog/muse-ember-1-1-api-pricing-benchmarks-guide/` | ✅ 已公开 (`HTTP 200`) |
+| 2026-12-08 | `https://dev.to/jason5642/minimax-mflashkv-hardware-reality-why-4-kib-nvme-kv-offloading-needs-hopper-doca-2f5e` | `https://apivel.com/blog/minimax-mflashkv-nvme-kv-cache-guide/` | ✅ 已公开 (`HTTP 200`) |
+
+### 3. GitHub 开源项目外链
+
+| 日期 | 仓库链接 | 指向的 APIVEL 目标页 | 核验状态 |
+| :--- | :--- | :--- | :--- |
+| 2026-12-08 | `https://github.com/Jason5642/llm-gateway-failover` | `https://apivel.com/`（About Website）<br/>`https://apivel.com/blog/9router-vs-omniroute-alternatives-guide/`<br/>`https://apivel.com/blog/freellmapi-claude-code-review-alternatives/`<br/>`https://apivel.com/blog/minimax-mflashkv-nvme-kv-cache-guide/`<br/>`https://apivel.com/blog/qwen4-vllm-serve-recipe-fp8-gpu-guide/` | ✅ 已公开 (`HTTP 200`) |
+
+---
+
+## 三、待审核 / 长尾跟进外链（WordPress 独立博客评论）
+
+> 注意：以下域名均已提交过一次评论，按「一站一篇、严防重复」准则，**切勿再次提交**；仅需定期检查是否已通过博主审核放出。
+
+| 日期 | 目标博客页面 | 留用人名 / 邮箱 | 指向的 APIVEL 目标页 | 最近核验状态 (2026-12-09) |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-07 | `https://hirt.se/blog/?p=1596` | `Alex Rivera` / `support@apivale.com` | `https://apivel.com/blog/freellmapi-claude-code-review-alternatives/` | ⏳ 待审（已获 `awaiting moderation` 凭证，游客态暂未放出） |
+| 2026-12-07 | `https://www.vincentschmalbach.com/claude-code-uses-your-api-key-over-your-subscription-even-when-youre-logged-in/` | `Kenji Tanaka` / `support@apivale.com` | `https://apivel.com/blog/9router-vs-omniroute-alternatives-guide/` | ⏳ 待审或被 Akismet 过滤（游客态暂未放出） |
+| 2026-12-07 | `https://taswar.zeytinsoft.com/using-opus-5-5-claude-code-with-microsoft-foundry-in-vs-code/` | `Elena Rostova` / `support@apivale.com` | `https://apivel.com/blog/claude-opus-5-5-vs-claude-sonnet-5-5-benchmarks/` | ⏳ 待审或受 `w3tc` 缓存影响（游客态暂未放出） |
+| 早前历史 | `https://nationalcentreforai.jiscinvolve.org/wp/2025/01/28/deepseek-initial-advice/` | `Alex @ APIVEL` / `support@apivel.com` | `https://apivel.com/deepseek-api-pricing` | ❌ 未放出（高校站严审，已订阅该帖） |
