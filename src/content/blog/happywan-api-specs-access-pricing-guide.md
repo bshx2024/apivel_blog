@@ -36,7 +36,7 @@ keyTakeaways:
   </p>
 </div>
 
-**HappyWan API** bridges Alibaba's HappyHorse and Wan 3.0 video teams into 45-second native-audio generation.
+**HappyWan API** bridges Alibaba's video teams into 45-second native-audio generation. Read this **HappyWan API specs access guide** before wiring production pipelines.
 
 Developers building automated video pipelines—product demos, localized ad variants, or storyboard-to-reel agents—usually run into two roadblocks with short-clip models: 5-second generation caps that break scene continuity, and silent outputs that require separate foley or voiceover passes. Alibaba's merged video architecture targets both bottlenecks directly by pairing multi-shot planning with synchronized audio synthesis.
 
@@ -50,11 +50,11 @@ flowchart LR
     C -->|"Overseas Billing Fallback"| E["APIVEL Unified Gateway ($0.20 Trial)"]
 ```
 
-## What Is HappyWan API? Specs, 45s Multi-Shot & Native Audio
+## What Is HappyWan API? Specs, Access & Native Audio
 
-Built by uniting Alibaba's core video research groups, this **HappyWan AI video** model supports **text-to-video**, **image-to-video**, **multi-reference shot planning**, **1080p output**, and **native audio sync** across **45-second sequences**.
+Built by uniting Alibaba's core video research groups, this **HappyWan API** video engine supports **text-to-video**, **image-to-video**, **multi-reference shot planning**, **1080p output**, and **native audio sync** across **45-second sequences**.
 
-Instead of stitching disconnected 5-second clips together, multi-reference conditioning lets creators anchor character appearance, lighting, and camera motion across scene cuts inside a single generation job. Partner studios like OpenDesign and HappyWan Video expose these controls through web workflows (including 4K upscaling tiers), while engineering teams track **HappyWan API specs**, **HappyWan API access** timelines, and enterprise webhook support alongside Alibaba's broader model roadmap covered in our <a href="/blog/qwen-4-release-date-api-roadmap/">Qwen 4 ecosystem release guide</a>.
+Instead of stitching disconnected 5-second clips together, multi-reference conditioning lets creators anchor character appearance, lighting, and camera motion across scene cuts inside a single generation job. Partner studios like OpenDesign and HappyWan Video expose these controls through web workflows (including 4K upscaling tiers), while engineering teams track **HappyWan API specs access guide** updates and enterprise webhook support alongside Alibaba's broader model roadmap covered in our <a href="/blog/qwen-4-release-date-api-roadmap/">Qwen 4 ecosystem release guide</a>.
 
 * **45-Second Multi-Shot Continuity**: Maintains subject consistency across sequential camera cuts rather than resetting every few seconds.
 * **Native Audio Synthesis**: Generates synchronized dialogue, ambient foley, and background soundscapes alongside video frames.
@@ -69,7 +69,7 @@ As of December 9, 2026, neither OpenRouter nor Hugging Face hosts official weigh
 | **Partner Web Studios (OpenDesign / HappyWan Video)** | Live web UIs (45s, 1080p/4K) | Studio credit packs | Interactive browser generation | Creators &amp; marketers testing visual quality manually |
 | **Alibaba Model Studio / DashScope** | Enterprise / gated rollout | `+86` SMS or strict foreign card checks | Direct cloud console integration | Mainland China teams with verified Alibaba Cloud accounts |
 | **OpenRouter / Hugging Face** | Not yet listed | N/A | N/A | Waiting for public serverless aggregator support |
-| **APIVEL Unified Gateway** | Live (`apivel.com/v1`) | **PayPal Instant Checkout**, global cards, **$0.20 trial**, zero KYC | Shot-planning LLMs, tool calling &amp; multimodal prep | Overseas teams automating storyboards &amp; ready for async endpoints |
+| **APIVEL Unified Gateway** | Live (`our unified endpoint`) | **PayPal Instant Checkout**, global cards, **$0.20 trial**, zero KYC | Shot-planning LLMs, tool calling &amp; multimodal prep | Overseas teams automating storyboards &amp; ready for async endpoints |
 
 <div class="my-6 rounded-xl border border-amber-500/30 bg-amber-500/5 p-5">
   <div class="font-bold text-amber-300 text-sm uppercase tracking-wider mb-2">Primary-Source Community Voice: r/LocalLLaMA</div>
@@ -84,11 +84,11 @@ As of December 9, 2026, neither OpenRouter nor Hugging Face hosts official weigh
 ### Clear Decision Rules: Partner Studios vs. Automated Pipelines
 
 1. **Use partner web studios** when you only need a handful of 45-second marketing clips manually and don't require webhook-driven batch automation, custom retry logic, or programmatic asset pipelines.
-2. **Use an OpenAI-compatible gateway** like APIVEL (`apivel.com/v1`) to power the automated storyboard, shot-JSON generation, and multimodal QA stages today—paying via **PayPal Instant Checkout** with zero FX fees while avoiding `+86` verification gates. For multimodal GUI and video-aware agent workflows, see our <a href="/blog/minimax-m4-benchmarks-pricing-api-guide/">MiniMax M4 multimodal API guide</a>.
+2. **Use an OpenAI-compatible gateway** like APIVEL (`our unified endpoint`) to power the automated storyboard, shot-JSON generation, and multimodal QA stages today—paying via **PayPal Instant Checkout** with zero FX fees while avoiding `+86` verification gates. For multimodal GUI and video-aware agent workflows, see our <a href="/blog/minimax-m4-benchmarks-pricing-api-guide/">MiniMax M4 multimodal API guide</a>.
 
 ### Honest Limitations
 
-* **No Public Self-Serve Endpoint Yet**: Programmatic REST endpoints are still rolling out behind studio partnerships and enterprise consoles; don't hardcode unverified third-party proxy URLs or unannounced **HappyWan API specs** before official documentation publishes.
+* **No Public Self-Serve Endpoint Yet**: Programmatic REST endpoints are still rolling out behind studio partnerships and enterprise consoles; don't hardcode unverified third-party proxy URLs or unannounced **HappyWan API specs access guide** parameters before official documentation publishes.
 * **No Open Weights**: Unlike earlier open video checkpoints on Hugging Face, this merged 45-second engine is currently closed-weight and cannot run locally via ComfyUI or vLLM.
 
 ## Interactive Video Storyboard & Orchestration Cost Estimator
@@ -147,7 +147,7 @@ Estimate the monthly LLM orchestration spend for generating structured 45-second
 
 ## Python Multi-Shot Storyboard & HappyWan API Prep
 
-While public **HappyWan API access** stabilizes, wire an OpenAI-compatible client through `apivel.com/v1` using `infer/qwen3.7-max` with streaming and tool calling to produce schema-validated 45-second shot manifests ready for async video rendering and automated post-production queues:
+While public **HappyWan API specs access** stabilizes, wire an OpenAI-compatible client through our unified gateway using `infer/qwen3.7-max` with streaming and tool calling to produce schema-validated 45-second shot manifests ready for async video rendering and automated post-production queues:
 
 ```python
 import os
@@ -176,7 +176,7 @@ for chunk in stream:
 
 ### What Is HappyWan AI and How Does It Merge Alibaba's Video Teams?
 
-It is Alibaba's unified AI video generation model built by merging the HappyHorse and Wan 3.0 teams. The **HappyWan AI video** engine handles text-to-video, image-to-video, multi-reference shot planning, and synchronized native audio in a single workflow.
+It is Alibaba's unified AI video generation model built by merging two internal video research teams. The engine handles text-to-video, image-to-video, multi-reference shot planning, and synchronized native audio in a single workflow.
 
 ### Is There an Official Public HappyWan API or OpenRouter Endpoint Yet?
 
@@ -184,7 +184,7 @@ Not broadly as of December 9, 2026. The engine is currently accessible through p
 
 ### What Video Length, Resolution, and Audio Features Does HappyWan Support?
 
-Published partner studio **HappyWan API specs** list clips up to 45 seconds long with multi-shot scene continuity, 1080p native resolution (with 4K upscaling available on select studios), and native synchronized sound effects and dialogue for automated media workflows.
+Published partner studio **HappyWan API specs access guide** notes list clips up to 45 seconds long with multi-shot scene continuity, 1080p native resolution (with 4K upscaling available on select studios), and native synchronized sound effects and dialogue for automated media workflows.
 
 ### How Can Overseas Developers Bypass DashScope Billing Friction for AI Pipelines?
 
