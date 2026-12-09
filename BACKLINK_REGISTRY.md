@@ -11,6 +11,7 @@
 | **Hugging Face** | `penghua-ai` | `https://huggingface.co/penghua-ai` | 已挂载官网 `https://apivel.com`，模型仓库 Community 过桥页首选 |
 | **Dev.to** | `jason5642` | `https://dev.to/jason5642` | GitHub 授权开通，300 词技术随笔即时公开收录 |
 | **GitHub** | `Jason5642` | `https://github.com/Jason5642` | 开源小工具仓库分发与聚合站外链 |
+| **Hashnode** | `jason5642` | `https://jason5642.hashnode.dev/` | 已挂载官网 `https://apivel.com/`，AI/Google 索引友好型独立技术博客域 |
 
 ---
 
@@ -32,7 +33,13 @@
 | 2026-12-09 | `https://dev.to/jason5642/avoiding-429-rate-limits-on-metas-free-muse-ember-11-api-in-coding-agents-3711` | `https://apivel.com/blog/muse-ember-1-1-api-pricing-benchmarks-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-08 | `https://dev.to/jason5642/minimax-mflashkv-hardware-reality-why-4-kib-nvme-kv-offloading-needs-hopper-doca-2f5e` | `https://apivel.com/blog/minimax-mflashkv-nvme-kv-cache-guide/` | ✅ 已公开 (`HTTP 200`) |
 
-### 3. GitHub 开源项目外链
+### 3. Hashnode 技术博客（`jason5642.hashnode.dev`）
+
+| 日期 | 文章链接 | 指向的 APIVEL 目标页 | 核验状态 |
+| :--- | :--- | :--- | :--- |
+| 2026-12-09 | `https://jason5642.hashnode.dev/happywan-api-status-check-alibaba-s-45s-video-model-overseas-pipeline-prep` | `https://apivel.com/blog/happywan-api-specs-access-pricing-guide/` | ✅ 已公开 (`HTTP 200`) |
+
+### 4. GitHub 开源项目外链
 
 | 日期 | 仓库链接 | 指向的 APIVEL 目标页 | 核验状态 |
 | :--- | :--- | :--- | :--- |

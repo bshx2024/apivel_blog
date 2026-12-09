@@ -32,6 +32,18 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-09 (Fourth Action: `happywan api` 100 A 扫榜校准、双端收录与 Hashnode 新域名过桥页外链)
+* **分类**：🔗📊 [3/4/5 词密度扫榜、双端收录与 Hashnode 新独立域外链]
+* **动作详情**：
+  * **100 A 扫榜校准**：清理正文中 `wan 3 0` / `apivel com v1` 竞争词组，使 `happywan api` / `happywan api specs` / `happywan api specs access` / `happywan api specs access guide` 包揽 2/3/4/5-gram 榜首（`acdd345`）。
+  * **双端收录**：完成 GSC (`URL Inspection → Request Indexing`) 与 Bing (`URL Submission`) 提交。
+  * **全新外链域 Hashnode**：新开通 `https://jason5642.hashnode.dev/`（`Social links` 挂载 `https://apivel.com/` 与 `https://github.com/Jason5642`），发布 *HappyWan API Status Check: Alibaba's 45s Video Model & Overseas Pipeline Prep*（标签 `#ai` `#video-generation` `#api` `#python`），实测 `HTTP 200`，内链指向 `https://apivel.com/blog/happywan-api-specs-access-pricing-guide/`；同步归档至 `BACKLINK_REGISTRY.md`。
+* **影响页面**：
+  * `https://apivel.com/blog/happywan-api-specs-access-pricing-guide/`
+  * `https://apivel.com/`
+* **14 天因果响应假设**：
+  * 拓宽 Referring Domains 多样性（新增 `hashnode.dev`），加速 `happywan api` 索引收录与 AI 引用。
+
 ### 2026-12-09 (Third Action: `happywan api` 阿里 AI 视频模型规格、接入现状与编排指南上线)
 * **分类**：📝🔗 [AI 视频模型新词首发、实体防撞车、交互式编排成本计算器与双向织网]
 * **动作详情**：
