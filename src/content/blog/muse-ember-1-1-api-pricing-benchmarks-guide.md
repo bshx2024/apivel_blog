@@ -66,7 +66,7 @@ Comparing this lightweight execution checkpoint against `Muse Spark 1.3` shows a
 
 | Model / Tier | Input / Output (Per Million) | Cached Input | Context / Max Output | Recommended For (Decision Rule) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Muse Ember 1.1 (:free)** | **$0 / $0** (rate-limited) | N/A | 1M / 524K | Non-sensitive prototypes, hackathons, and burst testing |
+| **Ember 1.1 (:free)** | **$0 / $0** (rate-limited) | N/A | 1M / 524K | Non-sensitive prototypes, hackathons, and burst testing |
 | **Muse Ember (Paid)** | **$0.10 / $0.50** | $0.004 | 1M / 943K | High-volume tool calls, doc parsing, and CI subtasks |
 | **Muse Spark 1.3** | **$1.25 / $4.25** | $0.15 | 1M / 943K | Long-running multi-agent planning and hard refactors |
 | **APIVEL Unified Gateway** | Pay-as-you-go (`apivel.com/v1`) | Provider-matched | 1M+ across providers | Production failover, PayPal checkout, and zero-KYC access |
@@ -77,7 +77,7 @@ Comparing this lightweight execution checkpoint against `Muse Spark 1.3` shows a
     "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to Muse Ember. It is suited for high-volume coding and agent work, such as coding subtasks, document parsing, and tool routing across 1M-token contexts."
   </p>
   <p class="text-xs text-muted-foreground m-0">
-    Sources: <a href="https://openrouter.ai/meta/muse-ember-1.1:free" target="_blank" rel="noopener noreferrer">OpenRouter Muse Ember 1.1 Listing</a> &amp; <a href="https://ai.meta.com/muse/" target="_blank" rel="noopener noreferrer">Meta Muse Platform</a> (HTTP 200 verified).
+    Sources: <a href="https://openrouter.ai/meta/muse-ember-1.1:free" target="_blank" rel="noopener noreferrer">OpenRouter Model Listing</a> &amp; <a href="https://ai.meta.com/muse/" target="_blank" rel="noopener noreferrer">Meta Muse Platform</a> (HTTP 200 verified).
   </p>
 </div>
 
@@ -88,15 +88,15 @@ Comparing this lightweight execution checkpoint against `Muse Spark 1.3` shows a
 
 ### Honest Limitations
 
-* **Shared `:free` Rate Limits**: With only 2 upstream providers backing the free tier, parallel subagent loops can hit `429` errors during US/EU peak hours.
+* **Shared `:free` Rate Limits**: With only 2 upstream providers backing the free tier, parallel subagent loops can hit `429` errors during US/EU peak hours, stalling automated repository indexing mid-run.
 * **No Self-Hosting Option**: Because weights are not on Hugging Face, air-gapped or local Ollama/vLLM deployments are unavailable.
 
-## Interactive Muse Ember 1.1 vs. Spark 1.3 Cost Estimator
+## Interactive Ember 1.1 vs. Spark 1.3 Cost Estimator
 
-Calculate monthly spend when offloading 80% of agent volume to **Muse Ember** vs. running everything on **Muse Spark 1.3**.
+Calculate monthly spend when offloading 80% of agent volume to Meta's lightweight execution tier vs. running everything on `Spark 1.3`.
 
 <div class="my-6 rounded-xl border border-primary/30 bg-card p-5" id="ember-calc">
-  <div class="font-bold text-white text-base mb-3">Muse Ember 1.1 vs. Muse Spark 1.3 Monthly Cost Estimator</div>
+  <div class="font-bold text-white text-base mb-3">Ember 1.1 vs. Spark 1.3 Monthly Cost Estimator</div>
   <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
     <div>
       <label for="em-tokens" class="block text-xs font-medium text-muted-foreground mb-1">Monthly Volume (Million Tokens)</label>
@@ -144,9 +144,9 @@ Calculate monthly spend when offloading 80% of agent volume to **Muse Ember** vs
 
 **Reproducible baseline formula (50M tokens, 80/20 split, 50% cache)**: `(20M uncached × $0.10) + (20M cached × $0.004) + (10M output × $0.50) = $7.08/mo` on paid Muse Ember, versus `(20M × $1.25) + (20M × $0.15) + (10M × $4.25) = $70.50/mo` on Spark 1.3.
 
-## Production Python Failover for Muse Ember 1.1 API
+## Production Python Failover for Ember 1.1 API
 
-Use the OpenAI-compatible client below to call `meta/muse-ember-1.1:free` with streaming and tool calling, automatically falling back to paid execution through `apivel.com/v1` on `429` rate limits:
+Use the OpenAI-compatible client below to call the free preview endpoint with streaming and tool calling, automatically falling back to paid execution through `apivel.com/v1` on `429` rate limits:
 
 ```python
 import os
@@ -178,15 +178,15 @@ for model_id in ("meta/muse-ember-1.1:free", "meta/muse-ember"):
 
 ## Frequently Asked Questions
 
-### Is Muse Ember 1.1 Open Source or Available on Hugging Face?
+### Is Ember 1.1 Open Source or Available on Hugging Face?
 
 No. As of December 9, 2026, this Meta AI checkpoint is only available as a hosted API (`meta/muse-ember-1.1:free`) and has not been released as open weights on Hugging Face, meaning local vLLM or Ollama self-hosting is not supported yet.
 
-### What Is the Difference Between Muse Ember 1.1 and Muse Spark 1.3?
+### What Is the Difference Between Ember 1.1 and Spark 1.3?
 
 The lightweight execution checkpoint is built for high-volume coding subtasks, document parsing, and tool routing, whereas `Muse Spark 1.3` is a heavier multimodal reasoning model ($1.25/$4.25 per million tokens) designed for long-running multi-agent planning and complex refactors.
 
-### How Much Does the Muse Ember 1.1 API Cost After the Free Tier?
+### How Much Does the Ember 1.1 API Cost After the Free Tier?
 
 The `meta/muse-ember-1.1:free` preview tier costs $0 per million tokens with shared rate limits, while the paid `meta/muse-ember` baseline is priced at $0.10 per million input tokens, $0.50 per million output tokens, and $0.004 for cached reads.
 
