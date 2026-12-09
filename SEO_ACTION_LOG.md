@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-09 (Second Action: `Muse Ember 1.1 API` 100 A 校准、双端收录与 Dev.to 过桥页外链)
+* **分类**：🔗📊 [100 A 推断词校准、双端收录与 Dev.to 技术过桥页外链]
+* **动作详情**：
+  * **100 A 与主推断词校准**：清理正文中多余的 `1.1 API` 2-gram 干扰与 7 处 `Muse Ember 1.1` 重复（`a16fe22`），哥飞页面军师复测达成 **`On Page 100 A`**、聚焦 `100%`、词数 `1667`、金色首位推断词精准对齐 **`muse ember 1 (TH)`**。
+  * **双端收录**：完成 GSC (`URL Inspection → Request Indexing`) 与 Bing (`URL Submission`) 提交。
+  * **Dev.to 过桥页**：通过 `jason5642` 发布短随笔 *Avoiding 429 Rate Limits on Meta's Free Muse Ember 1.1 API in Coding Agents*（标签 `#llm` `#ai` `#python` `#api`），内链指向 `https://apivel.com/blog/muse-ember-1-1-api-pricing-benchmarks-guide/`。
+* **影响页面**：
+  * `https://apivel.com/blog/muse-ember-1-1-api-pricing-benchmarks-guide/`
+* **14 天因果响应假设**：
+  * 加速 `Muse Ember 1.1 API` 在 Google / Bing / `OAI-SearchBot` 的冷启动收录，并依托 `100 A` 主题聚焦与 Dev.to 外部技术锚点推动长尾词入榜。
+
 ### 2026-12-09 (First Action: `Muse Ember 1.1 API` 1M 多模态执行模型评测与 429 容灾指南上线)
 * **分类**：📝🔗 [Meta AI 免费预览新模型首发、实体防撞车、交互式成本对比器与双向织网]
 * **动作详情**：
