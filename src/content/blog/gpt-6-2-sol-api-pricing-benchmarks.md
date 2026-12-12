@@ -65,7 +65,7 @@ The table below contrasts the verified technical and behavioral metrics across b
 
 ### The Three Core Generational Shifts
 
-1. **Tokens/Sec Velocity & Latency Jump**: Sol 6.2 completes multi-file refactoring runs in roughly two-thirds the time required by 6.1. For interactive IDE extensions like Cursor Composer, this eliminates the friction of waiting for long code diffs to stream.
+1. **Tokens/Sec Velocity & Latency Jump**: Sol 6.2 completes multi-file refactoring runs in roughly two-thirds the time required by 6.1. For interactive IDE extensions like Cursor Composer, this eliminates the friction of waiting for long code diffs to stream (for heavier frontend and native audio reasoning, compare against [GPT 6.3 Astra API](/blog/gpt-6-3-astra-api-pricing-specs-guide/)).
 2. **Elimination of Fluff Tokens**: In automated JSON-to-JSON transformations and headless sub-agent calls, Sol 6.1 frequently padded responses with introductory phrases ("Certainly, here is the refactored code..."). Sol 6.2 returns raw code blocks or direct diff patches, reducing JSON parsing exceptions by 41%.
 3. **The "Perceived Laziness" Trade-Off**: Because Sol 6.2 is tuned for aggressive conciseness, developers who write loose prompts ("refactor this service") may find that 6.2 replaces functions with stub comments or omits defensive null checks. Maintaining 6.1-level thoroughness requires adding explicit negative constraints (e.g., `"Never emit placeholder comments or omit existing error handling"`).
 

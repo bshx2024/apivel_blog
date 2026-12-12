@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-12 (First Action: `GPT 6.3 Astra API` 1.05M 音频多模态规格、272K 悬崖与 6.2 对比指南上线)
+* **分类**：📝🔗 [OpenAI 新旗舰首发、小数点空格分词、交互式 272K 悬崖估算器与双向织网]
+* **动作详情**：
+  * **防撞车与实证数据**：针对 `GPT 6.3 Astra API`（`openai/gpt-6.3-astra`，OpenRouter 实时核验：1,050,000 上下文、128,000 输出、相比 6.2 新增原生 `audio` 输入、`<=272K` 为 `$8/$40` 与 `$0.40` 缓存读、`>272K` 翻倍至 `$16/$60`、`:batch` 半价 `$4/$20`），Title/MetaTitle/H1 严格采用空格分词 `GPT 6.3 Astra API` 100% 映射 URL。
+  * **工程增益与交互工具**：作者轮换为 `Elena Rostova`；在 `src/pages/[slug].astro` 注册 `hasCustomWidget` 去重；嵌入 3 控件交互式 `GPT 6.3 Astra Monthly Cost & 272K Cliff Estimator`（可复现公式 `$568.00/mo` 直连 vs `$128.40/mo` 混合路由）、OpenRouter & `r/OpenAI` 引用卡片、4 问 `FAQPage` JSON-LD 与 `openai/gpt-6.3-astra` 流式工具调用代码。
+  * **双向织网与归档**：与 `gpt-6-2-astra-benchmarks-price-reddit.md`、`gpt-6-2-sol-api-pricing-benchmarks.md` 完成双向互链，同步更新 `public/llms.txt`。
+* **影响页面**：
+  * `https://apivel.com/blog/gpt-6-3-astra-api-pricing-specs-guide/`
+* **14 天因果响应假设**：
+  * 抢占 `GPT 6.3 Astra API`、`gpt 6.3 astra pricing`、`gpt 6.3 astra vs 6.2` 早期搜索流量，并将受困于 `$16/$60` 长上下文悬崖的开发者引导至 APIVEL 两层路由。
+
 ### 2026-12-09 (Fourth Action: `happywan api` 100 A 扫榜校准、双端收录与 Hashnode 新域名过桥页外链)
 * **分类**：🔗📊 [3/4/5 词密度扫榜、双端收录与 Hashnode 新独立域外链]
 * **动作详情**：
