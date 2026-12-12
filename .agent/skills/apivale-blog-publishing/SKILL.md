@@ -450,6 +450,10 @@ bun scripts/check-no-circular.cjs
      ```powershell
      bun -e "const r=await fetch('https://apivel.com/blog/<slug>/'); console.log('Status:', r.status, 'Final URL:', r.url);"
      ```
+   - 确认 `HTTP 200` 后，立即运行 IndexNow 秒推 Bing（可同时传入新博文 slug 与 Gate 3 修改过的旧博文 slug）：
+     ```powershell
+     bun scripts/ping_indexnow.cjs <new-slug> <updated-old-slug-1>
+     ```
    - **回复末尾强制显式交付**：写好博文并推送后，**无需等待用户追问**，必须在最终回复中单独列出可直接复制发给**哥飞页面军师**的标准线上网址与建议目标关键词：
      - **页面 URL**：`https://apivel.com/blog/<slug>/`
      - **建议目标关键词**：`<核心主词>`（如 `hungerG` / `hungerg ai model`）
