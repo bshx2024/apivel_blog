@@ -1368,20 +1368,25 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 					});
 				};
 
-				// Trigger 1: Deep scroll (35% of article depth, ensuring user is genuinely reading)
-				const handleScrollTrigger = () => {
-					const scrollTotal = document.documentElement.scrollHeight - window.innerHeight;
-					if (scrollTotal > 0 && (window.scrollY / scrollTotal) >= 0.35) {
-						showCtaSmoothly();
-						window.removeEventListener('scroll', handleScrollTrigger);
-					}
-				};
-				window.addEventListener('scroll', handleScrollTrigger, { passive: true });
-
-				// Trigger 2: High engagement time (reading continuously for 25s without interruption)
-				setTimeout(() => {
+				const isWideDesktop = window.innerWidth >= 1380;
+				if (isWideDesktop) {
 					showCtaSmoothly();
-				}, 25000);
+				} else {
+					// Trigger 1: Deep scroll (35% of article depth, ensuring user is genuinely reading)
+					const handleScrollTrigger = () => {
+						const scrollTotal = document.documentElement.scrollHeight - window.innerHeight;
+						if (scrollTotal > 0 && (window.scrollY / scrollTotal) >= 0.35) {
+							showCtaSmoothly();
+							window.removeEventListener('scroll', handleScrollTrigger);
+						}
+					};
+					window.addEventListener('scroll', handleScrollTrigger, { passive: true });
+
+					// Trigger 2: High engagement time (reading continuously for 25s without interruption)
+					setTimeout(() => {
+						showCtaSmoothly();
+					}, 25000);
+				}
 			}
 
 			if (closeBtn && ctaContainer) {
@@ -1964,6 +1969,15 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 		z-index: 1000;
 		box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 1px 3px rgba(255, 255, 255, 0.1) inset;
 		animation: float-in-card 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+	}
+
+	@media (min-width: 1380px) {
+		.dynamic-floating-cta {
+			top: 6rem;
+			bottom: auto;
+			right: max(1.5rem, calc((100vw - 800px) / 2 - 304px));
+			width: 280px;
+		}
 	}
 
 	.dynamic-floating-cta::before {
