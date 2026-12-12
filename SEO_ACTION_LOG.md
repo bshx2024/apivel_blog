@@ -32,6 +32,17 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-12 (Second Action: `GPT 6.3 Astra API` 100 A 校准、CRO 右侧伴随卡升级、IndexNow 秒推与 Dev.to + Hashnode 双外链)
+* **分类**：🔗⚙️ [100 A 修复、CRO 右侧伴随同步、IndexNow 自动化上线与双社区外链]
+* **动作详情**：
+  * **100 A 与 CRO 同步升级**：修复 `description` 中 `>` 截断 `<meta>` 标签的 Bug 并压低 4-gram 密度至 `2.73%`（`0fe9139`）；在 `src/pages/[slug].astro` 为 `gpt-6-3-astra` 注册专属 `TOPIC_CONFIG`（避免误显 `GPT-5.6` 文案），并将宽屏桌面端（`>=1380px`）悬浮卡升级为右侧空白区 `sticky` 伴随卡（`86849c5`）。
+  * **IndexNow 自动化收录**：生成 `public/3f9d5ef236eab59da6910f074a01fb68.txt` 与 `scripts/ping_indexnow.cjs`，首次批量推送近 4 篇博文至 Bing IndexNow 返回 **`HTTP 202 Accepted`**，并写入 `SKILL.md` Gate 5。
+  * **双外链落地**：Dev.to（Dofollow）发布 *Avoiding the 272K Token Pricing Cliff on OpenAI's GPT 6.3 Astra API*；Hashnode 发布 *GPT 6.3 Astra vs 6.2: Why Native Audio Input Changes Agent Debugging*，均实测 `HTTP 200` 并记入 `BACKLINK_REGISTRY.md`。
+* **影响页面**：
+  * `https://apivel.com/blog/gpt-6-3-astra-api-pricing-specs-guide/`
+* **14 天因果响应假设**：
+  * 结合 IndexNow 秒推、100 A 聚焦及 Dev.to Dofollow + Hashnode 双锚点，加速 `GPT 6.3 Astra API` 收录并提升转化率。
+
 ### 2026-12-12 (First Action: `GPT 6.3 Astra API` 1.05M 音频多模态规格、272K 悬崖与 6.2 对比指南上线)
 * **分类**：📝🔗 [OpenAI 新旗舰首发、小数点空格分词、交互式 272K 悬崖估算器与双向织网]
 * **动作详情**：
