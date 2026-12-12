@@ -125,6 +125,9 @@ if (slugLower.includes('hungerg')) {
 } else if (postMeta.includes('sonnet') || postMeta.includes('claude') || postMeta.includes('fable') || postMeta.includes('flashprove')) {
 	targetTopic = 'claude';
 	initialModel = 'claude-sonnet-5';
+} else if (slugLower.includes('gpt-6-3-astra') || postMeta.includes('gpt-6.3-astra')) {
+	targetTopic = 'gpt-6-3-astra';
+	initialModel = 'openai/gpt-6.3-astra';
 } else if (postMeta.includes('gpt-5.6') || postMeta.includes('gpt-5-6') || postMeta.includes('gpt-6') || postMeta.includes('luna') || postMeta.includes('sol') || postMeta.includes('astra') || postMeta.includes('terra')) {
 	targetTopic = 'gpt56';
 	initialModel = 'infer/qwen3.7-max';
@@ -501,6 +504,8 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 					topic = 'kimi';
 				} else if (fullArticleText.includes('cursor') || fullArticleText.includes('composer')) {
 					topic = 'cursor';
+				} else if (fullArticleText.includes('gpt 6.3 astra') || fullArticleText.includes('gpt-6.3-astra')) {
+					topic = 'gpt-6-3-astra';
 				} else if (fullArticleText.includes('gpt-5.6') || fullArticleText.includes('luna') || fullArticleText.includes('sol')) {
 					topic = 'gpt56';
 				} else {
@@ -1220,6 +1225,40 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 							desc: '拒绝高额订阅，拒绝限流。使用 APIVEL 代理，支持 PayPal 全球充值，绑定 GitHub 免费体验 $0.20 起步额度。',
 							btnText: '立即配置 Cursor 代理 →',
 							utmCampaign: 'cursor_optimization'
+						}
+					}
+				},
+				'gpt-6-3-astra': {
+					floating: {
+						en: {
+							badge: '⚡ 77% Agent Cost Cut',
+							title: 'Route GPT 6.3 Astra Without 272K Cliffs',
+							desc: 'Keep complex audio & frontend turns on GPT 6.3 Astra ($8/$40) and offload 80% of subtasks via APIVEL ($0.20 trial, PayPal).',
+							btnText: 'Test With $0.20 Trial →',
+							utmCampaign: 'gpt63_astra_cost'
+						},
+						zh: {
+							badge: '⚡ 降本 77%',
+							title: '智能分流 GPT 6.3 Astra，避开 272K 翻倍悬崖',
+							desc: '音频与复杂前端走 GPT 6.3 Astra ($8/$40)，80% 常规子任务走主力池，注册即送 $0.20 + 首充加赠 50%。',
+							btnText: '领取 $0.20 免费测试 →',
+							utmCampaign: 'gpt63_astra_cost'
+						}
+					},
+					inline: {
+						en: {
+							badge: '⚡ Hybrid Routing',
+							title: 'Cut GPT 6.3 Astra Bills by 77%',
+							desc: 'Avoid $16/$60 over-272K charges by pairing GPT 6.3 Astra with fast workhorse routing under one APIVEL key ($0.20 free trial, PayPal).',
+							btnText: 'Start Free Trial →',
+							utmCampaign: 'gpt63_astra_cost'
+						},
+						zh: {
+							badge: '⚡ 双层混合路由',
+							title: '把 GPT 6.3 Astra 月账单压低 77%',
+							desc: '单一 APIVEL 密钥避开 >272K $16/$60 高倍率悬崖，支持 PayPal 即时结账与 $0.20 起步测试金。',
+							btnText: '立即免费测试 →',
+							utmCampaign: 'gpt63_astra_cost'
 						}
 					}
 				},
