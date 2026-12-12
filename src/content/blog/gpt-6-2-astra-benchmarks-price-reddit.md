@@ -59,7 +59,7 @@ GPT 6.2 Astra is OpenAI's canary checkpoint for deep subprocess isolation and co
 
 ### Has OpenAI Officially Released GPT 6.2 Astra? (Release Date Truth)
 
-OpenAI has published **no official release changelog** for `gpt-6.2-astra`. Observed runs stem from A/B canary testing in Codex and Vercel v0, creating rate-limit and schema volatility for production pipelines.
+OpenAI has published **no official release changelog** for `gpt-6.2-astra`. Observed runs stem from A/B canary testing in Codex and Vercel v0, creating rate-limit and schema volatility for production pipelines (if you are evaluating the newer `openai/gpt-6.3-astra` checkpoint with native audio input, see our [GPT 6.3 Astra API pricing and specs guide](/blog/gpt-6-3-astra-api-pricing-specs-guide/)).
 
 ## 2. How to Access GPT 6.2 Astra: Codex CLI, v0 & API Gateways
 
