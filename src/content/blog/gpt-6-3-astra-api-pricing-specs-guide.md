@@ -185,11 +185,11 @@ for chunk in stream:
 
 The 6.3 release keeps the 1M-class context window (`1,050,000` tokens) and `128K` max output ceiling while adding native audio input alongside text, images, and files. It is tuned for harder agentic coding, frontend generation, and physical-engineering tasks without raising base `$8` and `$40` token rates.
 
-### What Is the Pricing for GPT 6.3 Astra API and Batch Calls?
+### What Is the Pricing for 6.3 Astra and Batch Calls?
 
 Standard pricing up to 272K prompt tokens is $8 per million input tokens, $40 per million output tokens, $0.40 for cached reads, and $10 for cache writes. Above 272K tokens, rates rise to $16/$60, while `:batch` cuts all rates by 50% ($4/$20).
 
-### Does GPT 6.3 Astra API Support Native Audio and Multimodal Files?
+### Does 6.3 Astra Support Native Audio and Multimodal Files?
 
 Yes. Live registry metadata confirms input modalities include text, image, audio, and file payloads, returning text completions or structured tool calls without requiring a separate speech-to-text preprocessor or external OCR pipeline.
 
