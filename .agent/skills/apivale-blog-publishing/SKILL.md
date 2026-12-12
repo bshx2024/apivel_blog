@@ -151,6 +151,7 @@ description: >-
 * **H1 标题**：$\le 80$ 字符，直击核心痛点，且主词短语与 Title 保持 100% 对称。
   * *GLM-5.4 vs 5.3 实战范例*：`# GLM-5.4 vs 5.3: Flash Differences, Loop Architecture & Benchmarks`（**65 字符**）。
 * **Meta Description**：**140–160 字符**，高 CTR 承诺，必须完整包含截图所反映的自然语言核心词句（包含衍生版、竞品对比与核心架构痛点）。
+  * **【HTML 属性防截断红线】严禁在 `title`、`metaTitle`、`description` 中出现裸 `>` 或 `<` 符号**（例如写 `>272K cliff` 会导致 `<meta name="description">` 和 `og:description` 在 `>` 处被 SEO 解析器截断，直接丢 `5 + 4 + 1.3 = 10.3` 分！必须改写为 `272K cliff` / `above-272K` / `under 100K`）。
   * **【GSC 实战防 0-CTR 铁律】信息/对比/评测类 SERP 摘要严禁营销词堆砌**：在 `metaTitle` 与 `description` 中，禁止出现 `Cost Fix`、`PayPal`、`Zero-KYC`、`on APIVEL` 等强导流词汇，否则即使排到首页第 4–8 名也会因“像广告/导流页”而遭遇 0% CTR。摘要必须用实测数据、安全风险结论或对比维度赢取点击，商业转化留给正文 `.cta-card`。
   * **【4 词推断词 100% 命中红线】**：若 Title/H1 为消除歧义绑定了技术定语（如 `Seaglass Alpha AI Model`），`description` 中**必须完整保留全部 4 个核心单词**（禁止缩写成 `Seaglass Alpha` 漏掉 `AI model`，否则描述命中率跌至 50% 直接被军师扣 2 分）。
   * *GLM-5.4 vs 5.3 实战范例*：`GLM 5.4 vs 5.3: Flash Differences, Loop Transformer architecture, SWE coding benchmarks, token pricing vs GPT, and hybrid routing.`（**140+ 字符**）。
@@ -402,8 +403,10 @@ flowchart TD
     G4 --> G5["Gate 5: 本地 Astro 构建验证 & git push origin main"]
 ```
 
-### Gate 1: 动态话题注册 (`src/pages/[slug].astro`)
-若文章涉及新的场景或模型（如 `glm-5.4`, `gpt-6-2-astra`, `claude-opus-5-5`），必须在 `src/pages/[slug].astro` 的 `TOPIC_CONFIG` 中注册专属中英文转化卡片文案，并扩充 `ApiPriceCalculator.astro` 与 `CliConfigGenerator.astro`。
+### Gate 1: 动态话题注册与转化文案全端同步门禁 (`src/pages/[slug].astro`)
+若文章涉及新的模型或版本系列（如 `gpt-6-3-astra`, `glm-5.4`, `claude-opus-5-5`），**发布前必须执行双端 CRO 同步核验**：
+1. **文内 `.cta-card` 核验**：主按钮 `preset=<当前模型ID>`、`from_blog=<当前slug>`、`redirect=%2Fdashboard%3Fquickstart%3Dtrue`，且标题/文案体现当前主推模型与钱包三权益；
+2. **`[slug].astro` 伴随卡/横幅同步（防跨代串台）**：检查 `src/pages/[slug].astro` 的服务端 `targetTopic`/`initialModel`、客户端 `topic` 判断与 `TOPIC_CONFIG`（`floating` 宽屏 `>=1380px` 右侧伴随卡片 + `inline` 文中横幅），绝不允许新版本（如 `GPT 6.3 Astra`）命中旧版本规则（如 `gpt56` 的 `Luna/Sol` 文案）。必要时立即注册专属 `TOPIC_CONFIG` 中英文条目并扩充计算器/CLI 组件。
 
 ### Gate 2: 本地自动化前置体检
 在终端运行审计工具（推荐使用 `bun`）：
