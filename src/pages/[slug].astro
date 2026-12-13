@@ -53,6 +53,12 @@ if (slugLower.includes('hungerg')) {
 } else if (slugLower.includes('kimi-k3-1-vs-claude-opus-5-5')) {
 	targetTopic = 'kimi';
 	initialModel = 'kimi-k3.1-pro';
+} else if (slugLower.includes('6-3-astra-vs-opus-5-5')) {
+	targetTopic = '6-3-astra-vs-opus-5-5';
+	initialModel = 'anthropic/claude-opus-5.5';
+} else if (slugLower.includes('gpt-6-3-astra') || postMeta.includes('gpt-6.3-astra')) {
+	targetTopic = 'gpt-6-3-astra';
+	initialModel = 'openai/gpt-6.3-astra';
 } else if (slugLower.includes('gpt-6-2-sol') || slugLower.includes('sol')) {
 	targetTopic = 'sol';
 	initialModel = 'gpt-6.2-sol';
@@ -125,12 +131,6 @@ if (slugLower.includes('hungerg')) {
 } else if (postMeta.includes('sonnet') || postMeta.includes('claude') || postMeta.includes('fable') || postMeta.includes('flashprove')) {
 	targetTopic = 'claude';
 	initialModel = 'claude-sonnet-5';
-} else if (slugLower.includes('6-3-astra-vs-opus-5-5')) {
-	targetTopic = '6-3-astra-vs-opus-5-5';
-	initialModel = 'anthropic/claude-opus-5.5';
-} else if (slugLower.includes('gpt-6-3-astra') || postMeta.includes('gpt-6.3-astra')) {
-	targetTopic = 'gpt-6-3-astra';
-	initialModel = 'openai/gpt-6.3-astra';
 } else if (postMeta.includes('gpt-5.6') || postMeta.includes('gpt-5-6') || postMeta.includes('gpt-6') || postMeta.includes('luna') || postMeta.includes('sol') || postMeta.includes('astra') || postMeta.includes('terra')) {
 	targetTopic = 'gpt56';
 	initialModel = 'infer/qwen3.7-max';
