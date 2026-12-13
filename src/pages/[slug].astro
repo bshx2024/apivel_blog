@@ -42,7 +42,7 @@ const postMeta = `${slugLower} ${titleLower} ${tagsLower}`;
 
 const isPriceOrBenchmark = /price|cost|saving|benchmark|comparison|versus|vs|deepseek|minimax|rate/i.test(slugLower + ' ' + titleLower);
 const isCliOrSetup = /cli|cursor|windsurf|opencode|connect|setup|config|mcp|guide|access|bypass/i.test(slugLower + ' ' + titleLower);
-const hasCustomWidget = slugLower.includes('gpt-6-3-astra') || slugLower.includes('happywan') || slugLower.includes('muse-ember-1-1') || slugLower.includes('minimax-mflashkv') || slugLower.includes('qwen4-vllm') || slugLower.includes('qwen-4-35b-gguf') || slugLower.includes('tinsel-alpha') || slugLower.includes('qwen4-35b-a3b') || slugLower.includes('minimax-m4') || slugLower.includes('deepseek-harness') || slugLower.includes('qwen-4-flash') || slugLower.includes('qwen-4-27b') || slugLower.includes('deepseek-v4-1-flash') || slugLower.includes('gpt-6-2-cyber') || slugLower.includes('amazon-ergo') || slugLower.includes('seaglass-alpha') || slugLower.includes('deepseek-rewrites-shutdown-scripts-ai') || slugLower.includes('deepseek-api-pricing-adjustment-zh') || slugLower.includes('deepseek-api-pricing-change') || slugLower.includes('deepseek-v5') || slugLower.includes('gpt-6-2-astra-vs-opus-5-5') || slugLower.includes('inkling-2-mini') || slugLower.includes('flashprove') || slugLower.includes('cyber') || slugLower.includes('qwen-4-max') || slugLower.includes('glm-5-4-vs-kimi-k3') || slugLower.includes('kimi-k3-1-vs-claude-opus-5-5') || slugLower.includes('hungerg') || slugLower.includes('claude-opus-5-5-vs-claude-sonnet-5-5') || slugLower.includes('gemini-4-neon') || slugLower.includes('gemini-4-argon') || slugLower.includes('qwen-4-release-date') || slugLower.includes('freellmapi') || slugLower.includes('ai-coding-impact');
+const hasCustomWidget = slugLower.includes('6-3-astra-vs-opus-5-5') || slugLower.includes('gpt-6-3-astra') || slugLower.includes('happywan') || slugLower.includes('muse-ember-1-1') || slugLower.includes('minimax-mflashkv') || slugLower.includes('qwen4-vllm') || slugLower.includes('qwen-4-35b-gguf') || slugLower.includes('tinsel-alpha') || slugLower.includes('qwen4-35b-a3b') || slugLower.includes('minimax-m4') || slugLower.includes('deepseek-harness') || slugLower.includes('qwen-4-flash') || slugLower.includes('qwen-4-27b') || slugLower.includes('deepseek-v4-1-flash') || slugLower.includes('gpt-6-2-cyber') || slugLower.includes('amazon-ergo') || slugLower.includes('seaglass-alpha') || slugLower.includes('deepseek-rewrites-shutdown-scripts-ai') || slugLower.includes('deepseek-api-pricing-adjustment-zh') || slugLower.includes('deepseek-api-pricing-change') || slugLower.includes('deepseek-v5') || slugLower.includes('gpt-6-2-astra-vs-opus-5-5') || slugLower.includes('inkling-2-mini') || slugLower.includes('flashprove') || slugLower.includes('cyber') || slugLower.includes('qwen-4-max') || slugLower.includes('glm-5-4-vs-kimi-k3') || slugLower.includes('kimi-k3-1-vs-claude-opus-5-5') || slugLower.includes('hungerg') || slugLower.includes('claude-opus-5-5-vs-claude-sonnet-5-5') || slugLower.includes('gemini-4-neon') || slugLower.includes('gemini-4-argon') || slugLower.includes('qwen-4-release-date') || slugLower.includes('freellmapi') || slugLower.includes('ai-coding-impact');
 
 let initialModel = 'glm-5.3-flash';
 let targetTopic = 'general';
@@ -125,6 +125,9 @@ if (slugLower.includes('hungerg')) {
 } else if (postMeta.includes('sonnet') || postMeta.includes('claude') || postMeta.includes('fable') || postMeta.includes('flashprove')) {
 	targetTopic = 'claude';
 	initialModel = 'claude-sonnet-5';
+} else if (slugLower.includes('6-3-astra-vs-opus-5-5')) {
+	targetTopic = '6-3-astra-vs-opus-5-5';
+	initialModel = 'anthropic/claude-opus-5.5';
 } else if (slugLower.includes('gpt-6-3-astra') || postMeta.includes('gpt-6.3-astra')) {
 	targetTopic = 'gpt-6-3-astra';
 	initialModel = 'openai/gpt-6.3-astra';
@@ -504,6 +507,8 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 					topic = 'kimi';
 				} else if (fullArticleText.includes('cursor') || fullArticleText.includes('composer')) {
 					topic = 'cursor';
+				} else if (fullArticleText.includes('6.3 astra vs opus 5.5')) {
+					topic = '6-3-astra-vs-opus-5-5';
 				} else if (fullArticleText.includes('gpt 6.3 astra') || fullArticleText.includes('gpt-6.3-astra')) {
 					topic = 'gpt-6-3-astra';
 				} else if (fullArticleText.includes('gpt-5.6') || fullArticleText.includes('luna') || fullArticleText.includes('sol')) {
@@ -1225,6 +1230,40 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 							desc: '拒绝高额订阅，拒绝限流。使用 APIVEL 代理，支持 PayPal 全球充值，绑定 GitHub 免费体验 $0.20 起步额度。',
 							btnText: '立即配置 Cursor 代理 →',
 							utmCampaign: 'cursor_optimization'
+						}
+					}
+				},
+				'6-3-astra-vs-opus-5-5': {
+					floating: {
+						en: {
+							badge: '⚔️ Frontier Duel',
+							title: 'Route 6.3 Astra & Opus 5.5 Together',
+							desc: 'Keep backend refactors on Opus 5.5 ($4/$20 flat) and audio/3D frontend on 6.3 Astra under one APIVEL key ($0.20 trial, PayPal).',
+							btnText: 'Test Both With $0.20 Trial →',
+							utmCampaign: 'astra63_vs_opus55'
+						},
+						zh: {
+							badge: '⚔️ 双旗舰路由',
+							title: '6.3 Astra 与 Opus 5.5 一键混用',
+							desc: '后端重构走 Opus 5.5 ($4/$20 无悬崖)，音频与 3D 前端走 6.3 Astra，APIVEL 单密钥免 KYC 接入。',
+							btnText: '领取 $0.20 免费测试 →',
+							utmCampaign: 'astra63_vs_opus55'
+						}
+					},
+					inline: {
+						en: {
+							badge: '⚔️ Smart Duel Routing',
+							title: 'Save 50%+ Routing 6.3 Astra vs Opus 5.5',
+							desc: 'Avoid 272K $16/$60 cliffs by pairing Opus 5.5 ($4/$20 flat) with 6.3 Astra audio under one APIVEL key ($0.20 free trial).',
+							btnText: 'Start Free Trial →',
+							utmCampaign: 'astra63_vs_opus55'
+						},
+						zh: {
+							badge: '⚔️ 双旗舰智能分流',
+							title: '用对 6.3 Astra 与 Opus 5.5 省下 50%+ 预算',
+							desc: '单一 APIVEL 密钥按任务自动切换 Opus 5.5 ($4/$20) 与 6.3 Astra，支持 PayPal 即时结账。',
+							btnText: '立即免费测试 →',
+							utmCampaign: 'astra63_vs_opus55'
 						}
 					}
 				},

@@ -69,3 +69,4 @@ main().catch((err) => {
   console.error('❌ IndexNow error:', err.message);
   process.exit(1);
 });
+

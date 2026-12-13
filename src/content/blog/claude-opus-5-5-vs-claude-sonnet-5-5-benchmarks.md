@@ -50,7 +50,7 @@ flowchart TD
 
 Understanding how Anthropic structured these late-2026 checkpoints explains why nominal token rates mislead engineering budgets:
 
-* **Deep Horizon & Ambiguity Handling (Opus Tier)**: Detailed in our [Claude Opus Pricing & Limits Guide](/blog/claude-opus-5-5-price-limits-claude-code/) and [GPT 6.2 Astra Comparison](/blog/gpt-6-2-astra-vs-opus-5-5-differences/), Anthropic's flagship allocates wider internal reasoning trajectories before emitting diffs. It excels when specifications are vague, legacy dependencies span dozens of modules, or concurrency bugs require multi-step verification.
+* **Deep Horizon & Ambiguity Handling (Opus Tier)**: Detailed in our [Claude Opus Pricing & Limits Guide](/blog/claude-opus-5-5-price-limits-claude-code/), [GPT 6.2 Astra Comparison](/blog/gpt-6-2-astra-vs-opus-5-5-differences/), and [6.3 Astra vs Opus 5.5 Benchmarks](/blog/6-3-astra-vs-opus-5-5-benchmarks/), Anthropic's flagship allocates wider internal reasoning trajectories before emitting diffs. It excels when specifications are vague, legacy dependencies span dozens of modules, or concurrency bugs require multi-step verification.
 * **High-Throughput Scoped Execution (Sonnet Tier)**: Built for rapid iteration, the mid-tier sibling generates outputs at ~139 tokens per second versus ~105 tok/s on the flagship tier. When prompts define clear file targets and acceptance criteria, it finishes discrete pull requests over 30% faster with tight tool-calling precision.
 
 Both AI models expose four effort tiers (`low`, `medium`, `high`, `max`). Because adaptive thinking cannot be disabled, effort selection directly governs latency and completion spend.
