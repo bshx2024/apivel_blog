@@ -31,7 +31,7 @@
 | 日期 | 文章链接 | 指向的 APIVEL 目标页 | 核验状态 |
 | :--- | :--- | :--- | :--- |
 | 2026-12-13 | `https://dev.to/jason5642/routing-gpt-63-astra-audio-claude-opus-55-under-one-key-20jh` | `https://apivel.com/blog/6-3-astra-vs-opus-5-5-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
-| 2026-12-13 | Dev.to: `6.3 Astra vs Opus 5.5: The 272K Context Cliff in Coding Agents` (`jason5642`) | `https://apivel.com/blog/6-3-astra-vs-opus-5-5-benchmarks/` | ✅ 已公开 |
+| 2026-12-13 | `https://dev.to/jason5642/63-astra-vs-opus-55-the-272k-context-cliff-in-coding-agents-5268` | `https://apivel.com/blog/6-3-astra-vs-opus-5-5-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-12 | `https://dev.to/jason5642/avoiding-the-272k-token-pricing-cliff-on-openais-gpt-63-astra-api-1afc` | `https://apivel.com/blog/gpt-6-3-astra-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200` · Dofollow) |
 | 2026-12-09 | `https://dev.to/jason5642/avoiding-429-rate-limits-on-metas-free-muse-ember-11-api-in-coding-agents-3711` | `https://apivel.com/blog/muse-ember-1-1-api-pricing-benchmarks-guide/` | ✅ 已公开 (`HTTP 200` · Dofollow) |
 | 2026-12-08 | `https://dev.to/jason5642/minimax-mflashkv-hardware-reality-why-4-kib-nvme-kv-offloading-needs-hopper-doca-2f5e` | `https://apivel.com/blog/minimax-mflashkv-nvme-kv-cache-guide/` | ✅ 已公开 (`HTTP 200`) |
