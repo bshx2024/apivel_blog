@@ -40,6 +40,7 @@
 
 | 日期 | 文章链接 | 指向的 APIVEL 目标页 | 核验状态 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-13 | `https://jason5642.hashnode.dev/prompt-cache-batch-economics-gpt-6-3-astra-vs-claude-opus-5-5` | `https://apivel.com/blog/6-3-astra-vs-opus-5-5-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-12 | `https://jason5642.hashnode.dev/gpt-6-3-astra-vs-6-2-why-native-audio-input-changes-agent-debugging` | `https://apivel.com/blog/gpt-6-3-astra-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-09 | `https://jason5642.hashnode.dev/happywan-api-status-check-alibaba-s-45s-video-model-overseas-pipeline-prep` | `https://apivel.com/blog/happywan-api-specs-access-pricing-guide/` | ✅ 已公开 (`HTTP 200`) |
 
