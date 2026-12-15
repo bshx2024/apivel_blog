@@ -51,7 +51,7 @@ Google structured its late-2026 element roster to separate high-frequency execut
 
 * **Hydrogen Tier (Entry Flash Rate)**: Built for rapid triage, syntax linting, and lightweight Q&A, though prone to logic slips on multi-file invariants.
 * **Gemini 4 Neon Tier ($3/$15)**: Adapted from Carbon's reasoning spine with double the generation throughput (~110 tokens/second vs ~55). Replacing canary-stage [Argon](/blog/gemini-4-argon-coding-test-review/), this mid-tier engine exposes four configurable thinking depths across a million-token window: `low` skips scratchpad overhead for boilerplate, `medium` balances multi-file reviews, `high` resolves complex module dependencies, and `xhigh` tackles deep algorithmic proofs.
-* **Carbon Flagship ($4/$20)**: Detailed in our [Carbon API Pricing Guide](/blog/gemini-4-carbon-price-benchmarks-api/), Google's heaviest solver targets novel security proofs and greenfield systems at roughly half the token speed.
+* **Carbon Flagship ($4/$20)**: Detailed in our [Carbon API Pricing Guide](/blog/gemini-4-carbon-price-benchmarks-api/), Google's heaviest solver targets novel security proofs and greenfield systems at roughly half the token speed. For cross-vendor multimodal routing, see our [Gemini 4 Neon vs GPT 6.3 Astra](/blog/gemini-4-neon-vs-gpt-6-3-astra-benchmarks/) cost and video comparison.
 
 ## Gemini 4 Neon Benchmarks: Coding Speed, Carbon & Opus 5.5
 

@@ -32,6 +32,16 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-15 (First Action: `Gemini 4 Neon vs GPT 6.3 Astra` 对比博文上线、双向内链编织与 CRO 同步)
+* **Target URL**: `https://apivel.com/blog/gemini-4-neon-vs-gpt-6-3-astra-benchmarks/`
+* **Target Keywords**: `gemini 4 neon vs gpt 6.3 astra`, `gemini 4 neon`, `gpt 6.3 astra`, `272K cliff`, `API pricing`
+* **Technical Changes**:
+  * 执行 Track A SERP 采掘与 OpenRouter 实时元数据核验：`google/gemini-4-neon`（`1,048,576` ctx / `943,718` maxOut / `text+image+file+audio+video->text` / `$3/$15` flat & `$0.15` cached & `$1.50/$7.50` `:batch`）对比 `openai/gpt-6.3-astra`（`1,050,000` ctx / `128,000` maxOut / `text+image+file+audio->text` / `$8/$40` <=272K & `$16/$60` >272K）。
+  * 发布新文 `src/content/blog/gemini-4-neon-vs-gpt-6-3-astra-benchmarks.md`（绑定 `AI models` 防跨界实体碰撞，内嵌 Neon vs Astra 交互式 Cost Simulator、Mermaid 路由图、Python Failover 与 FAQ JSON-LD Schema）。
+  * 同步更新 `src/pages/[slug].astro`（将 `gemini-4-neon-vs-gpt-6-3-astra` 置于泛词匹配之前，新增专属 `TOPIC_CONFIG` 右侧伴随浮动卡与文内转化条）。
+  * Gate 3 双向内链织网：更新 `gemini-4-neon-benchmarks-pricing-api.md` 与 `gpt-6-3-astra-api-pricing-specs-guide.md` 注入上下文入站锚文本；更新 `public/llms.txt`。
+* **14-Day Causality Hypothesis**: 精准承接 `gemini 4 neon vs gpt 6.3 astra` 与 `gemini 4 neon vs astra 6.3` 跨厂商对比意图，借助 `gemini-4-neon` 与 `gpt-6-3-astra` 集群内链互推及 IndexNow 秒推，预计 7-14 天内进入 Google/Bing 对比词前 20。
+
 ### 2026-12-13 (First Action: `6.3 Astra vs Opus 5.5` 双旗舰对决博文上线、双向内链编织与 CRO 同步)
 * **Target URL**: `https://apivel.com/blog/6-3-astra-vs-opus-5-5-benchmarks/`
 * **Target Keywords**: `6.3 Astra vs Opus 5.5`, `GPT 6.3 Astra`, `Claude Opus 5.5`, `272K cliff`, `API pricing`
