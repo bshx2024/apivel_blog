@@ -50,6 +50,12 @@
 | :--- | :--- | :--- | :--- |
 | 2026-12-08 | `https://github.com/Jason5642/llm-gateway-failover` | `https://apivel.com/`（About Website）<br/>`https://apivel.com/blog/9router-vs-omniroute-alternatives-guide/`<br/>`https://apivel.com/blog/freellmapi-claude-code-review-alternatives/`<br/>`https://apivel.com/blog/minimax-mflashkv-nvme-kv-cache-guide/`<br/>`https://apivel.com/blog/qwen4-vllm-serve-recipe-fp8-gpu-guide/` | ✅ 已公开 (`HTTP 200`) |
 
+### 5. AI / SaaS 目录站外链（主站拉 DR）
+
+| 日期 | 目录站页面链接 | 指向的 APIVEL 目标页 | 核验状态 |
+| :--- | :--- | :--- | :--- |
+| 2026-12-15 | `https://www.saashub.com/apivel` | `https://apivel.com/` & `https://apivel.com/blog/` | ✅ 已公开并完成认领更新 |
+
 ---
 
 ## 三、待审核 / 长尾跟进外链（WordPress 独立博客评论）
