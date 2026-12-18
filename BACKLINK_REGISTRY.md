@@ -57,6 +57,12 @@
 | :--- | :--- | :--- | :--- |
 | 2026-12-15 | `https://www.saashub.com/apivel` | `https://apivel.com/` & `https://apivel.com/blog/` | ✅ 已公开并完成认领更新 |
 
+### 6. Telegraph 高权重快文（DR 82 · 公开页）
+
+| 日期 | Telegraph 页面链接 | 指向的 APIVEL 目标页 | 核验状态 |
+| :--- | :--- | :--- | :--- |
+| 2026-12-18 | `https://telegra.ph/Seedance-26-Release-Date-ModelArk-IDs--4K-Pricing-Breakdown-12-18` | `https://apivel.com/blog/seedance-2-6-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200`) |
+
 ---
 
 ## 三、待审核 / 长尾跟进外链（WordPress 独立博客评论）
