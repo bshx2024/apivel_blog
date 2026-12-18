@@ -21,6 +21,7 @@
 
 | 日期 | 所在仓库 / 讨论帖链接 | 指向的 APIVEL 目标页 | 核验状态 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-18 | `https://huggingface.co/papers/2604.14148` | `https://apivel.com/blog/seedance-2-6-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-08 | `https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash/discussions/23` | `https://apivel.com/blog/minimax-mflashkv-nvme-kv-cache-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-07 | `https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/discussions/9` | `https://apivel.com/blog/qwen4-vllm-serve-recipe-fp8-gpu-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-06 | `https://huggingface.co/bartowski/Qwen4-35B-A3B-GGUF/discussions/3` | `https://apivel.com/blog/qwen-4-35b-gguf-vram-quantization-guide/` | ✅ 已公开 (`HTTP 200`) |
@@ -30,6 +31,7 @@
 
 | 日期 | 文章链接 | 指向的 APIVEL 目标页 | 核验状态 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-18 | `https://dev.to/jason5642/seedance-26-flagship-vs-flash-avoiding-486clip-4k-draft-burn-1jad` | `https://apivel.com/blog/seedance-2-6-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-13 | `https://dev.to/jason5642/routing-gpt-63-astra-audio-claude-opus-55-under-one-key-20jh` | `https://apivel.com/blog/6-3-astra-vs-opus-5-5-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-13 | `https://dev.to/jason5642/63-astra-vs-opus-55-the-272k-context-cliff-in-coding-agents-5268` | `https://apivel.com/blog/6-3-astra-vs-opus-5-5-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-12 | `https://dev.to/jason5642/avoiding-the-272k-token-pricing-cliff-on-openais-gpt-63-astra-api-1afc` | `https://apivel.com/blog/gpt-6-3-astra-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200` · Dofollow) |
