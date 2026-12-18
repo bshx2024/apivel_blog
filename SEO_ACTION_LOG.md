@@ -32,6 +32,16 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-18 (Second Action: `Kling 4.5` 快手可灵预览版深度解析、双向内链编织与 CRO 同步)
+* **Target URL**: `https://apivel.com/blog/kling-4-5-preview-api-pricing-specs-guide/`
+* **Target Keywords**: `kling 4.5`, `kling 4.5 preview`, `kling 4.5 ai`, `kling 4.5 local model`, `kling 4.5 vs seedance 2.5`
+* **Technical Changes**:
+  * 执行 Track A SERP 采掘与实时核验：确认快手 2026-12-14 发布 **Kling 4.5 Preview**（3-45 秒单遍连续生成、16,000 tokens 多镜头时间轴提示词、双声道立体声与多语种口型同步、480p 草稿模式 `~$0.049-$0.059/s` vs 1080p `~$0.098-$0.15+/s`，纯云端闭源无本地权重）。
+  * 发布新文 `src/content/blog/kling-4-5-preview-api-pricing-specs-guide.md`，内嵌 **Draft-First Video Cost Estimator**（`#kl45-calc`）、Mermaid 编排图、Reddit 物理表现社区反馈、16K Python 分镜脚本与 FAQ JSON-LD Schema。
+  * 同步更新 `src/pages/[slug].astro`（新增 `kling-4-5` 专属 `TOPIC_CONFIG` 右侧伴随浮动卡与文内转化条）。
+  * Gate 3 双向内链织网：更新 `seedance-2-6-api-pricing-specs-guide.md` 与 `happywan-api-specs-access-pricing-guide.md` 注入上下文入站锚文本；更新 `public/llms.txt`。
+* **14-Day Causality Hypothesis**: 抢占 `kling 4.5`、`kling 4.5 preview` 与 `kling 4.5 local model` 搜索意图，配合视频模型集群内链互推及 IndexNow 秒推，预计 7-14 天内进入 Google/Bing 前 20。
+
 ### 2026-12-18 (First Action: `Seedance 2.6` 字节视频模型上线解析、双向内链编织与 CRO 同步)
 * **Target URL**: `https://apivel.com/blog/seedance-2-6-api-pricing-specs-guide/`
 * **Target Keywords**: `seedance 2.6`, `seedance 2.6 api`, `seedance 2.6 flagship flash`, `seedance 2.6 release date`, `dreamina seedance 2.6`

@@ -54,7 +54,7 @@ Official documentation from ByteDance's FORCE Shanghai keynote clarifies what sh
 
 * **Announcement & Rollout Status**: Announced December 16, 2026, with BytePlus ModelArk registering `dreamina-seedance-2-6-261215` (Flagship) and `dreamina-seedance-2-6-flash-261215` (Flash). Live public self-serve execution is listed as "Coming soon" while CapCut and Dreamina queue staged web access.
 * **30s Reality Check**: Early rumors claiming 45-second single takes and 70 reference inputs were scaled back in official docs, which retain a 30-second single-pass structure similar to 2.5 while tightening camera-cut control and video extension.
-* **Cross-Model Context**: Teams comparing ByteDance's roadmap against Alibaba's video engine can inspect our <a href="/blog/happywan-api-specs-access-pricing-guide/">HappyWan API specs and access guide</a>, or review multimodal video-understanding pricing in our <a href="/blog/gemini-4-neon-vs-gpt-6-3-astra-benchmarks/">Gemini 4 Neon vs GPT 6.3 Astra comparison</a>.
+* **Cross-Model Context**: Teams comparing ByteDance's roadmap against Alibaba's or Kuaishou's video engines can inspect our <a href="/blog/happywan-api-specs-access-pricing-guide/">HappyWan API specs and access guide</a>, our <a href="/blog/kling-4-5-preview-api-pricing-specs-guide/">Kling 4.5 Preview 45s &amp; 480p Draft guide</a>, or review multimodal video-understanding pricing in our <a href="/blog/gemini-4-neon-vs-gpt-6-3-astra-benchmarks/">Gemini 4 Neon vs GPT 6.3 Astra comparison</a>.
 
 ## Flagship vs. Flash Pricing & Video Competitor Matrix
 

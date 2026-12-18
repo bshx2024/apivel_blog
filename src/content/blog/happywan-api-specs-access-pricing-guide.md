@@ -38,7 +38,7 @@ keyTakeaways:
 
 **HappyWan API** bridges Alibaba's video teams into 45-second native-audio generation. Read this **HappyWan API specs access guide** before wiring production pipelines.
 
-Developers building automated video pipelines—product demos, localized ad variants, or storyboard-to-reel agents—usually run into two roadblocks with short-clip models: 5-second generation caps that break scene continuity, and silent outputs that require separate foley or voiceover passes. Alibaba's merged video architecture targets both bottlenecks directly by pairing multi-shot planning with synchronized audio synthesis (and for ByteDance's 4K alternative, compare our [Seedance 2.6 API pricing and Flash guide](/blog/seedance-2-6-api-pricing-specs-guide/)).
+Developers building automated video pipelines—product demos, localized ad variants, or storyboard-to-reel agents—usually run into two roadblocks with short-clip models: 5-second generation caps that break scene continuity, and silent outputs that require separate foley or voiceover passes. Alibaba's merged video architecture targets both bottlenecks directly by pairing multi-shot planning with synchronized audio synthesis (and for ByteDance's 4K or Kuaishou's 45s alternatives, compare our [Seedance 2.6 API pricing and Flash guide](/blog/seedance-2-6-api-pricing-specs-guide/) and [Kling 4.5 Preview 480p Draft guide](/blog/kling-4-5-preview-api-pricing-specs-guide/)).
 
 The immediate catch for engineering teams outside mainland China is access. Public, self-serve API keys aren't broadly available on open registries yet, and direct Alibaba Cloud Model Studio onboarding introduces strict billing friction.
 
