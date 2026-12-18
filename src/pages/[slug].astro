@@ -42,7 +42,7 @@ const postMeta = `${slugLower} ${titleLower} ${tagsLower}`;
 
 const isPriceOrBenchmark = /price|cost|saving|benchmark|comparison|versus|vs|deepseek|minimax|rate/i.test(slugLower + ' ' + titleLower);
 const isCliOrSetup = /cli|cursor|windsurf|opencode|connect|setup|config|mcp|guide|access|bypass/i.test(slugLower + ' ' + titleLower);
-const hasCustomWidget = slugLower.includes('gemini-4-neon-vs-gpt-6-3-astra') || slugLower.includes('6-3-astra-vs-opus-5-5') || slugLower.includes('gpt-6-3-astra') || slugLower.includes('happywan') || slugLower.includes('muse-ember-1-1') || slugLower.includes('minimax-mflashkv') || slugLower.includes('qwen4-vllm') || slugLower.includes('qwen-4-35b-gguf') || slugLower.includes('tinsel-alpha') || slugLower.includes('qwen4-35b-a3b') || slugLower.includes('minimax-m4') || slugLower.includes('deepseek-harness') || slugLower.includes('qwen-4-flash') || slugLower.includes('qwen-4-27b') || slugLower.includes('deepseek-v4-1-flash') || slugLower.includes('gpt-6-2-cyber') || slugLower.includes('amazon-ergo') || slugLower.includes('seaglass-alpha') || slugLower.includes('deepseek-rewrites-shutdown-scripts-ai') || slugLower.includes('deepseek-api-pricing-adjustment-zh') || slugLower.includes('deepseek-api-pricing-change') || slugLower.includes('deepseek-v5') || slugLower.includes('gpt-6-2-astra-vs-opus-5-5') || slugLower.includes('inkling-2-mini') || slugLower.includes('flashprove') || slugLower.includes('cyber') || slugLower.includes('qwen-4-max') || slugLower.includes('glm-5-4-vs-kimi-k3') || slugLower.includes('kimi-k3-1-vs-claude-opus-5-5') || slugLower.includes('hungerg') || slugLower.includes('claude-opus-5-5-vs-claude-sonnet-5-5') || slugLower.includes('gemini-4-neon') || slugLower.includes('gemini-4-argon') || slugLower.includes('qwen-4-release-date') || slugLower.includes('freellmapi') || slugLower.includes('ai-coding-impact');
+const hasCustomWidget = slugLower.includes('seedance-2-6') || slugLower.includes('gemini-4-neon-vs-gpt-6-3-astra') || slugLower.includes('6-3-astra-vs-opus-5-5') || slugLower.includes('gpt-6-3-astra') || slugLower.includes('happywan') || slugLower.includes('muse-ember-1-1') || slugLower.includes('minimax-mflashkv') || slugLower.includes('qwen4-vllm') || slugLower.includes('qwen-4-35b-gguf') || slugLower.includes('tinsel-alpha') || slugLower.includes('qwen4-35b-a3b') || slugLower.includes('minimax-m4') || slugLower.includes('deepseek-harness') || slugLower.includes('qwen-4-flash') || slugLower.includes('qwen-4-27b') || slugLower.includes('deepseek-v4-1-flash') || slugLower.includes('gpt-6-2-cyber') || slugLower.includes('amazon-ergo') || slugLower.includes('seaglass-alpha') || slugLower.includes('deepseek-rewrites-shutdown-scripts-ai') || slugLower.includes('deepseek-api-pricing-adjustment-zh') || slugLower.includes('deepseek-api-pricing-change') || slugLower.includes('deepseek-v5') || slugLower.includes('gpt-6-2-astra-vs-opus-5-5') || slugLower.includes('inkling-2-mini') || slugLower.includes('flashprove') || slugLower.includes('cyber') || slugLower.includes('qwen-4-max') || slugLower.includes('glm-5-4-vs-kimi-k3') || slugLower.includes('kimi-k3-1-vs-claude-opus-5-5') || slugLower.includes('hungerg') || slugLower.includes('claude-opus-5-5-vs-claude-sonnet-5-5') || slugLower.includes('gemini-4-neon') || slugLower.includes('gemini-4-argon') || slugLower.includes('qwen-4-release-date') || slugLower.includes('freellmapi') || slugLower.includes('ai-coding-impact');
 
 let initialModel = 'glm-5.3-flash';
 let targetTopic = 'general';
@@ -53,6 +53,9 @@ if (slugLower.includes('hungerg')) {
 } else if (slugLower.includes('kimi-k3-1-vs-claude-opus-5-5')) {
 	targetTopic = 'kimi';
 	initialModel = 'kimi-k3.1-pro';
+} else if (slugLower.includes('seedance-2-6')) {
+	targetTopic = 'seedance-2-6';
+	initialModel = 'qwen-37';
 } else if (slugLower.includes('gemini-4-neon-vs-gpt-6-3-astra')) {
 	targetTopic = 'gemini-4-neon-vs-gpt-6-3-astra';
 	initialModel = 'google/gemini-4-neon';
@@ -510,6 +513,8 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 					topic = 'kimi';
 				} else if (fullArticleText.includes('cursor') || fullArticleText.includes('composer')) {
 					topic = 'cursor';
+				} else if (fullArticleText.includes('seedance 2.6')) {
+					topic = 'seedance-2-6';
 				} else if (fullArticleText.includes('gemini 4 neon vs gpt 6.3 astra')) {
 					topic = 'gemini-4-neon-vs-gpt-6-3-astra';
 				} else if (fullArticleText.includes('6.3 astra vs opus 5.5')) {
@@ -1235,6 +1240,40 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 							desc: '拒绝高额订阅，拒绝限流。使用 APIVEL 代理，支持 PayPal 全球充值，绑定 GitHub 免费体验 $0.20 起步额度。',
 							btnText: '立即配置 Cursor 代理 →',
 							utmCampaign: 'cursor_optimization'
+						}
+					}
+				},
+				'seedance-2-6': {
+					floating: {
+						en: {
+							badge: '🎬 Cut Video Draft Spend 66%',
+							title: 'Orchestrate Seedance 2.6 Shots',
+							desc: 'Generate structured 3-cut JSON storyboards at $0.25/$0.80 via APIVEL before rendering 4K finals ($0.20 trial, PayPal).',
+							btn: 'Start With $0.20 Trial →',
+							utmCampaign: 'seedance26_video'
+						},
+						zh: {
+							badge: '🎬 视频分镜成本直降 66%',
+							title: '编排 Seedance 2.6 视频分镜',
+							desc: '先用 APIVEL 低价接口生成结构化分镜脚本，再按需送审 4K 成片，支持 PayPal 与 $0.20 免费试用。',
+							btn: '领 $0.20 免费试用 →',
+							utmCampaign: 'seedance26_video'
+						}
+					},
+					inline: {
+						en: {
+							badge: '🔥 Flash-First Video Pipeline',
+							title: 'Save 66.8% on Seedance 2.6 Workflows',
+							desc: 'Automate JSON shot planning via APIVEL ($0.20 trial, PayPal) and draft 80% in Flash 720p before rendering Flagship 4K finals.',
+							btn: 'Try APIVEL Video Prep →',
+							utmCampaign: 'seedance26_video'
+						},
+						zh: {
+							badge: '🔥 Flash 优先省钱工作流',
+							title: 'Seedance 2.6 管线预处理省下 66.8%',
+							desc: '通过 APIVEL 统一网关先跑低价分镜与提示词质检，支持 PayPal 结账与 $0.20 免费试用。',
+							btn: '立即领 $0.20 试用 →',
+							utmCampaign: 'seedance26_video'
 						}
 					}
 				},

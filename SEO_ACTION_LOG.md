@@ -32,6 +32,16 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-18 (First Action: `Seedance 2.6` 字节视频模型上线解析、双向内链编织与 CRO 同步)
+* **Target URL**: `https://apivel.com/blog/seedance-2-6-api-pricing-specs-guide/`
+* **Target Keywords**: `seedance 2.6`, `seedance 2.6 api`, `seedance 2.6 flagship flash`, `seedance 2.6 release date`, `dreamina seedance 2.6`
+* **Technical Changes**:
+  * 执行 Track A SERP 采掘与实时核验：确认 ByteDance 2026-12-16 上海 FORCE 大会发布 **Seedance 2.6**（Flagship 720p/1080p/4K `~$1.22-$4.86/5s` 与 Flash 720p/1080p `~$0.80-$1.99/5s`），BytePlus ModelArk ID `dreamina-seedance-2-6-261215` 与 `dreamina-seedance-2-6-flash-261215`（自助 API 处于 Coming soon 阶段）。
+  * 发布新文 `src/content/blog/seedance-2-6-api-pricing-specs-guide.md`，内嵌 **Clip Cost & Flash-First Estimator**（`#sd26-calc`）、Mermaid 编排图、Reddit 防骗提示、Python 分镜 JSON 管线与 FAQ JSON-LD Schema。
+  * 同步更新 `src/pages/[slug].astro`（新增 `seedance-2-6` 专属 `TOPIC_CONFIG` 右侧伴随浮动卡与文内转化条）。
+  * Gate 3 双向内链织网：更新 `happywan-api-specs-access-pricing-guide.md` 与 `gemini-4-neon-vs-gpt-6-3-astra-benchmarks.md` 注入上下文入站锚文本；更新 `public/llms.txt`。
+* **14-Day Causality Hypothesis**: 抢占 `seedance 2.6`、`seedance 2.6 api` 与 `seedance 2.6 flagship flash` 首发搜索红利，配合视频集群内链互推及 IndexNow 秒推，预计 7-14 天内进入 Google/Bing 前 20。
+
 ### 2026-12-15 (First Action: `Gemini 4 Neon vs GPT 6.3 Astra` 对比博文上线、双向内链编织与 CRO 同步)
 * **Target URL**: `https://apivel.com/blog/gemini-4-neon-vs-gpt-6-3-astra-benchmarks/`
 * **Target Keywords**: `gemini 4 neon vs gpt 6.3 astra`, `gemini 4 neon`, `gpt 6.3 astra`, `272K cliff`, `API pricing`
