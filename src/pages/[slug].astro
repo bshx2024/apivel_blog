@@ -56,6 +56,9 @@ if (slugLower.includes('hungerg')) {
 } else if (slugLower.includes('kling-4-5')) {
 	targetTopic = 'kling-4-5';
 	initialModel = 'qwen-37';
+} else if (slugLower.includes('seaglass-alpha')) {
+	targetTopic = 'seaglass-alpha';
+	initialModel = 'deepseek-v4';
 } else if (slugLower.includes('seedance-2-6')) {
 	targetTopic = 'seedance-2-6';
 	initialModel = 'qwen-37';
@@ -1245,6 +1248,40 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 							desc: '拒绝高额订阅，拒绝限流。使用 APIVEL 代理，支持 PayPal 全球充值，绑定 GitHub 免费体验 $0.20 起步额度。',
 							btnText: '立即配置 Cursor 代理 →',
 							utmCampaign: 'cursor_optimization'
+						}
+					}
+				},
+				'seaglass-alpha': {
+					floating: {
+						en: {
+							badge: '🔒 Zero-Retention Stealth Alt',
+							title: 'Replace Seaglass Alpha Limits',
+							desc: 'Avoid 1M daily preview caps & prompt training risks. Route OpenCode & Claude Code via APIVEL ($0.20 trial, PayPal).',
+							btn: 'Claim $0.20 Free Trial →',
+							utmCampaign: 'seaglass_alpha_cro'
+						},
+						zh: {
+							badge: '🔒 告别匿名预览限额与隐私风险',
+							title: '零留存替代 Seaglass Alpha',
+							desc: '摆脱每日 1M 限额与代码被训练风险，通过 APIVEL 接入零留存网关，支持 PayPal 与 $0.20 免费试用。',
+							btn: '领 $0.20 免费试用 →',
+							utmCampaign: 'seaglass_alpha_cro'
+						}
+					},
+					inline: {
+						en: {
+							badge: '⚡ Production OpenCode Gateway',
+							title: 'Upgrade From Free Stealth Caps',
+							desc: 'Get zero data retention, SLA uptime, and 1M-context frontier models via APIVEL ($0.20 trial, PayPal & cards).',
+							btn: 'Start With $0.20 Trial →',
+							utmCampaign: 'seaglass_alpha_cro'
+						},
+						zh: {
+							badge: '⚡ 生产级 OpenCode 网关',
+							title: '升级零留存稳定推理接口',
+							desc: '告别匿名免费模型随时下线风险，APIVEL 支持 PayPal 结账与 $0.20 免费试用。',
+							btn: '立即领 $0.20 试用 →',
+							utmCampaign: 'seaglass_alpha_cro'
 						}
 					}
 				},
