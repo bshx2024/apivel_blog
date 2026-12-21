@@ -32,6 +32,16 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-21 (Second Action: `OpenAI Voyager GPT-Ada` 定向内测项目解析、公开替代路由与 CRO 同步)
+* **Target URL**: `https://apivel.com/blog/openai-voyager-gpt-ada-access-pricing-guide/`
+* **Target Keywords**: `OpenAI Voyager GPT-Ada`, `openai voyager`, `gpt-ada`, `voyager openai`, `gpt 6.3 astra`
+* **Technical Changes**:
+  * 执行 Track A SERP 采掘与实时检索：确认 OpenAI 于 2026 年 12 月推出定向邀请项目 **Voyager** 及其首发模型 **GPT-Ada**（面向芯片/RISC-V 设计、核优化与科研，非公开自助 API、无公开定价牌价）。
+  * 发布新文 `src/content/blog/openai-voyager-gpt-ada-access-pricing-guide.md`，内嵌 **Public Frontier Fallback Estimator**（`#vada-calc`）、Mermaid 路由图、Reddit `r/singularity` / `r/OpenAI` 社区争议信号、公开替代 Python Failover 代码与 FAQ JSON-LD Schema。
+  * 同步更新 `src/pages/[slug].astro`（新增 `openai-voyager-gpt-ada` 专属 `TOPIC_CONFIG` 右侧伴随浮动卡与文内转化条）。
+  * Gate 3 双向内链织网：更新 `gpt-6-3-astra-api-pricing-specs-guide.md` 与 `openai-gpt-6-cyber-api-access-guide.md` 注入上下文入站锚文本；更新 `public/llms.txt`。
+* **14-Day Causality Hypothesis**: 精准承接 `OpenAI Voyager GPT-Ada` 与 `openai voyager` 搜索意图，借助 OpenAI 集群内链互推及 IndexNow 秒推，预计 7-14 天内进入 Google/Bing 前 20 并截获寻找替代 API 的开发者注册转化。
+
 ### 2026-12-21 (First Action: `Muse Glimmer 1.5` Meta 30B 开源多模态模型上线解析、双向内链编织与 CRO 同步)
 * **Target URL**: `https://apivel.com/blog/muse-glimmer-1-5-30b-api-pricing-gguf-guide/`
 * **Target Keywords**: `muse glimmer 1.5`, `muse glimmer 1.5 30b`, `muse glimmer 1.5 vs qwen 4 35b`, `muse glimmer 1.5 gguf`, `muse glimmer 1.5 requirements`

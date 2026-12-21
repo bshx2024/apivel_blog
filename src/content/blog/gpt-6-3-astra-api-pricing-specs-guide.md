@@ -93,7 +93,7 @@ Comparing **GPT 6.3 Astra API** across standard, long-context, batch, and hybrid
 
 ### Batch vs. Real-Time Execution Trade-Offs
 
-Reserve synchronous streaming for live IDE chats and voice debugging; move nightly security sweeps, synthetic evals, and bulk test generation to `:batch` queues (`$4/$20`, `$0.20` cached) to preserve budget without losing reasoning depth. For teams migrating from <a href="/blog/gpt-6-2-astra-benchmarks-price-reddit/">the 6.2 predecessor</a>, upgrading only requires swapping the model ID, or inspect our <a href="/blog/6-3-astra-vs-opus-5-5-benchmarks/">6.3 Astra vs Opus 5.5 benchmark comparison</a> and <a href="/blog/gemini-4-neon-vs-gpt-6-3-astra-benchmarks/">Gemini 4 Neon vs GPT 6.3 Astra</a> guide if you are weighing OpenAI's native audio against flat `$3/$15` or `$4/$20` 1M windows.
+Reserve synchronous streaming for live IDE chats and voice debugging; move nightly security sweeps, synthetic evals, and bulk test generation to `:batch` queues (`$4/$20`, `$0.20` cached) to preserve budget without losing reasoning depth. For teams migrating from <a href="/blog/gpt-6-2-astra-benchmarks-price-reddit/">the 6.2 predecessor</a>, upgrading only requires swapping the model ID, or inspect our <a href="/blog/6-3-astra-vs-opus-5-5-benchmarks/">6.3 Astra vs Opus 5.5 benchmark comparison</a>, <a href="/blog/gemini-4-neon-vs-gpt-6-3-astra-benchmarks/">Gemini 4 Neon vs GPT 6.3 Astra</a> guide, and <a href="/blog/openai-voyager-gpt-ada-access-pricing-guide/">OpenAI Voyager GPT-Ada access guide</a>.
 
 ### Context Hygiene for Coding Agents
 
