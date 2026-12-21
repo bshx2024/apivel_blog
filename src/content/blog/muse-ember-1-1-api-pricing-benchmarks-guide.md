@@ -40,7 +40,7 @@ keyTakeaways:
 
 Running autonomous coding loops in Claude Code CLI, Cursor, or custom tool-calling pipelines gets expensive fast when every file-search or log-parsing step hits a flagship reasoning tier. Meta built the **Muse Ember 1.1** checkpoint specifically to absorb that repetitive workload—handling long-context retrieval, structured extraction, and quick code edits without flagship token overhead.
 
-Still, relying solely on a `:free` endpoint in production carries an immediate catch: shared free pools enforce tight concurrency caps and `429` throttling during peak hours.
+Still, relying solely on a `:free` endpoint in production carries an immediate catch: shared free pools enforce tight concurrency caps and `429` throttling during peak hours. (If you need Apache 2.0 30B local/API reasoning alongside Ember subtasks, see our [Muse Glimmer 1.5 30B API pricing and 24GB GGUF guide](/blog/muse-glimmer-1-5-30b-api-pricing-gguf-guide/).)
 
 ```mermaid
 flowchart LR

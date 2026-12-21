@@ -32,6 +32,16 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-21 (First Action: `Muse Glimmer 1.5` Meta 30B 开源多模态模型上线解析、双向内链编织与 CRO 同步)
+* **Target URL**: `https://apivel.com/blog/muse-glimmer-1-5-30b-api-pricing-gguf-guide/`
+* **Target Keywords**: `muse glimmer 1.5`, `muse glimmer 1.5 30b`, `muse glimmer 1.5 vs qwen 4 35b`, `muse glimmer 1.5 gguf`, `muse glimmer 1.5 requirements`
+* **Technical Changes**:
+  * 执行 Track A SERP 采掘与 OpenRouter/Reddit 实时核验：确认 Meta 2026-12-18 发布 Apache 2.0 开源 30B (29.6B) 模型 `meta/muse-glimmer-1.5`（`1,048,576` ctx / `943,718` maxOut / `text+image+video->text` / `$0.30/$1.20` & `$0.04` cached，单张 24GB VRAM 显卡或 32GB Mac 可本地跑 4-bit/GGUF）。
+  * 发布新文 `src/content/blog/muse-glimmer-1-5-30b-api-pricing-gguf-guide.md`，内嵌 **24GB GPU vs. Serverless Break-Even** 计算器（`#mg15-calc`）、Mermaid 路由图、Reddit `r/LocalLLaMA` 实测信号、Python Failover 代码与 FAQ JSON-LD Schema。
+  * 同步更新 `src/pages/[slug].astro`（新增 `muse-glimmer-1-5` 专属 `TOPIC_CONFIG` 右侧伴随浮动卡与文内转化条）。
+  * Gate 3 双向内链织网：更新 `muse-ember-1-1-api-pricing-benchmarks-guide.md` 与 `qwen-4-35b-gguf-vram-quantization-guide.md`（Bing AI 引用热点页）注入上下文入站锚文本；更新 `public/llms.txt`。
+* **14-Day Causality Hypothesis**: 精准承接 `muse glimmer 1.5`、`30b`、`gguf` 与 `vs qwen 4 35b` 搜索意图，借助 `qwen-4-35b-gguf`（已有 Bing AI Citations）的双向内链互推及 IndexNow 秒推，预计 7-14 天内进入 Google/Bing 前 20 并获取 AI 引用。
+
 ### 2026-12-18 (Second Action: `Kling 4.5` 快手可灵预览版深度解析、双向内链编织与 CRO 同步)
 * **Target URL**: `https://apivel.com/blog/kling-4-5-preview-api-pricing-specs-guide/`
 * **Target Keywords**: `kling 4.5`, `kling 4.5 preview`, `kling 4.5 ai`, `kling 4.5 local model`, `kling 4.5 vs seedance 2.5`

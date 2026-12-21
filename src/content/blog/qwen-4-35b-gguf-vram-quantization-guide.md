@@ -62,7 +62,7 @@ Unlike dense checkpoints, **this GGUF release** bundles both the 35B sparse MoE 
 ### Which GGUF Repository Should You Download?
 
 * **`bartowski/Qwen4-35B-A3B-GGUF`** *(Standard `llama.cpp`)*: Clean `imatrix`-calibrated standard 4-bit (37.31 GB), `Q6_K`, and `Q8_0` splits compatible with `llama.cpp` and LM Studio.
-* **`unsloth/Qwen4-35B-A3B-GGUF`** *(Dynamic 24GB Quants)*: Features dynamic mixed-precision builds (such as `UD-IQ4_XS`) and n-gram memory optimizations tailored for 24GB consumer GPUs.
+* **`unsloth/Qwen4-35B-A3B-GGUF`** *(Dynamic 24GB Quants)*: Features dynamic mixed-precision builds (such as `UD-IQ4_XS`) and n-gram memory optimizations tailored for 24GB consumer GPUs. For a dense 29.6B alternative that fits 4-bit inside 24GB VRAM natively, compare our [Muse Glimmer 1.5 30B API &amp; GGUF guide](/blog/muse-glimmer-1-5-30b-api-pricing-gguf-guide/).
 * **`ggml-org/Qwen4-35B-A3B-GGUF`** *(Core Reference)*: Official `ggml-org` quantizations with documented SSD lazy-loading support for constrained RAM setups.
 
 ## Why 24GB GPUs Need Partial Offload or Dynamic Quants
