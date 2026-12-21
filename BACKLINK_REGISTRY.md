@@ -21,6 +21,7 @@
 
 | 日期 | 所在仓库 / 讨论帖链接 | 指向的 APIVEL 目标页 | 核验状态 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4/discussions/2` | `https://apivel.com/blog/muse-glimmer-1-5-30b-api-pricing-gguf-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-18 | `https://huggingface.co/papers/2604.14148` | `https://apivel.com/blog/seedance-2-6-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-08 | `https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash/discussions/23` | `https://apivel.com/blog/minimax-mflashkv-nvme-kv-cache-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-07 | `https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/discussions/9` | `https://apivel.com/blog/qwen4-vllm-serve-recipe-fp8-gpu-guide/` | ✅ 已公开 (`HTTP 200`) |
@@ -50,6 +51,7 @@
 
 | 日期 | 仓库 / Gist 链接 | 指向的 APIVEL 目标页 | 核验状态 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `https://gist.github.com/Jason5642/7ca6d5e245d289682a465b04d90a83e8` | `https://apivel.com/blog/muse-glimmer-1-5-30b-api-pricing-gguf-guide/` | ✅ 已公开 (`public: true`) |
 | 2026-12-18 | `https://gist.github.com/Jason5642/8ed2bafb68a8a94068c78ecb59b529e4` | `https://apivel.com/blog/kling-4-5-preview-api-pricing-specs-guide/` | ✅ 已公开 (`public: true`) |
 | 2026-12-18 | `https://gist.github.com/Jason5642/8c335354b7f72fec22bb91bd0eac645f` | `https://apivel.com/blog/seedance-2-6-api-pricing-specs-guide/` | ✅ 已公开 (`public: true`) |
 | 2026-12-08 | `https://github.com/Jason5642/llm-gateway-failover` | `https://apivel.com/`（About Website）<br/>`https://apivel.com/blog/9router-vs-omniroute-alternatives-guide/`<br/>`https://apivel.com/blog/freellmapi-claude-code-review-alternatives/`<br/>`https://apivel.com/blog/minimax-mflashkv-nvme-kv-cache-guide/`<br/>`https://apivel.com/blog/qwen4-vllm-serve-recipe-fp8-gpu-guide/` | ✅ 已公开 (`HTTP 200`) |
@@ -64,6 +66,7 @@
 
 | 日期 | Telegraph 页面链接 | 指向的 APIVEL 目标页 | 核验状态 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `https://telegra.ph/Muse-Glimmer-15-30B-24GB-VRAM-GGUF-vs-1M-Context-API-Pricing-12-21` | `https://apivel.com/blog/muse-glimmer-1-5-30b-api-pricing-gguf-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-18 | `https://telegra.ph/Kling-45-Preview-45s-Single-Pass-Video--480p-Draft-Mode-Pricing-12-18` | `https://apivel.com/blog/kling-4-5-preview-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-18 | `https://telegra.ph/Seedance-26-Release-Date-ModelArk-IDs--4K-Pricing-Breakdown-12-18` | `https://apivel.com/blog/seedance-2-6-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200`) |
 
