@@ -16,7 +16,7 @@ keyTakeaways:
   - label: "Standard Pricing"
     value: "$4 In / $20 Out | $0.20 Cached Read ($5 5m / $8 1h write)"
     isCode: false
-  - label: "Fast Mode"
+  - label: "High-Speed Tier"
     value: "$8 In / $40 Out (up to 2.5x speed on Vertex AI & Claude)"
     isCode: false
   - label: "Gateway"
@@ -29,43 +29,43 @@ keyTakeaways:
     <span>Quick Verdict: Claude Opus 5.6 Release, Pricing &amp; Upgrades</span>
   </div>
   <p class="text-sm text-muted-foreground leading-relaxed m-0">
-    <strong>Claude Opus 5.6</strong> (<code>anthropic/claude-opus-5.6</code>, launched December 21, 2026 alongside Sonnet 5.6) is Anthropic's flagship reasoning AI model with a <strong>1M context window</strong>, <strong>128K max output</strong>, major <strong>FrontierCode 2.0</strong> gains, and <strong>Claude 3D Builds</strong> spatial design. Standard API rates stay flat at <strong>$4/$20</strong> per million tokens (<code>$0.20</code> cached), while optional <strong>Fast Mode</strong> runs up to 2.5x faster at <strong>$8/$40</strong>. Bypass subscription caps via <a href="https://apivel.com/pricing?from_blog=claude-opus-5-6-api-pricing-specs-benchmarks">APIVEL</a>.
+    <strong>Claude Opus 5.6</strong> (<code>anthropic/claude-opus-5.6</code>, launched December 21, 2026 alongside Sonnet 5.6) is Anthropic's flagship reasoning AI model with a <strong>1M context window</strong>, <strong>128K max output</strong>, major <strong>FrontierCode 2.0</strong> gains, and <strong>Claude 3D Builds</strong> spatial design. Standard API rates stay flat at <strong>$4/$20</strong> per million tokens (<code>$0.20</code> cached), while optional <strong>2.5x Fast Mode</strong> runs at <strong>$8/$40</strong>. Bypass subscription caps via <a href="https://apivel.com/pricing?from_blog=claude-opus-5-6-api-pricing-specs-benchmarks">APIVEL</a>.
   </p>
   <p class="text-xs text-muted-foreground mt-3 mb-0">
     <em>Disclosure: APIVEL operates an LLM API gateway; OpenRouter &amp; Anthropic specs verified Dec 22, 2026.</em>
   </p>
 </div>
 
-Adopting **Claude Opus 5.6** in Claude Code CLI, Cursor, and Windsurf centers on one question: does the December 21 flagship justify `$4/$20` standard billing (or `$8/$40` Fast Mode) over Sonnet 5.6 and Opus 5.5?
+Adopting **Claude Opus 5.6** in Claude Code CLI, Cursor, and Windsurf centers on one question: does the December 21 flagship justify `$4/$20` standard billing (or `$8/$40` accelerated throughput) over Sonnet 5.6 and Opus 5.5?
 
 Released on AWS Bedrock, Google Cloud Vertex AI, Microsoft Foundry, and OpenRouter, Anthropic's newest checkpoint speeds up inference over 5.5 while expanding spatial reasoning for physical simulations, dense chart parsing, and interactive 3D builds.
 
 ```mermaid
 flowchart LR
-    A["Claude Code / Cursor"] -->|"Complex 3D &amp; Architecture ($4/$20)"| B["Anthropic 5.6 Standard (1M Ctx)"]
-    A -->|"2.5x Speed Burst ($8/$40)"| C["Anthropic 5.6 Fast Mode"]
+    A["Claude Code / Cursor"] -->|"Complex 3D &amp; Architecture ($4/$20)"| B["Claude Opus 5.6 (1M Ctx)"]
+    A -->|"2.5x Speed Burst ($8/$40)"| C["Accelerated 2.5x Tier"]
     B -->|"5-Hr Cap / Security Refusal"| D["APIVEL Router (apivel.com/v1)"]
     D -->|"Routine Features ($2/$10)"| E["Sonnet 5.6"]
     D -->|"Uncensored Security ($0.25/$0.80)"| F["Workhorse Pool"]
 ```
 
-## Architecture, Fast Mode & 3D Spatial Upgrades
+## Claude Opus 5.6 Architecture, 2.5x Speed & 3D Spatial Upgrades
 
 Verified Anthropic and OpenRouter registry metadata highlight four practical shifts in this release:
 
-* **FrontierCode 2.0 & Speed**: Delivers higher engineering benchmark pass rates at lower per-rollout cost than 5.5, with noticeably faster token generation even before enabling Fast Mode.
+* **FrontierCode 2.0 & Speed**: Delivers higher engineering benchmark pass rates at lower per-rollout cost than 5.5, with noticeably faster token generation even on the standard tier.
 * **Claude 3D Builds & Spatial Vision**: Introduces stronger physical simulation and 3D layout synthesis alongside denser financial/legal table extraction (`text + image + file -> text`).
-* **Fast Mode & US-Only Inference**: Teams on Vertex AI and Claude Platform can pay **`$8/$40`** for up to **2.5x** faster output, or opt into **US-Only Inference** at a **1.1x** token multiplier.
+* **2.5x Speed & US-Only Inference**: Teams on Vertex AI and Claude Platform can pay **`$8/$40`** for up to **2.5x** faster output, or opt into **US-Only Inference** at a **1.1x** token multiplier.
 * **Cache Economics**: Prompt caching holds `$0.20` reads with `$5` (5-minute TTL) or `$8` (1-hour TTL) cache writes across the full 1M context window.
 
-## Pricing Matrix: Standard, Fast Mode & Sibling Comparison
+## Claude Opus 5.6 Pricing Matrix & Sibling Comparison
 
 Comparing verified OpenRouter rates across Anthropic's newest tiers clarifies how to split agent traffic:
 
 | Model / Mode | Context / Max Out | Input / Output (1M) | Cached Read / 5m Write | Best For |
 | :--- | :--- | :--- | :--- | :--- |
-| **Opus Standard** | **1M / 128K** | **$4 / $20** | **$0.20** / $5.00 | Flagship coding, 3D builds &amp; audits |
-| **Opus Fast Mode** | 1M / 128K | **$8 / $40** (2.5x speed) | $0.40 est. / Tiered | Latency-critical IDE pairs |
+| **Claude Opus 5.6 Std** | **1M / 128K** | **$4 / $20** | **$0.20** / $5.00 | Flagship coding, 3D builds &amp; audits |
+| **Opus 2.5x Accelerated** | 1M / 128K | **$8 / $40** (2.5x speed) | $0.40 est. / Tiered | Latency-critical IDE pairs |
 | **Sonnet Tier** | 1M / 128K | **$2 / $10** | **$0.10** / $2.50 | Daily PRs &amp; 80% feature work |
 | **Opus 5.5 (Prior)** | 1M / 128K | $4 / $20 | $0.20 / $5.00 | Legacy 5.5 workflows |
 
@@ -84,11 +84,11 @@ For teams comparing earlier checkpoints, see our <a href="/blog/claude-opus-5-5-
 ### Honest Limitations
 
 * **Stricter Guardrails on Security Auditing**: Developers on `r/ClaudeAI` report false-positive refusals during defensive penetration testing and exploit-triage prompts; pair with `DeepSeek` or `Qwen` fallback for security sweeps.
-* **Fast Mode Cost Doubling**: Enabling 2.5x Fast Mode raises token spend to `$8/$40`—identical to OpenAI's base rate—so restrict it to interactive turns.
+* **Accelerated Tier Cost Doubling**: Enabling the 2.5x high-speed option raises token spend to `$8/$40`—identical to OpenAI's base rate—so restrict it to interactive turns.
 
-## Interactive Standard vs. Fast Mode Calculator
+## Interactive Standard vs. 2.5x Speed Calculator
 
-Compare monthly spend across Standard (`$4/$20`), Fast Mode (`$8/$40`), Sonnet (`$2/$10`), and an 80/20 hybrid routing stack.
+Compare monthly spend across Standard (`$4/$20`), 2.5x Accelerated (`$8/$40`), Sonnet (`$2/$10`), and an 80/20 hybrid routing stack.
 
 <div class="my-6 rounded-xl border border-primary/30 bg-card p-5" id="op56-calc">
   <div class="font-bold text-white text-base mb-3">Flagship Cost &amp; Hybrid Estimator</div>
@@ -101,7 +101,7 @@ Compare monthly spend across Standard (`$4/$20`), Fast Mode (`$8/$40`), Sonnet (
       <label for="o56-mode" class="block text-xs font-medium text-muted-foreground mb-1">Execution Tier</label>
       <select id="o56-mode" class="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-white">
         <option value="std">Standard ($4/$20)</option>
-        <option value="fast">Fast Mode 2.5x ($8/$40)</option>
+        <option value="fast">Accelerated 2.5x ($8/$40)</option>
         <option value="us">US-Only 1.1x ($4.40/$22)</option>
       </select>
     </div>
@@ -178,9 +178,9 @@ Routing through `apivel.com/v1` removes 5-hour subscription lockouts in Claude C
 
 Anthropic released **Claude Opus 5.6** on December 21, 2026 alongside Sonnet 5.6, listed as `claude-opus-5-6` on the Claude Platform and `anthropic/claude-opus-5.6` on OpenRouter.
 
-### How Much Does Standard Billing Cost vs. Fast Mode?
+### How Much Does Standard Billing Cost vs. the 2.5x Tier?
 
-Standard API billing is **`$4`** input and **`$20`** output per million tokens (`$0.20` cached reads) across a 1M context window, whereas optional 2.5x **Fast Mode** bills **`$8/$40`** and US-only inference adds a 1.1x multiplier.
+Standard API billing is **`$4`** input and **`$20`** output per million tokens (`$0.20` cached reads) across a 1M context window, whereas the optional 2.5x **Fast Mode** bills **`$8/$40`** and US-only inference adds a 1.1x multiplier.
 
 ### Is This Release Better Than 5.5 for Coding and 3D?
 
@@ -216,10 +216,10 @@ Use `apivel.com/v1` to route routine edits to Sonnet (`$2/$10`) and fall back to
     },
     {
       "@type": "Question",
-      "name": "How Much Does Claude Opus 5.6 Cost vs. Fast Mode?",
+      "name": "How Much Does Claude Opus 5.6 Cost vs. the 2.5x Tier?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Standard pricing is $4 input and $20 output per million tokens ($0.20 cached), while 2.5x Fast Mode costs $8/$40 and US-only inference adds a 1.1x multiplier."
+        "text": "Standard pricing is $4 input and $20 output per million tokens ($0.20 cached), while the 2.5x accelerated tier costs $8/$40 and US-only inference adds a 1.1x multiplier."
       }
     },
     {
