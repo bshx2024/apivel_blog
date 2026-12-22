@@ -32,6 +32,16 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-22 (Fourth Action: `GPT Ada vs Opus 5.6` 双模型对决上线 + CRO 同步与双向织网)
+* **Target URL**: `https://apivel.com/blog/gpt-ada-vs-opus-5-6-benchmarks/`
+* **Target Keywords**: `GPT Ada vs Opus 5.6`, `openai voyager`, `claude opus 5.6`, `api pricing`
+* **Technical Changes**:
+  * 执行 Track A SERP 采掘与 SemiAnalysis / OpenRouter 实时核验：确认 **GDPx** 多领域基准几乎打平（`33.6%` vs `33.7%`），Anthropic `claude-opus-5.6` 公开 API（`$4/$20` flat 1M、AA Intelligence `65`、max-effort 单任务均值 `~$48`）vs OpenAI Voyager `GPT-Ada` 定向内测（无公开牌价）。
+  * 发布新文 `src/content/blog/gpt-ada-vs-opus-5-6-benchmarks.md`（严格套用 100 A 黄金法则），内嵌 **Public Flagship & Hybrid Cost Estimator**（`#gaop-calc`）、Mermaid 路由图与 Python Failover 代码。
+  * 同步更新 `src/pages/[slug].astro`（`gpt-ada-vs-opus-5-6` 置于泛词匹配之前，使用 `btnText:` 与主推模型全称）。
+  * Gate 3 双向内链织网：更新 `openai-voyager-gpt-ada-access-pricing-guide.md` 与 `claude-opus-5-6-api-pricing-specs-benchmarks.md`；更新 `public/llms.txt`。
+* **14-Day Causality Hypothesis**: 精准承接 `GPT Ada vs Opus 5.6` 对比搜索意图，借助 OpenAI/Claude 双集群互链与 IndexNow 秒推，预计 7-14 天进入 Google/Bing 前 20。
+
 ### 2026-12-22 (Third Action: `GPT Ada vs Astra 6.3` 双模型对决上线 + CRO 同步与双向织网)
 * **Target URL**: `https://apivel.com/blog/gpt-ada-vs-astra-6-3-benchmarks/`
 * **Target Keywords**: `GPT Ada vs Astra 6.3`, `gpt ada vs astra`, `openai voyager`, `gpt 6.3 astra`
