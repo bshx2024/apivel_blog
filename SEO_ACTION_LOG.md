@@ -32,6 +32,11 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-22 (Tenth Action: Dev.to Dofollow 外链 × 3 全部核验上线)
+* **分类**：🔗 [外链与推广]
+* **动作详情**：完成今日 3 篇高优主题（`Kimi K3.2 Flash`、`Claude Opus 5.6`、`Opus 5.6 vs Astra 6.3`）的 **Dev.to Dofollow** 过桥短文发布与 `HTTP 200` 核验，全部登记进 `BACKLINK_REGISTRY.md`。
+* **14-Day Causality Hypothesis**: 结合 7/7 Telegraph (DR 82) + 3/3 Dev.to Dofollow，强化新发集群的域权威度传递与 AI 搜索引用概率。
+
 ### 2026-12-22 (Ninth Action: Telegraph DR82 过桥外链补齐 × 3 — 今日 7 篇全部覆盖)
 * **分类**：🔗 [外链与推广]
 * **动作详情**：补齐剩余 3 篇（`Opus 5.6 vs Sonnet 5.6`、`GPT Ada vs Astra 6.3`、`Claude Sonnet 5.6`）Telegraph (DR 82) 过桥页，全部实测 `HTTP 200 OK` 并登记至 `BACKLINK_REGISTRY.md`。至此今日 7 篇新文 **100% 完成 Telegraph 过桥覆盖**。
