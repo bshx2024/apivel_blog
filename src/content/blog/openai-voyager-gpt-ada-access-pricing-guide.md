@@ -69,7 +69,7 @@ While **OpenAI Voyager GPT-Ada** remains locked behind partner approvals, verifi
 | **Anthropic Opus 5.5** | **Public API** | 1.0M / 128K | **$4 / $20** (Flat to 1M) | 89.9% SWE-bench Pro refactors |
 | **Google Gemini 4 Neon** | **Public API** | 1.05M / 943K | **$3 / $15** (Flat to 1M) | Native video + high-output codegen |
 
-Compare OpenAI's public flagship rates in our <a href="/blog/gpt-6-3-astra-api-pricing-specs-guide/">GPT 6.3 Astra API specs guide</a> and our <a href="/blog/6-3-astra-vs-opus-5-5-benchmarks/">6.3 Astra vs Opus 5.5 benchmarks</a>.
+Compare OpenAI's public flagship rates in our <a href="/blog/gpt-6-3-astra-api-pricing-specs-guide/">GPT 6.3 Astra API specs guide</a>, our <a href="/blog/gpt-ada-vs-astra-6-3-benchmarks/">GPT Ada vs Astra 6.3 benchmarks</a>, and our <a href="/blog/6-3-astra-vs-opus-5-5-benchmarks/">6.3 Astra vs Opus 5.5 benchmarks</a>.
 
 <div class="my-6 rounded-xl border border-amber-500/30 bg-amber-500/5 p-5">
   <div class="font-bold text-amber-300 text-sm uppercase tracking-wider mb-2">Community Debate (Reddit r/singularity &amp; r/OpenAI)</div>

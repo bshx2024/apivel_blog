@@ -32,6 +32,16 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-22 (Third Action: `GPT Ada vs Astra 6.3` 双模型对决上线 + CRO 同步与双向织网)
+* **Target URL**: `https://apivel.com/blog/gpt-ada-vs-astra-6-3-benchmarks/`
+* **Target Keywords**: `GPT Ada vs Astra 6.3`, `gpt ada vs astra`, `openai voyager`, `gpt 6.3 astra`
+* **Technical Changes**:
+  * 执行 Track A SERP 采掘与实时核验，识别跨界实体碰撞（医疗肝酶 `AST/ALT` 与旧版 `text-embedding-ada-002`），在 Title/H1/Description 全量绑定 `OpenAI`/`AI`/`Model` 定语。
+  * 发布新文 `src/content/blog/gpt-ada-vs-astra-6-3-benchmarks.md`（严格套用 100 A 黄金法则），内嵌 **Public Flagship Spend Estimator**（`#ga63-calc`）、OpenAI System Card 实测信号（`61.68%` vs `62.39%`、`5.0x` vs `2.1x` CPU 架构吞吐）、Mermaid 路由图与 Python Failover 代码。
+  * 同步更新 `src/pages/[slug].astro`（`gpt-ada-vs-astra-6-3` 置于泛词匹配之前，使用 `btnText:` 与主推模型全称）。
+  * Gate 3 双向内链织网：更新 `openai-voyager-gpt-ada-access-pricing-guide.md` 与 `gpt-6-3-astra-api-pricing-specs-guide.md`；更新 `public/llms.txt`。
+* **14-Day Causality Hypothesis**: 精准承接 `GPT Ada vs Astra 6.3` 对比搜索意图，借助 OpenAI 集群互链互推与 IndexNow 秒推，预计 7-14 天进入 Google/Bing 前 20 并转化无法获取 Voyager 邀请的开发者。
+
 ### 2026-12-22 (Second Action: `Opus 5.6 vs Sonnet 5.6` 双版本对决上线 + 100 A 黄金法则沉淀进 SKILL.md)
 * **Target URL**: `https://apivel.com/blog/opus-5-6-vs-sonnet-5-6-benchmarks/`
 * **Target Keywords**: `Opus 5.6 vs Sonnet 5.6`, `claude opus 5.6`, `claude sonnet 5.6`, `api pricing`
