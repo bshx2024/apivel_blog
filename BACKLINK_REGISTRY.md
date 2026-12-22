@@ -66,6 +66,9 @@
 
 | 日期 | Telegraph 页面链接 | 指向的 APIVEL 目标页 | 核验状态 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-22 | `https://telegra.ph/Opus-56-vs-Sonnet-56-420-vs-210-Effort--CodeRabbit-Gains-12-22` | `https://apivel.com/blog/opus-5-6-vs-sonnet-5-6-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
+| 2026-12-22 | `https://telegra.ph/GPT-Ada-vs-Astra-63-Voyager-Invite-Only-vs-840-Public-API-12-22` | `https://apivel.com/blog/gpt-ada-vs-astra-6-3-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
+| 2026-12-22 | `https://telegra.ph/Claude-Sonnet-56-210-1M-Pricing-Free-Plan-Default--521-FrontierCode-12-22` | `https://apivel.com/blog/claude-sonnet-5-6-api-pricing-specs-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-22 | `https://telegra.ph/Kimi-K32-Flash-030120-API-Pricing-0006-Cache--Size-Status-12-22` | `https://apivel.com/blog/kimi-k3-2-flash-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-22 | `https://telegra.ph/Claude-Opus-56-420-Flat-1M-Pricing-25x-Speed--3D-Builds-12-22` | `https://apivel.com/blog/claude-opus-5-6-api-pricing-specs-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-22 | `https://telegra.ph/Opus-56-vs-Astra-63-Terminal-Bench-272K-Cliff--API-Cost-Split-12-22` | `https://apivel.com/blog/opus-5-6-vs-astra-6-3-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
