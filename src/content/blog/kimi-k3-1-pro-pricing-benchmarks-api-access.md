@@ -75,6 +75,7 @@ Commercial pricing competes directly with frontier developer tiers:
 | Model Checkpoint | Input / 1M | Output / 1M | Cached Input / 1M | Max Context | Best Suited For... |
 |---|---|---|---|---|---|
 | **Kimi K3.1 Pro (Standard)** | **$2.00** | **$10.00** | **$0.50** | 1,000,000 | Deep refactoring & multi-file agents |
+| [Kimi K3.2 Flash](/blog/kimi-k3-2-flash-api-pricing-specs-guide/) | **$0.30** | **$1.20** | **$0.006** | 1,000,000 | High-frequency daily agents (API soon) |
 | **K3.1 Pro Highspeed** | **$2.00** | **$20.00** | **$0.50** | 1,000,000 | Interactive CLI coding & real-time IDE |
 | [Claude Opus 5.5](/blog/claude-opus-5-5-price-limits-claude-code/) | $4.00 | $20.00 | $0.40 | 1,000,000 | Enterprise auditing & architecture |
 | [Gemini 4 Carbon](/blog/gemini-4-carbon-price-benchmarks-api/) | $4.00 | $20.00 | $0.10 | 1,000,000 | Cyberdefense & complex proofing |

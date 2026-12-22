@@ -42,7 +42,7 @@ const postMeta = `${slugLower} ${titleLower} ${tagsLower}`;
 
 const isPriceOrBenchmark = /price|cost|saving|benchmark|comparison|versus|vs|deepseek|minimax|rate/i.test(slugLower + ' ' + titleLower);
 const isCliOrSetup = /cli|cursor|windsurf|opencode|connect|setup|config|mcp|guide|access|bypass/i.test(slugLower + ' ' + titleLower);
-const hasCustomWidget = slugLower.includes('opus-5-6-vs-astra-6-3') || slugLower.includes('claude-sonnet-5-6') || slugLower.includes('gpt-ada-vs-opus-5-6') || slugLower.includes('gpt-ada-vs-astra-6-3') || slugLower.includes('opus-5-6-vs-sonnet-5-6') || slugLower.includes('claude-opus-5-6') || slugLower.includes('openai-voyager-gpt-ada') || slugLower.includes('muse-glimmer-1-5') || slugLower.includes('kling-4-5') || slugLower.includes('seedance-2-6') || slugLower.includes('gemini-4-neon-vs-gpt-6-3-astra') || slugLower.includes('6-3-astra-vs-opus-5-5') || slugLower.includes('gpt-6-3-astra') || slugLower.includes('happywan') || slugLower.includes('muse-ember-1-1') || slugLower.includes('minimax-mflashkv') || slugLower.includes('qwen4-vllm') || slugLower.includes('qwen-4-35b-gguf') || slugLower.includes('tinsel-alpha') || slugLower.includes('qwen4-35b-a3b') || slugLower.includes('minimax-m4') || slugLower.includes('deepseek-harness') || slugLower.includes('qwen-4-flash') || slugLower.includes('qwen-4-27b') || slugLower.includes('deepseek-v4-1-flash') || slugLower.includes('gpt-6-2-cyber') || slugLower.includes('amazon-ergo') || slugLower.includes('seaglass-alpha') || slugLower.includes('deepseek-rewrites-shutdown-scripts-ai') || slugLower.includes('deepseek-api-pricing-adjustment-zh') || slugLower.includes('deepseek-api-pricing-change') || slugLower.includes('deepseek-v5') || slugLower.includes('gpt-6-2-astra-vs-opus-5-5') || slugLower.includes('inkling-2-mini') || slugLower.includes('flashprove') || slugLower.includes('cyber') || slugLower.includes('qwen-4-max') || slugLower.includes('glm-5-4-vs-kimi-k3') || slugLower.includes('kimi-k3-1-vs-claude-opus-5-5') || slugLower.includes('hungerg') || slugLower.includes('claude-opus-5-5-vs-claude-sonnet-5-5') || slugLower.includes('gemini-4-neon') || slugLower.includes('gemini-4-argon') || slugLower.includes('qwen-4-release-date') || slugLower.includes('freellmapi') || slugLower.includes('ai-coding-impact');
+const hasCustomWidget = slugLower.includes('kimi-k3-2-flash') || slugLower.includes('opus-5-6-vs-astra-6-3') || slugLower.includes('claude-sonnet-5-6') || slugLower.includes('gpt-ada-vs-opus-5-6') || slugLower.includes('gpt-ada-vs-astra-6-3') || slugLower.includes('opus-5-6-vs-sonnet-5-6') || slugLower.includes('claude-opus-5-6') || slugLower.includes('openai-voyager-gpt-ada') || slugLower.includes('muse-glimmer-1-5') || slugLower.includes('kling-4-5') || slugLower.includes('seedance-2-6') || slugLower.includes('gemini-4-neon-vs-gpt-6-3-astra') || slugLower.includes('6-3-astra-vs-opus-5-5') || slugLower.includes('gpt-6-3-astra') || slugLower.includes('happywan') || slugLower.includes('muse-ember-1-1') || slugLower.includes('minimax-mflashkv') || slugLower.includes('qwen4-vllm') || slugLower.includes('qwen-4-35b-gguf') || slugLower.includes('tinsel-alpha') || slugLower.includes('qwen4-35b-a3b') || slugLower.includes('minimax-m4') || slugLower.includes('deepseek-harness') || slugLower.includes('qwen-4-flash') || slugLower.includes('qwen-4-27b') || slugLower.includes('deepseek-v4-1-flash') || slugLower.includes('gpt-6-2-cyber') || slugLower.includes('amazon-ergo') || slugLower.includes('seaglass-alpha') || slugLower.includes('deepseek-rewrites-shutdown-scripts-ai') || slugLower.includes('deepseek-api-pricing-adjustment-zh') || slugLower.includes('deepseek-api-pricing-change') || slugLower.includes('deepseek-v5') || slugLower.includes('gpt-6-2-astra-vs-opus-5-5') || slugLower.includes('inkling-2-mini') || slugLower.includes('flashprove') || slugLower.includes('cyber') || slugLower.includes('qwen-4-max') || slugLower.includes('glm-5-4-vs-kimi-k3') || slugLower.includes('kimi-k3-1-vs-claude-opus-5-5') || slugLower.includes('hungerg') || slugLower.includes('claude-opus-5-5-vs-claude-sonnet-5-5') || slugLower.includes('gemini-4-neon') || slugLower.includes('gemini-4-argon') || slugLower.includes('qwen-4-release-date') || slugLower.includes('freellmapi') || slugLower.includes('ai-coding-impact');
 
 let initialModel = 'glm-5.3-flash';
 let targetTopic = 'general';
@@ -53,6 +53,9 @@ if (slugLower.includes('hungerg')) {
 } else if (slugLower.includes('kimi-k3-1-vs-claude-opus-5-5')) {
 	targetTopic = 'kimi';
 	initialModel = 'kimi-k3.1-pro';
+} else if (slugLower.includes('kimi-k3-2-flash')) {
+	targetTopic = 'kimi-k3-2-flash';
+	initialModel = 'infer/kimi-k3.1-pro';
 } else if (slugLower.includes('opus-5-6-vs-astra-6-3')) {
 	targetTopic = 'opus-5-6-vs-astra-6-3';
 	initialModel = 'anthropic/claude-opus-5.6';
@@ -543,6 +546,8 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 					topic = 'kimi';
 				} else if (fullArticleText.includes('cursor') || fullArticleText.includes('composer')) {
 					topic = 'cursor';
+				} else if (fullArticleText.includes('kimi k3.2 flash')) {
+					topic = 'kimi-k3-2-flash';
 				} else if (fullArticleText.includes('opus 5.6 vs astra 6.3')) {
 					topic = 'opus-5-6-vs-astra-6-3';
 				} else if (fullArticleText.includes('claude sonnet 5.6')) {
@@ -1288,6 +1293,40 @@ const keyTakeaways: KeyTakeawayItem[] = (post.data.keyTakeaways && post.data.key
 							desc: '拒绝高额订阅，拒绝限流。使用 APIVEL 代理，支持 PayPal 全球充值，绑定 GitHub 免费体验 $0.20 起步额度。',
 							btnText: '立即配置 Cursor 代理 →',
 							utmCampaign: 'cursor_optimization'
+						}
+					}
+				},
+				'kimi-k3-2-flash': {
+					floating: {
+						en: {
+							badge: '⚡ 88% Lower Output Cost',
+							title: 'Kimi K3.2 Flash API Alternatives',
+							desc: 'While Kimi K3.2 Flash public API rolls out, call live K3.1 Pro & Qwen 3.7 Max via APIVEL ($0.20 trial, PayPal & cards).',
+							btnText: 'Start With $0.20 Trial →',
+							utmCampaign: 'kimi_k3_2_flash'
+						},
+						zh: {
+							badge: '⚡ 输出成本直降 88%',
+							title: 'Kimi K3.2 Flash 公开 API 替代',
+							desc: 'K3.2 Flash API 放号前，通过 APIVEL 即刻调用 K3.1 Pro 与 Qwen 3.7 Max，支持 PayPal 与 $0.20 试用。',
+							btnText: '领 $0.20 免费试用 →',
+							utmCampaign: 'kimi_k3_2_flash'
+						}
+					},
+					inline: {
+						en: {
+							badge: '🔥 $0.006 Cached Reads',
+							title: 'Route Moonshot Models Live Today',
+							desc: 'Start with K3.1 Pro & workhorse fallback under one APIVEL key ($0.20 trial, PayPal & global cards).',
+							btnText: 'Try Live Moonshot API →',
+							utmCampaign: 'kimi_k3_2_flash'
+						},
+						zh: {
+							badge: '🔥 缓存低至 $0.006/M',
+							title: '立刻接入 Moonshot 公开模型',
+							desc: 'APIVEL 统一密钥支持 PayPal 即时结账与 $0.20 免费试用。',
+							btnText: '立即领 $0.20 试用 →',
+							utmCampaign: 'kimi_k3_2_flash'
 						}
 					}
 				},

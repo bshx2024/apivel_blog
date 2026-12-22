@@ -32,6 +32,16 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-22 (Seventh Action: `Kimi K3.2 Flash` 首发定价、尺寸与 1M 上下文解析上线 + CRO 同步与双向织网)
+* **Target URL**: `https://apivel.com/blog/kimi-k3-2-flash-api-pricing-specs-guide/`
+* **Target Keywords**: `kimi k3.2 flash`, `kimi k3.2 flash size`, `kimi k3.2 release date`, `kimi flash`
+* **Technical Changes**:
+  * 执行 Track A SERP 采掘与实时核验（OpenRouter API + 搜索）：确认 Moonshot AI 于 2026-12-22 发布首款 Flash 模型 `kimi-k3.2-flash`（`1M` context / 原生 `text+image+video` / 公布 API 定价 `$0.30/$1.20` 与 `$0.006` 缓存 ~98% 折扣 / AA Index v5.1 `~43`），消费端已上线，公开 API 与开源权重预计未来数周释出，并优化华为昇腾 950DT 与平头哥真武 M890。
+  * 发布新文 `src/content/blog/kimi-k3-2-flash-api-pricing-specs-guide.md`（严格套用 100 A 黄金法则，正面回应下拉第 1 词 `size` 与权重状态），内嵌 **Moonshot Fast vs. Pro Cost Estimator**（`#kf32-calc`）、Mermaid 路由图与 Python Failover 代码。
+  * 同步更新 `src/pages/[slug].astro`（`kimi-k3-2-flash` 置于泛词匹配之前，使用 `btnText:` 与模型全称）。
+  * Gate 3 双向内链织网：更新 `kimi-k3-1-pro-pricing-benchmarks-api-access.md` 与 `kimi-k3-1-vs-claude-opus-5-5-benchmarks.md`；更新 `public/llms.txt`。
+* **14-Day Causality Hypothesis**: 抢占 `kimi k3.2 flash` 发布当天首发搜索流量，借助 Kimi 集群内链互推与 IndexNow 秒推预计 7-14 天进入 Google/Bing 前 10。
+
 ### 2026-12-22 (Sixth Action: `Opus 5.6 vs Astra 6.3` 双旗舰终局对决收官 + CRO 同步与双向织网)
 * **Target URL**: `https://apivel.com/blog/opus-5-6-vs-astra-6-3-benchmarks/`
 * **Target Keywords**: `Opus 5.6 vs Astra 6.3`, `opus 5.6 vs astra 6.3 benchmark`, `claude opus 5.6`, `gpt 6.3 astra`
