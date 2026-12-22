@@ -32,6 +32,16 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-22 (Fifth Action: `Claude Sonnet 5.6` 独立定价与免费版上线解析 + CRO 同步与双向织网)
+* **Target URL**: `https://apivel.com/blog/claude-sonnet-5-6-api-pricing-specs-benchmarks/`
+* **Target Keywords**: `Claude Sonnet 5.6`, `claude sonnet 5.6 price`, `claude sonnet 5.6 release date`, `claude code sonnet 5.6`
+* **Technical Changes**:
+  * 执行 Track A SERP 采掘与实时核验：确认 Anthropic 2026-12-21 同步发布 `anthropic/claude-sonnet-5.6`（`1M` flat / `128K` out / `$2/$10` / `$0.10` 缓存 / Batch `$1/$5` / `claude.ai` Free 默认模型），系统卡 15/19 项超越 Opus 5.5（FrontierCode 2.0 `52.1%` vs `47.3%`），CodeRabbit 证实 Low 努力度优于上代 xHigh。
+  * 发布新文 `src/content/blog/claude-sonnet-5-6-api-pricing-specs-benchmarks.md`（防蚕食隔离，Title/H1 不带 `vs Opus 5.6`），内嵌 **Mid-Tier Spend & Hybrid Estimator**（`#sn56-calc`）、CodeRabbit 信号、Mermaid 路由图与 Python Failover 代码。
+  * 同步更新 `src/pages/[slug].astro`（`claude-sonnet-5-6` 置于泛词匹配之前，使用 `btnText:` 与模型全称）。
+  * Gate 3 双向内链织网：更新 `opus-5-6-vs-sonnet-5-6-benchmarks.md` 与 `claude-opus-5-6-api-pricing-specs-benchmarks.md`；更新 `public/llms.txt`。
+* **14-Day Causality Hypothesis**: 精准承接 `Claude Sonnet 5.6` 独立搜索意图，与第 2 篇对比文形成互补而非内耗，借助 Claude 5.6 集群互链与 IndexNow 秒推预计 7-14 天进入 Google/Bing 前 20。
+
 ### 2026-12-22 (Fourth Action: `GPT Ada vs Opus 5.6` 双模型对决上线 + CRO 同步与双向织网)
 * **Target URL**: `https://apivel.com/blog/gpt-ada-vs-opus-5-6-benchmarks/`
 * **Target Keywords**: `GPT Ada vs Opus 5.6`, `openai voyager`, `claude opus 5.6`, `api pricing`

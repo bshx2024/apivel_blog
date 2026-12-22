@@ -62,7 +62,7 @@ Examining verified OpenRouter and Anthropic metadata shows identical context geo
 | **2.5x Speed Tier** | **$8 / $40** (select clouds) | Not offered | Latency-sensitive pairing |
 | **Consumer Free Plan** | Paid tiers only | **Default Free Plan** | Instant prototyping |
 
-For deep dives on each checkpoint's standalone release notes, see our <a href="/blog/claude-opus-5-6-api-pricing-specs-benchmarks/">Claude Opus 5.6 API pricing guide</a> and our prior <a href="/blog/claude-opus-5-5-vs-claude-sonnet-5-5-benchmarks/">5.5 generation comparison</a>.
+For deep dives on each checkpoint's standalone release notes, see our <a href="/blog/claude-opus-5-6-api-pricing-specs-benchmarks/">Claude Opus 5.6 API pricing guide</a>, our <a href="/blog/claude-sonnet-5-6-api-pricing-specs-benchmarks/">Claude Sonnet 5.6 guide</a>, and our prior <a href="/blog/claude-opus-5-5-vs-claude-sonnet-5-5-benchmarks/">5.5 generation comparison</a>.
 
 ## Pricing Matrix & CodeRabbit Efficiency
 
