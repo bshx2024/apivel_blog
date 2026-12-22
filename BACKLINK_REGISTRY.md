@@ -32,6 +32,7 @@
 
 | 日期 | 文章链接 | 指向的 APIVEL 目标页 | 核验状态 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-22 | `https://dev.to/jason5642/kimi-k32-flash-030120-pricing-0006-cache-guardrail-notes-4cga` | `https://apivel.com/blog/kimi-k3-2-flash-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200` · Dofollow) |
 | 2026-12-18 | `https://dev.to/jason5642/seedance-26-flagship-vs-flash-avoiding-486clip-4k-draft-burn-1jad` | `https://apivel.com/blog/seedance-2-6-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-13 | `https://dev.to/jason5642/routing-gpt-63-astra-audio-claude-opus-55-under-one-key-20jh` | `https://apivel.com/blog/6-3-astra-vs-opus-5-5-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-13 | `https://dev.to/jason5642/63-astra-vs-opus-55-the-272k-context-cliff-in-coding-agents-5268` | `https://apivel.com/blog/6-3-astra-vs-opus-5-5-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
