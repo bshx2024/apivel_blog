@@ -11,7 +11,7 @@ lang: "en"
 tags: ["Claude Opus 5.6", "Anthropic", "Claude Sonnet 5.6", "API Pricing", "APIVEL"]
 keyTakeaways:
   - label: "Release & Context"
-    value: "Dec 21, 2026 | anthropic/claude-opus-5.6 | 1M ctx | 128K out"
+    value: "Dec 21, 2026 | 1M context | 128K max output"
     isCode: false
   - label: "Standard Pricing"
     value: "$4 In / $20 Out | $0.20 Cached Read ($5 5m / $8 1h write)"
@@ -29,7 +29,7 @@ keyTakeaways:
     <span>Quick Verdict: Claude Opus 5.6 Release, Pricing &amp; Upgrades</span>
   </div>
   <p class="text-sm text-muted-foreground leading-relaxed m-0">
-    <strong>Claude Opus 5.6</strong> (<code>anthropic/claude-opus-5.6</code>, launched December 21, 2026 alongside Sonnet 5.6) is Anthropic's flagship reasoning AI model with a <strong>1M context window</strong>, <strong>128K max output</strong>, major <strong>FrontierCode 2.0</strong> gains, and <strong>Claude 3D Builds</strong> spatial design. Standard API rates stay flat at <strong>$4/$20</strong> per million tokens (<code>$0.20</code> cached), while optional <strong>2.5x Fast Mode</strong> runs at <strong>$8/$40</strong>. Bypass subscription caps via <a href="https://apivel.com/pricing?from_blog=claude-opus-5-6-api-pricing-specs-benchmarks">APIVEL</a>.
+    <strong>Claude Opus 5.6</strong> (launched December 21, 2026 alongside Sonnet 5.6) is Anthropic's flagship reasoning AI model with a <strong>1M context window</strong>, <strong>128K max output</strong>, major <strong>FrontierCode 2.0</strong> gains, and <strong>Claude 3D Builds</strong> spatial design. Standard API rates stay flat at <strong>$4/$20</strong> per million tokens (<code>$0.20</code> cached), while optional <strong>2.5x Fast Mode</strong> runs at <strong>$8/$40</strong>. Bypass subscription caps via <a href="https://apivel.com/pricing?from_blog=claude-opus-5-6-api-pricing-specs-benchmarks">APIVEL</a>.
   </p>
   <p class="text-xs text-muted-foreground mt-3 mb-0">
     <em>Disclosure: APIVEL operates an LLM API gateway; OpenRouter &amp; Anthropic specs verified Dec 22, 2026.</em>
@@ -49,7 +49,7 @@ flowchart LR
     D -->|"Uncensored Security ($0.25/$0.80)"| F["Workhorse Pool"]
 ```
 
-## Architecture, 2.5x Speed & 3D Spatial Upgrades
+## Claude Opus 5.6 Specs: 2.5x Speed & 3D Builds
 
 Verified Anthropic and OpenRouter registry metadata highlight four practical shifts in this release:
 
@@ -174,15 +174,15 @@ Routing through `apivel.com/v1` removes 5-hour subscription lockouts in Claude C
 
 ## Frequently Asked Questions
 
-### When Was This Release Launched and What Is the Model ID?
+### When Was Claude Opus 5.6 Released?
 
-Anthropic launched the flagship on December 21, 2026 alongside its faster sibling, listed as `claude-opus-5-6` on the Claude Platform and `anthropic/claude-opus-5.6` on OpenRouter.
+Anthropic launched this model on December 21, 2026 alongside its faster sibling, listed as `claude-opus-5-6` on the Claude Platform and `anthropic/claude-opus-5.6` on OpenRouter.
 
-### How Much Does Standard Billing Cost vs. the Accelerated Tier?
+### How Much Does Claude Opus 5.6 Cost?
 
 Standard API billing is **`$4`** input and **`$20`** output per million tokens (`$0.20` cached reads) across a 1M context window, whereas the optional **Fast Mode** bills **`$8/$40`** and US-only inference adds a 1.1x multiplier.
 
-### Is This Release Better Than 5.5 for Coding and 3D?
+### Is Claude Opus 5.6 Better Than 5.5?
 
 Yes. It improves FrontierCode 2.0 pass rates, runs noticeably faster, and adds upgraded spatial reasoning for **Claude 3D Builds** and physical simulations at the same `$4/$20` base rate.
 
