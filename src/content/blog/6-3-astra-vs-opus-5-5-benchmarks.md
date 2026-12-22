@@ -85,7 +85,7 @@ Examining verified rates and published coding scores highlights a sharp 2x to 4x
 
 ### Clear Decision Rules: Which Flagship Fits Your Pipeline?
 
-1. **Pick Anthropic's flagship (`$4/$20`)** for deep backend refactors, multi-file debugging, and large monorepo sessions exceeding 272K tokens—where avoiding OpenAI's `$16/$60` cliff saves 75% on input spend and 67% on output spend. Compare it against its faster sibling in our <a href="/blog/claude-opus-5-5-vs-claude-sonnet-5-5-benchmarks/">Opus vs Sonnet 5.5 benchmarks</a>.
+1. **Pick Anthropic's flagship (`$4/$20`)** for deep backend refactors, multi-file debugging, and large monorepo sessions exceeding 272K tokens—where avoiding OpenAI's `$16/$60` cliff saves 75% on input spend and 67% on output spend. Compare it against its faster sibling in our <a href="/blog/claude-opus-5-5-vs-claude-sonnet-5-5-benchmarks/">Opus vs Sonnet 5.5 benchmarks</a> or the newer <a href="/blog/opus-5-6-vs-astra-6-3-benchmarks/">Opus 5.6 vs Astra 6.3 comparison</a>.
 2. **Pick OpenAI's flagship (`$8/$40`)** when workflows require native audio input, interactive frontend 3D canvas synthesis, or physical-engineering reasoning under 272K tokens.
 3. **Use two-tier routing via APIVEL** (`apivel.com/v1`) to keep 80% of boilerplate edits and test parsing on `$0.25/$0.80` workhorse endpoints, funded with **PayPal Instant Checkout** and global cards with zero KYC.
 

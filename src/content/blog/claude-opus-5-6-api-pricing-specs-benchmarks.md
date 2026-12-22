@@ -69,7 +69,7 @@ Comparing verified OpenRouter rates across Anthropic's newest tiers clarifies ho
 | **Sonnet Tier** | 1M / 128K | **$2 / $10** | **$0.10** / $2.50 | Daily PRs &amp; 80% feature work |
 | **Opus 5.5 (Prior)** | 1M / 128K | $4 / $20 | $0.20 / $5.00 | Legacy 5.5 workflows |
 
-For teams comparing earlier checkpoints, see our <a href="/blog/claude-opus-5-5-price-limits-claude-code/">Claude Opus 5.5 pricing guide</a>, <a href="/blog/opus-5-6-vs-sonnet-5-6-benchmarks/">Opus 5.6 vs Sonnet 5.6 benchmarks</a>, <a href="/blog/claude-sonnet-5-6-api-pricing-specs-benchmarks/">Sonnet 5.6 standalone guide</a>, <a href="/blog/gpt-ada-vs-opus-5-6-benchmarks/">GPT Ada vs Opus 5.6 benchmarks</a>, and <a href="/blog/claude-opus-5-5-vs-claude-sonnet-5-5-benchmarks/">Opus 5.5 vs Sonnet 5.5 benchmarks</a>.
+For teams comparing earlier checkpoints, see our <a href="/blog/claude-opus-5-5-price-limits-claude-code/">Claude Opus 5.5 pricing guide</a>, <a href="/blog/opus-5-6-vs-sonnet-5-6-benchmarks/">Opus 5.6 vs Sonnet 5.6 benchmarks</a>, <a href="/blog/claude-sonnet-5-6-api-pricing-specs-benchmarks/">Sonnet 5.6 standalone guide</a>, <a href="/blog/gpt-ada-vs-opus-5-6-benchmarks/">GPT Ada vs Opus 5.6 benchmarks</a>, <a href="/blog/opus-5-6-vs-astra-6-3-benchmarks/">Opus 5.6 vs Astra 6.3 benchmarks</a>, and <a href="/blog/claude-opus-5-5-vs-claude-sonnet-5-5-benchmarks/">Opus 5.5 vs Sonnet 5.5 benchmarks</a>.
 
 <div class="my-6 rounded-xl border border-amber-500/30 bg-amber-500/5 p-5">
   <div class="font-bold text-amber-300 text-sm uppercase tracking-wider mb-2">Community Signal (Reddit r/ClaudeAI &amp; r/ClaudeCode)</div>
