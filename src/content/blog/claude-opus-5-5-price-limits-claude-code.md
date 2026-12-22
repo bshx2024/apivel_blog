@@ -52,7 +52,7 @@ In autonomous agents like Claude Code, this introduces an exponential multiplier
 3. **Repeated Context Re-evaluation:** If prompt caching is invalidated by rapid edits to local files, the entire repository context is re-ingested at the full input rate.
 
 ### Is Claude Opus 5.5 Free?
-A common query across developer search channels is whether Claude Opus 5.5 offers a free tier. **Anthropic provides no free access tier for Opus 5.5.** The free web interface is restricted to smaller checkpoints with tight hourly rate limits. However, developers can test Opus 5.5 through apivel using a **$0.20 free signup trial credit**, allowing full terminal CLI verification without entering credit card details.
+A common query across developer search channels is whether Claude Opus 5.5 offers a free tier. **Anthropic provides no free access tier for Opus 5.5.** The free web interface is restricted to smaller checkpoints with tight hourly rate limits. However, developers can test Opus 5.5 through apivel using a **$0.20 free signup trial credit**, allowing full terminal CLI verification without entering credit card details (and for Anthropic's newer December 21 flagship with 2.5x Fast Mode and 3D builds, see our [Claude Opus 5.6 API pricing and Fast Mode guide](/blog/claude-opus-5-6-api-pricing-specs-benchmarks/)).
 
 ---
 
