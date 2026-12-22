@@ -66,6 +66,10 @@
 
 | 日期 | Telegraph 页面链接 | 指向的 APIVEL 目标页 | 核验状态 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-22 | `https://telegra.ph/Kimi-K32-Flash-030120-API-Pricing-0006-Cache--Size-Status-12-22` | `https://apivel.com/blog/kimi-k3-2-flash-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200`) |
+| 2026-12-22 | `https://telegra.ph/Claude-Opus-56-420-Flat-1M-Pricing-25x-Speed--3D-Builds-12-22` | `https://apivel.com/blog/claude-opus-5-6-api-pricing-specs-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
+| 2026-12-22 | `https://telegra.ph/Opus-56-vs-Astra-63-Terminal-Bench-272K-Cliff--API-Cost-Split-12-22` | `https://apivel.com/blog/opus-5-6-vs-astra-6-3-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
+| 2026-12-22 | `https://telegra.ph/GPT-Ada-vs-Opus-56-336-vs-337-GDPx--Access-Reality-12-22` | `https://apivel.com/blog/gpt-ada-vs-opus-5-6-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-21 | `https://telegra.ph/Muse-Glimmer-15-30B-24GB-VRAM-GGUF-vs-1M-Context-API-Pricing-12-21` | `https://apivel.com/blog/muse-glimmer-1-5-30b-api-pricing-gguf-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-18 | `https://telegra.ph/Kling-45-Preview-45s-Single-Pass-Video--480p-Draft-Mode-Pricing-12-18` | `https://apivel.com/blog/kling-4-5-preview-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-18 | `https://telegra.ph/Seedance-26-Release-Date-ModelArk-IDs--4K-Pricing-Breakdown-12-18` | `https://apivel.com/blog/seedance-2-6-api-pricing-specs-guide/` | ✅ 已公开 (`HTTP 200`) |
