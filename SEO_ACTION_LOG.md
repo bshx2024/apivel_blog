@@ -32,6 +32,15 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-22 (Second Action: `Opus 5.6 vs Sonnet 5.6` 双版本对决上线 + 100 A 黄金法则沉淀进 SKILL.md)
+* **Target URL**: `https://apivel.com/blog/opus-5-6-vs-sonnet-5-6-benchmarks/`
+* **Target Keywords**: `Opus 5.6 vs Sonnet 5.6`, `claude opus 5.6`, `claude sonnet 5.6`, `api pricing`
+* **Technical Changes**:
+  * 将 `Claude Opus 5.6` 实测 **On Page 100 A** 四条黄金法则正式沉淀进 `.agent/skills/apivale-blog-publishing/SKILL.md`（H1–H3 保留完整主词、压制修饰词抢词、Rendered HTML N-gram 双闸门、CRO `btnText:` 与主词对齐）。
+  * 发布新文 `src/content/blog/opus-5-6-vs-sonnet-5-6-benchmarks.md`（严格套用 100 A 模板），内嵌 **5.6 Dual-Tier Spend Estimator**（`#os56-calc`）、CodeRabbit 实测信号、Mermaid 路由图与 Python Failover 代码。
+  * Gate 3 双向内链织网：更新 `claude-opus-5-6-api-pricing-specs-benchmarks.md` 与 `claude-opus-5-5-vs-claude-sonnet-5-5-benchmarks.md`；更新 `public/llms.txt`。
+* **14-Day Causality Hypothesis**: 精准承接 `Opus 5.6 vs Sonnet 5.6` 对比意图，借助 `Claude Opus 5.6` (100 A) 互链互推与 IndexNow 秒推，预计 7-14 天进入 Google/Bing 前 20。
+
 ### 2026-12-22 (First Action: `Claude Opus 5.6` Anthropic 12月新旗舰深度解析、双向内链与 CRO 同步)
 * **Target URL**: `https://apivel.com/blog/claude-opus-5-6-api-pricing-specs-benchmarks/`
 * **Target Keywords**: `Claude Opus 5.6`, `claude opus 5.6 sonnet 5.6`, `claude opus 5.6 release date`, `claude opus 5.6 price`, `claude opus 5.6 3d`

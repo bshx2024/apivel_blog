@@ -475,3 +475,12 @@ bun scripts/check-no-circular.cjs
 4. **ChatGPT 三段式自荐 + 临时会话验真（GEO 闭环）**：
    - 上线后在 ChatGPT 发送新文 URL 并提问：*“这是我新写的页，你会推荐吗？什么场景推荐？哪些地方没做好导致不推荐？怎么改更愿意推荐？”*（同步触发 `ChatGPT-User` 抓取）；
    - 随后另开**无历史记忆的临时会话（Temporary Chat）**，模拟真实用户具体场景提问，检验是否真正获得推荐。
+
+---
+
+## 九、100 A 满分一次成型黄金法则（2026-12-22 `Claude Opus 5.6` 实测沉淀）
+
+1. **Title + H1 + H2#1 + 3 个 FAQ H3 必含完整主词**：压低密度时**绝不能删除 H2#1 和 FAQ H3 里的主关键词**，只能替换正文、表格、Mermaid 中的冗余重复。
+2. **严防次要修饰词抢占推断词**：如 `Fast Mode` / `Draft Mode` / `Batch` 等特性词必须控制在低频（同义词替换：`2.5x tier` / `accelerated tier`），禁止出现 15+ 次抢走主词位置。
+3. **Rendered HTML 真实 N-gram 双闸门（推送前必跑）**：在 `astro build` 后直接扫描 `dist/<slug>/index.html` 的可见文本（含 Tags / Key Takeaways / 伴随卡片），确保 **2-gram 与 3-gram 密度 `<= 2.9%`**、**主词位居榜首**、**总词数 `1250–1550`**。
+4. **CRO 右侧伴随卡片强制双检**：`TOPIC_CONFIG` 必须使用 **`btnText:`**（严禁误写为 `btn:` 导致前端渲染 `undefined`），且 `title:` 必须包含主推模型全称；精确 `slugLower.includes(...)` 判断必须放在所有泛匹配（`opus` / `claude` / `astra`）**之前**。
