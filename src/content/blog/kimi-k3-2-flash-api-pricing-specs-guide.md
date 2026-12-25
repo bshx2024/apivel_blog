@@ -55,15 +55,17 @@ Comparing announced specs against Moonshot's live OpenRouter registry entries hi
 
 | Dimension | New Fast Tier (Dec 22) | Kimi K3.1 Pro (Live) | DeepSeek V4 Flash | Best For |
 | :--- | :--- | :--- | :--- | :--- |
-| **Input / Output (1M)** | **$0.30 / $1.20** | $2.00 / $10.00 | $0.14 / $0.28 | High-frequency agents |
-| **Cached Input (1M)** | **$0.006** (~98% off) | $0.17–$0.50 | $0.02 | Multi-turn repo loops |
-| **Context Window** | **1,000,000 (1M)** | 1,048,576 (1M) | 128,000 | Whole-codebase scans |
-| **Modalities** | **Text, image, video** | Text, image, video | Text / vision | Multimodal triage |
+| **Input / Output (1M)** | **$0.30 / $1.20** | **$0.30 / $8.00** *(Oct list $2/$10)* | **$0.09 / $0.18** *(v4.1-1214: $0.01/$0.12)* | High-frequency agents |
+| **Cached Input (1M)** | **$0.006** (~98% off) | **$0.15** *(OpenRouter live)* | **$0.018** *(v4.1-1214: $0.09)* | Multi-turn repo loops |
+| **Context Window** | **1,000,000 (1M)** | 1,048,576 (1M) | **1,048,576 (1M)** | Whole-codebase scans |
+| **Modalities** | **Text, image, video** | Text, image, video | Text / image | Multimodal triage |
 | **Parameter Size / Weights** | Undisclosed (soon) | 2.8T MoE (104B act.) | Open weights | Self-hosting planning |
 | **AA Index v5.1** | **~43** | ~43 (max effort) | Lower tier | Coding-per-dollar |
 | **API Availability** | Coming weeks | **Live now** | **Live now** | Immediate production |
 
-For deep dives on Moonshot's existing live endpoint, read our <a href="/blog/kimi-k3-1-pro-pricing-benchmarks-api-access/">Kimi K3.1 Pro API guide</a> and our <a href="/blog/kimi-k3-1-vs-claude-opus-5-5-benchmarks/">K3.1 vs Claude Opus 5.5 benchmarks</a>.
+*Pricing audit note (Dec 25, 2026): `moonshotai/kimi-k3.1-pro` and `deepseek/deepseek-v4-flash` figures updated to match OpenRouter's live `/api/v1/models` API.*
+
+For deep dives on Moonshot's existing live endpoint, read our <a href="/blog/kimi-k3-1-pro-pricing-benchmarks-api-access/">Kimi K3.1 Pro API guide</a>, our <a href="/blog/hy4-1-flash-api-pricing-specs-benchmarks/">Tencent HY 4.1 Flash pricing guide</a>, and our <a href="/blog/kimi-k3-1-vs-claude-opus-5-5-benchmarks/">K3.1 vs Claude Opus 5.5 benchmarks</a>.
 
 ## Size, Weights & Early Developer Caveats
 

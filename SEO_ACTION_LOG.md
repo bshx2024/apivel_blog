@@ -32,6 +32,20 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-25 (First Action: `HY 4.1 Flash` 实时价格核验上线 + 存量博文价格事实审计修正)
+* **Target URL**: `https://apivel.com/blog/hy4-1-flash-api-pricing-specs-benchmarks/`
+* **Target Keywords**: `hy4.1 flash`, `hy4.1 flash benchmarks`, `hy4 flash vs ds4.1 flash`, `tencent/hy4.1-flash`
+* **Technical Changes**:
+  * 执行 OpenRouter `/api/v1/models` 实时核验（2026-12-25）：确认 `tencent/hy4.1-flash`（`1,048,576` ctx / `65,536` max out / OpenRouter 实时 `$0.035/$0.1405`, `$0.0015` cached vs 腾讯云牌价 `~$0.07/$0.281`, `~$0.003` cached / 74.9% OSWorld 2.1 / ~220B MoE ~12B active）。
+  * **存量事实审计修正**：修复 `kimi-k3-2-flash-api-pricing-specs-guide.md` 对比表中 `DeepSeek V4 Flash` 过时价格/上下文（`$0.14/$0.28`, `128K` → 实时 `$0.09/$0.18`, `$0.018` cached, `1M`）并补充 `moonshotai/kimi-k3.1-pro` 实时 OpenRouter 价格（`$0.30/$8.00`, `$0.15` cached vs 10 月牌价 `$2/$10`）。
+  * 同步更新 `src/pages/[slug].astro`（`hy4-1-flash` 置顶，`btnText:`）、`deepseek-v4-1-flash-1017-api-setup.md`、`public/llms.txt`。
+* **14-Day Causality Hypothesis**: 精准承接 `hy4.1 flash` 圣诞周发布流量，配合真实 API 价格核验与 DeepSeek 集群互链，预计 7-14 天进入 Google/Bing 前 10。
+
+### 2026-12-24 (First Action: 21 天 DR 0→10 计划 Day 1 — `AlternativeTo` 提交)
+* **分类**：🔗 [外链与推广]
+* **动作详情**：完成 **AlternativeTo**（高权重独立引用域）新应用提交（`APIVEL` → `https://apivel.com/`，挂靠 `OpenRouter` / `Together AI` / `Fireworks AI` / `OpenAI API` 替代列表），当前进入官方审核队列。已登记至 `BACKLINK_REGISTRY.md`。
+* **14-Day Causality Hypothesis**: 新增独立高 DR 引用域名，强化 `OpenRouter alternative` 与品牌实体信任度。
+
 ### 2026-12-22 (Tenth Action: Dev.to Dofollow 外链 × 3 全部核验上线)
 * **分类**：🔗 [外链与推广]
 * **动作详情**：完成今日 3 篇高优主题（`Kimi K3.2 Flash`、`Claude Opus 5.6`、`Opus 5.6 vs Astra 6.3`）的 **Dev.to Dofollow** 过桥短文发布与 `HTTP 200` 核验，全部登记进 `BACKLINK_REGISTRY.md`。

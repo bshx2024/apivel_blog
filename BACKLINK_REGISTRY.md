@@ -63,6 +63,7 @@
 
 | 日期 | 目录站页面链接 | 指向的 APIVEL 目标页 | 核验状态 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-24 | `https://alternativeto.net/`（`APIVEL` 已提交 `Suggest new application`） | `https://apivel.com/` | ⏳ 待审（预计数日内放出） |
 | 2026-12-15 | `https://www.saashub.com/apivel` | `https://apivel.com/` & `https://apivel.com/blog/` | ✅ 已公开并完成认领更新 |
 
 ### 6. Telegraph 高权重快文（DR 82 · 公开页）
