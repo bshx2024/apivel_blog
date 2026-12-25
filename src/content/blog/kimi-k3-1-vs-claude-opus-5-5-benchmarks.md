@@ -69,7 +69,7 @@ The matrix below compares verified coding benchmarks, open-weight distribution, 
 | **SWE-Marathon v1.1** | **51.7%** | 46.3% | — | — |
 | **Best For** | **Half-price API & video** | **Multi-file reliability** | **High-volume PR triage** | **Unit test suites** |
 
-*Note: Metrics verified via official technical cards and Artificial Analysis (November 2026).*
+*Note: Metrics verified via official technical cards and Artificial Analysis (November 2026). **Live OpenRouter Update (Dec 25, 2026):** `moonshotai/kimi-k3.1-pro` now lists at **`$0.30 / $8.00` (`$0.15` cached)**, `anthropic/claude-opus-5.5` remains **`$4.00 / $20.00` (`$0.20` cached)**, and `deepseek/deepseek-v4-pro` lists at **`$0.89 / $1.5069` (`$0.20` cached)**.*
 
 ### Terminal-Bench 4.0, SWE-Marathon & Real Cost Math
 

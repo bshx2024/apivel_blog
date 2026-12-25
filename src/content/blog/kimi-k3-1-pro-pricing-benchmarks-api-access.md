@@ -83,7 +83,7 @@ Commercial pricing competes directly with frontier developer tiers:
 | [Qwen 3.7 Max](/blog/qwen-4-release-date-api-roadmap/) | $0.48 | $1.92 | $0.12 | 128,000 | High-volume batch automation |
 | [DeepSeek V4 Flash](/blog/deepseek-v4-1-flash-1017-api-setup/) | $0.14 | $0.28 | $0.02 | 128,000 | Budget-sensitive automated unit tests |
 
-> *Note: Pricing and parameters verified via official documentation as of October 29, 2026.*
+> *Note: Pricing and parameters verified via official documentation as of October 29, 2026. **Live OpenRouter Update (Dec 25, 2026):** `moonshotai/kimi-k3.1-pro` now lists at **`$0.30 / $8.00` (`$0.15` cached)**, `deepseek/deepseek-v4-flash` at **`$0.09 / $0.18` (1M ctx)**, and `qwen/qwen3.8-max-0902` at **`$2.00 / $6.00` (`$0.25` cached)**.*
 
 ### Token Burn in Autonomous Coding Loops
 

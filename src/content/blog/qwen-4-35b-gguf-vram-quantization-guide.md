@@ -210,7 +210,7 @@ Not inside 24GB VRAM alone, and partial offloading must be verified on your mach
 
 ### Will This Local Quant Run on a 16GB Laptop?
 
-Not smoothly. Even with `ggml-org` PLE lazy-loading, resident RAM reaches ~21.9 GB. On 16GB laptops, either switch to a smaller 7B–14B 4-bit local model or use a serverless cloud API (`$0.06/$0.36` on Qwen Cloud, OpenRouter, or [our API guide](/blog/qwen4-35b-a3b-api-pricing-benchmarks-guide/)).
+Not smoothly. Even with `ggml-org` PLE lazy-loading, resident RAM reaches ~21.9 GB. On 16GB laptops, either switch to a smaller 7B–14B 4-bit local model or use a serverless cloud API (`$0.02/$0.15` live OpenRouter Dec 25, 2026; launched at `$0.06/$0.36`, see [our API guide](/blog/qwen4-35b-a3b-api-pricing-benchmarks-guide/)).
 
 ### Which Tool Is Best for Local GGUF Execution?
 

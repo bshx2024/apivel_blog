@@ -70,6 +70,8 @@ The matrix below compares verified benchmarks, open-weight status, context capac
 
 *Note: Metrics compiled from King Bench 4, Terminal-Bench 4.0, and vendor docs (November 2026).*
 
+> **Live OpenRouter Pricing Update (Dec 25, 2026):** Standard pay-as-you-go rates on OpenRouter now sit at **`z-ai/glm-5.4`: `$1.40` input / `$4.40` output (`$0.26` cached read)** and **`moonshotai/kimi-k3.1-pro`: `$0.30` input / `$8.00` output (`$0.15` cached read)** (the `~$0.80/$2.40` and `$2/$10` figures below reflect Nov 2026 Coding Plan estimates and Oct 2026 list prices).
+
 ### King Bench 4, Terminal-Bench & Flash Cost Realities
 
 On King Bench 4, Zhipu's recurrent model hits **33.2/60 (55.3%)** at max effort, narrowly beating Moonshot's **32.2/60** and competing with closed flagships (see our [GLM 5.4 vs Claude Opus 5.5 Benchmarks](/blog/glm-5-4-vs-claude-opus-5-5-benchmarks/) and [Kimi K3.1 vs Claude Opus 5.5 Comparison](/blog/kimi-k3-1-vs-claude-opus-5-5-benchmarks/)). Moonshot's engine leads on **Terminal-Bench 4.0 (65.7%)** and **OfficeQA Pro v2 (64.4 SoTA)** with zero long-context surcharges.

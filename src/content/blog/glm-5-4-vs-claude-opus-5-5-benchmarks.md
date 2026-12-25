@@ -69,6 +69,8 @@ The matrix below compares verified engineering benchmarks, context capacities, t
 
 *Note: Pricing and benchmark metrics verified via vendor technical documents as of November 2026.*
 
+> **Live OpenRouter Pricing Update (Dec 25, 2026):** Standard OpenRouter API rates now list **`z-ai/glm-5.4`: `$1.40 / $4.40` (`$0.26` cached)**, **`anthropic/claude-opus-5.5`: `$4.00 / $20.00` (`$0.20` cached)**, **`qwen/qwen3.8-max-0902`: `$2.00 / $6.00` (`$0.25` cached)**, and **`deepseek/deepseek-v4-pro`: `$0.89 / $1.5069` (`$0.20` cached)**. Figures below reflect Nov 2026 Coding Plan / gateway estimates.
+
 ### SWE-bench Verified and Token Pricing Realities
 
 Anthropic edges ahead on SWE-bench Verified (74.8% vs 73.8%) and CursorBench (76.5% vs 72.4%) for autonomous multi-file refactoring across large monorepos, while Zhipu AI's recurrent model matches closed flagships on race condition debugging, TypeScript state reconciliation, and WebGL shader generation. From a unit-economics perspective, Anthropic bills $4.00 per million input tokens and $20.00 per million output tokens ($0.20 cache reads), meaning heavy agentic coding loops quickly reach $50+ per engineer per day. By contrast, GLM 5.4 developer plans yield an effective ~$0.80 input and ~$2.40 output rate—cutting raw inference spend by 75% to 88%.

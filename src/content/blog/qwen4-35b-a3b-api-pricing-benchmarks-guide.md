@@ -70,7 +70,7 @@ Independent evaluations and managed API marketplaces position **Qwen4-35B-A3B** 
 | **Under-150B Open Tier** | **Competitive vs. Qwen3.8-27B** | Outperforms 27B dense peers on throughput | Third-party (Artificial Analysis) |
 | **Local 4-Bit Quantization** | **21–25 GB weights (~34 GB full)** | 24GB GPU + RAM offload, or 64GB Mac | Community GGUF &amp; Plotly notes |
 
-*Methodology note: Provider-level rates ($0.06/$0.36 per 1M tokens) reflect OpenRouter listings as of December 5, 2026; dedicated enterprise tiers vary. On Plotly's DataAnalyticsBench, Qwen4-35B-A3B offers competitive low-cost analytics throughput rather than state-of-the-art accuracy.*
+*Methodology note: Provider-level rates ($0.06/$0.36 per 1M tokens) reflect OpenRouter listings as of December 5, 2026; dedicated enterprise tiers vary. **Live Dec 25, 2026 update:** OpenRouter now lists `qwen/qwen4-35b-a3b` at **`$0.02 / $0.15`** per 1M tokens and `qwen/qwen4-max` at **`$1.425 / $4.275`** (`$0.0713` cached). On Plotly's DataAnalyticsBench, Qwen4-35B-A3B offers competitive low-cost analytics throughput rather than state-of-the-art accuracy.*
 
 ## Decision Matrix: When to Use Qwen4-35B-A3B API (and When Not To)
 

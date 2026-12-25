@@ -111,7 +111,7 @@ Before putting a self-hosted container behind production traffic, check four ope
 
 ## Interactive Qwen4 vLLM GPU vs. Serverless Break-Even Calculator
 
-Compare renting a self-hosted 80GB GPU against `$0.06/$0.36` serverless API reference rates. **Reproducible formula**: `Monthly GPU = Hourly Rate × Hours/Day × 30`; `Monthly Serverless = Daily M Tokens × 30 × (0.8 × $0.06 + 0.2 × $0.36) = Daily M × 30 × $0.12`. At an illustrative `$2.40/hr` (`24 hrs/day`) and `10M` tokens/day: `Self-Hosted = $1,728.00/mo` vs. `Serverless = $36.00/mo`. Note that the `480M tokens/day` crossover is a **cost-only break-even threshold** under an assumed `80/20` split—it does not guarantee a single GPU can sustain 480M tokens/day throughput:
+Compare renting a self-hosted 80GB GPU against `$0.06/$0.36` launch-date serverless API reference rates *(Dec 25, 2026 live OpenRouter rate for `qwen/qwen4-35b-a3b` dropped to **`$0.02/$0.15`**, making serverless even cheaper than this baseline)*. **Reproducible formula**: `Monthly GPU = Hourly Rate × Hours/Day × 30`; `Monthly Serverless = Daily M Tokens × 30 × (0.8 × $0.06 + 0.2 × $0.36) = Daily M × 30 × $0.12`. At an illustrative `$2.40/hr` (`24 hrs/day`) and `10M` tokens/day: `Self-Hosted = $1,728.00/mo` vs. `Serverless = $36.00/mo`. Note that the `480M tokens/day` crossover is a **cost-only break-even threshold** under an assumed `80/20` split—it does not guarantee a single GPU can sustain 480M tokens/day throughput:
 
 <div class="my-8 rounded-xl border border-indigo-500/30 bg-gray-900/90 p-6 shadow-xl">
   <div class="flex flex-wrap items-center justify-between gap-2 mb-4">

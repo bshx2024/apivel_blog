@@ -32,6 +32,13 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-25 (Second Action: 存量 7 篇老文 OpenRouter 实时价格批量校准 + `HY 4.1 Flash` 密度优化)
+* **分类**：📝📊 [E-E-A-T 事实校准、价格勘误与 On-Page 提分]
+* **动作详情**：
+  * 将 `hy4-1-flash-api-pricing-specs-benchmarks.md` 主词密度从 `3.28%` 降至 `2.26%`（`400fac1`）。
+  * 对照 OpenRouter `/api/v1/models`（2026-12-25），在 7 篇存量文章中补充/修正实时 API 价格：`glm-5-4-vs-kimi-k3`、`glm-5-4-vs-claude-opus-5-5`、`qwen4-35b-a3b`、`qwen-4-35b-gguf`、`qwen4-vllm`、`kimi-k3-1-pro`、`kimi-k3-1-vs-claude-opus-5-5`（校准 `z-ai/glm-5.4` `$1.40/$4.40`、`qwen/qwen4-35b-a3b` `$0.02/$0.15`、`moonshotai/kimi-k3.1-pro` `$0.30/$8.00`、`deepseek/deepseek-v4-pro` `$0.89/$1.5069`、`qwen/qwen3.8-max-0902` `$2.00/$6.00`）。
+* **14-Day Causality Hypothesis**: 提升全站价格事实可信度与 GEO 大模型引用意愿，避免因过时价格丢分或被 AI 搜索弃用。
+
 ### 2026-12-25 (First Action: `HY 4.1 Flash` 实时价格核验上线 + 存量博文价格事实审计修正)
 * **Target URL**: `https://apivel.com/blog/hy4-1-flash-api-pricing-specs-benchmarks/`
 * **Target Keywords**: `hy4.1 flash`, `hy4.1 flash benchmarks`, `hy4 flash vs ds4.1 flash`, `tencent/hy4.1-flash`
