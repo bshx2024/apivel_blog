@@ -8,7 +8,7 @@ authorTitle: "Applied AI Systems & Multimodal Engineer, APIVEL"
 authorBio: "Sofia Costa evaluates open-weight MoE architectures, KV-cache quantization, agentic computer-use benchmarks, and production API failover stacks."
 image: "/blog/og-cover.png"
 lang: "en"
-tags: ["HY 4.1 Flash", "Tencent Hunyuan", "API Pricing", "OSWorld 2.1", "APIVEL"]
+tags: ["Tencent Hunyuan", "HY Model", "API Pricing", "OSWorld 2.1", "APIVEL"]
 keyTakeaways:
   - label: "Release & Context"
     value: "Dec 22 HF / Dec 24 API | 1,048,576 ctx | 65,536 max out"
@@ -36,7 +36,7 @@ keyTakeaways:
   </p>
 </div>
 
-Deploying **HY 4.1 Flash** gives engineering teams a rare price-to-capability shift for computer-use agents, document workflows, and high-volume frontend generation—all backed by verifiable open weights and a live 1M-context API.
+Deploying this **new Tencent release** gives engineering teams a rare price-to-capability shift for computer-use agents, document workflows, and high-volume frontend generation—all backed by verifiable open weights and a live 1M-context API.
 
 Unlike closed preview models, Tencent released both standard and INT4-quantized Hugging Face checkpoints on December 22 before opening public API access on December 24, complete with a built-in `DFly` speculative decoding drafter and toggleable `reasoning_effort`.
 
@@ -64,7 +64,7 @@ For deeper DeepSeek routing notes and fast Moonshot comparisons, see our <a href
 
 ## OSWorld 2.1 Gains & DeepSeek 1214 Comparison
 
-Three verified architectural choices explain why **HY 4.1 Flash** stands apart from older low-cost checkpoints:
+Three verified architectural choices explain why **Tencent's 4.1 release** stands apart from older low-cost checkpoints:
 
 * **74.9% OSWorld 2.1 Computer-Use Score**: Tencent optimized directly for real desktop tasks—spreadsheet formulas, slide creation, document editing, and single-prompt SVG/frontend codegen—rather than purely academic trivia.
 * **220B Sparse MoE + 63.5B Engram Memory**: Only **~12B parameters** fire per token. Hybrid sparse and sliding-window attention paired with Multi-head Latent Attention (MLA) keeps KV-cache footprints tight across the full 1M window.
@@ -80,7 +80,7 @@ Three verified architectural choices explain why **HY 4.1 Flash** stands apart f
   </p>
 </div>
 
-## Interactive HY 4.1 Flash vs. DeepSeek Cost Calculator
+## Interactive 1M Flash vs. DeepSeek Cost Calculator
 
 Compare monthly spend across OpenRouter's live discounted rate (`$0.035/$0.1405`, `$0.0015` cached), Tencent Cloud list rate (`$0.07/$0.281`), and DeepSeek's `1214` checkpoint (`$0.01/$0.12`, `$0.09` cached).
 
