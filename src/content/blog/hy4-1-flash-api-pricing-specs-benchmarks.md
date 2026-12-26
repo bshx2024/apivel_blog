@@ -60,7 +60,7 @@ Every rate below was pulled directly from OpenRouter's live `/api/v1/models` reg
 | `tencent/hy4` | 1,048,576 / 65,536 | $0.417 / $1.2505 | $0.021 | Text, image | Harder reasoning escalations |
 | `deepseek/deepseek-v4.1-flash-1214` | 1,048,576 / 262,144 | **$0.01 / $0.12** | $0.09 | Text, image | Uncached bulk input pipelines |
 
-For deeper DeepSeek routing notes and fast Moonshot comparisons, see our <a href="/blog/deepseek-v4-1-flash-1017-api-setup/">DeepSeek 1017 API setup guide</a> and our <a href="/blog/kimi-k3-2-flash-api-pricing-specs-guide/">Kimi K3.2 pricing breakdown</a>.
+For deeper DeepSeek routing notes and fast Moonshot/Ant Group comparisons, see our <a href="/blog/deepseek-v4-1-flash-1017-api-setup/">DeepSeek 1017 API setup guide</a>, our <a href="/blog/ling-3-3-flash-api-pricing-specs-benchmarks/">Ling 3.3 Flash specs guide</a>, and our <a href="/blog/kimi-k3-2-flash-api-pricing-specs-guide/">Kimi K3.2 pricing breakdown</a>.
 
 ## OSWorld 2.1 Gains & DeepSeek 1214 Comparison
 

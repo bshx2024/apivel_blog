@@ -65,7 +65,7 @@ Comparing announced specs against Moonshot's live OpenRouter registry entries hi
 
 *Pricing audit note (Dec 25, 2026): `moonshotai/kimi-k3.1-pro` and `deepseek/deepseek-v4-flash` figures updated to match OpenRouter's live `/api/v1/models` API.*
 
-For deep dives on Moonshot's existing live endpoint, read our <a href="/blog/kimi-k3-1-pro-pricing-benchmarks-api-access/">Kimi K3.1 Pro API guide</a>, our <a href="/blog/hy4-1-flash-api-pricing-specs-benchmarks/">Tencent HY 4.1 Flash pricing guide</a>, and our <a href="/blog/kimi-k3-1-vs-claude-opus-5-5-benchmarks/">K3.1 vs Claude Opus 5.5 benchmarks</a>.
+For deep dives on Moonshot's existing live endpoint, read our <a href="/blog/kimi-k3-1-pro-pricing-benchmarks-api-access/">Kimi K3.1 Pro API guide</a>, our <a href="/blog/hy4-1-flash-api-pricing-specs-benchmarks/">Tencent HY 4.1 Flash pricing guide</a>, our <a href="/blog/ling-3-3-flash-api-pricing-specs-benchmarks/">Ant Group Ling 3.3 Flash guide</a>, and our <a href="/blog/kimi-k3-1-vs-claude-opus-5-5-benchmarks/">K3.1 vs Claude Opus 5.5 benchmarks</a>.
 
 ## Size, Weights & Early Developer Caveats
 
