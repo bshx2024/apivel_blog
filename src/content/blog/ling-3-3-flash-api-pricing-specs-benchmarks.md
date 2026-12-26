@@ -8,7 +8,7 @@ authorTitle: "AI Performance & Distributed Computing Engineer, APIVEL"
 authorBio: "Priya Sharma specializes in foundation model benchmarks, Terminal-Bench and SWE-bench reproduction, inference throughput optimization, and multi-model gateway architectures."
 image: "/blog/og-cover.png"
 lang: "en"
-tags: ["InclusionAI", "Ant Group", "MIT Open Weights", "API Pricing", "APIVEL"]
+tags: ["InclusionAI", "MIT Open Weights", "MoE LLM", "API Pricing", "APIVEL"]
 keyTakeaways:
   - label: "Release & License"
     value: "Dec 25–26, 2026 | MIT open weights (Hugging Face & ModelScope)"
@@ -51,7 +51,7 @@ flowchart LR
 
 ## Ling 3.3 Flash Specs, Official Pricing & Live Peers
 
-Comparing Ant Group's newly announced rates against live OpenRouter `/api/v1/models` entries verified on December 26, 2026 shows exact global pricing reality:
+Comparing the newly announced rates against live OpenRouter `/api/v1/models` entries verified on December 26, 2026 shows exact global pricing reality:
 
 | Model / Tier | Context / Max Out | Input / Output (1M) | Cached Read | Modalities | Status (Dec 26) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -84,7 +84,7 @@ Three engineering details explain why developers are watching this open-weight r
 
 ## Interactive Multimodal Flash Cost Estimator
 
-Estimate monthly API spend across Ant Group's announced rate (~`$0.30/$1.20` USD, `$0.03` cached), live `inclusionai/ling-3.2-flash` (`$0.30/$0.90`, `$0.06` cached), and live `tencent/hy4.1-flash` (`$0.035/$0.1405`, `$0.0015` cached).
+Estimate monthly API spend across the announced rate (~`$0.30/$1.20` USD, `$0.03` cached), live `inclusionai/ling-3.2-flash` (`$0.30/$0.90`, `$0.06` cached), and live `tencent/hy4.1-flash` (`$0.035/$0.1405`, `$0.0015` cached).
 
 <div class="my-6 rounded-xl border border-primary/30 bg-card p-5" id="lg33-calc">
   <div class="font-bold text-white text-base mb-3">1M Flash Monthly Spend Estimator</div>
@@ -171,7 +171,7 @@ Ant Group's InclusionAI team released it over December 25–26, 2026 under the p
 
 ### How Much Does Ling 3.3 Flash API Cost?
 
-Official Ant Group API pricing is **RMB 2.2** input, **RMB 8.8** output, and **RMB 0.22** cached input per million tokens (90% cache discount, roughly `$0.30/$1.20` USD depending on FX rate).
+Official **Ling 3.3 Flash** API pricing is **RMB 2.2** input, **RMB 8.8** output, and **RMB 0.22** cached input per million tokens (90% cache discount, roughly `$0.30/$1.20` USD depending on FX rate).
 
 ### What Are the Ling 3.3 Flash Size and Context Specs?
 
@@ -179,7 +179,7 @@ It is a sparse Mixture-of-Experts model with **560B total parameters** and **25B
 
 ### Is This Related to LingQ Flash Cards?
 
-No. This guide covers Ant Group's December 2026 multimodal AI foundation model—not the LingQ language-learning flashcard app or industrial hardware models.
+No. This guide covers the December 2026 multimodal AI foundation model—not the LingQ language-learning flashcard app or industrial hardware models.
 
 <div class="cta-card">
   <div class="text-xl font-bold text-white mb-2">Call Live 1M Flash Models With Zero KYC — $0.20 Free Trial</div>
@@ -232,3 +232,4 @@ No. This guide covers Ant Group's December 2026 multimodal AI foundation model�
   ]
 }
 </script>
+
