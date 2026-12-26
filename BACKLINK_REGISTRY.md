@@ -70,6 +70,7 @@
 
 | 日期 | Telegraph 页面链接 | 指向的 APIVEL 目标页 | 核验状态 |
 | :--- | :--- | :--- | :--- |
+| 2026-12-26 | `https://telegra.ph/Ling-33-Flash-MIT-560B-MoE-RMB-2288-Pricing--AA-41-Score-12-26` | `https://apivel.com/blog/ling-3-3-flash-api-pricing-specs-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-25 | `https://telegra.ph/HY-41-Flash-0351405-Live-API-Pricing-749-OSWorld-21--Specs-12-25` | `https://apivel.com/blog/hy4-1-flash-api-pricing-specs-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-22 | `https://telegra.ph/Opus-56-vs-Sonnet-56-420-vs-210-Effort--CodeRabbit-Gains-12-22` | `https://apivel.com/blog/opus-5-6-vs-sonnet-5-6-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
 | 2026-12-22 | `https://telegra.ph/GPT-Ada-vs-Astra-63-Voyager-Invite-Only-vs-840-Public-API-12-22` | `https://apivel.com/blog/gpt-ada-vs-astra-6-3-benchmarks/` | ✅ 已公开 (`HTTP 200`) |
