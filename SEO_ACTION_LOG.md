@@ -32,6 +32,14 @@
 
 ## 📅 apivel.com SEO 动作记录表 (2026年)
 
+### 2026-12-26 (Third Action: GSC 7天高曝光 0 点击 TOP 3 首页老文 CTR 钩子升级)
+* **分类**：📝📊 [GSC 存量页面 CTR 优化，不动 URL]
+* **动作详情**：基于 2026-12-26 GSC 7 天数据升级 3 篇首页第 8 名潜力页的 `metaTitle` 与 `description`：
+  * `freellmapi-claude-code-review-alternatives.md`（164 曝光，Pos 8.3，`is freellmapi legit` 57 曝光）：前置 `Is FreeLLMAPI Legit? Verdict, 429 Trap & 8B Test`。
+  * `deepseek-v5-release-date-api-leaks-roadmap.md`（74 曝光，Pos 8.6）：收紧至 57 字符并突出 `Leaks, ETA & Real Cost`。
+  * `glm-5-4-vs-5-3-differences.md`（69 曝光，Pos 8.4）：注入具体差值钩子 `73.8% vs 68.2% & Flash Diff`。
+* **14-Day Causality Hypothesis**: 保持原 URL 与核心词权重，强化 SERP 摘要结论与数字对比钩子，目标 14 天内将 3 页 CTR 从 `0%` 拉升至 `2%–5%`。
+
 ### 2026-12-26 (Second Action: `Ling 3.3 Flash` Telegraph DR82 过桥页发布)
 * **分类**：🔗 [外链与推广]
 * **动作详情**：为 `Ling 3.3 Flash` 自动发布 Telegraph (DR 82) 过桥页（含官方 `RMB 2.2/8.8/0.22`、`560B MoE`、`AA 41` 及实时 OpenRouter 对照价），实测 `HTTP 200` 并登记至 `BACKLINK_REGISTRY.md`。

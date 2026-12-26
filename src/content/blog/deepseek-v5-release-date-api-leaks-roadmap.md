@@ -1,7 +1,7 @@
 ---
 title: "DeepSeek V5: API Pricing, Leaks & Flash vs Pro Roadmap"
-metaTitle: "DeepSeek V5 Release Date, API Pricing & Leaks (2026) | APIVEL"
-description: "DeepSeek V5 release date, API pricing & roadmap: V5 Pro vs V5 Flash vs V4.1 Flash cost table, provider.spec.ts leaks, and live OpenAI-compatible API routing."
+metaTitle: "DeepSeek V5 Release Date: Leaks, ETA & Real Cost | APIVEL"
+description: "DeepSeek V5 status & release date check: provider.spec.ts leaks, Flash vs Pro specs, V4.1 live OpenRouter pricing comparison & fallback routing."
 date: "2026-10-29"
 author: "Kenji Tanaka"
 authorTitle: "AI Developer Relations Engineer, APIVEL"

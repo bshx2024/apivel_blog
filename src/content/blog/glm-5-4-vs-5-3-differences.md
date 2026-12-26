@@ -1,7 +1,7 @@
 ---
 title: "GLM 5.4 vs 5.3: Flash Differences, Loop Architecture & Benchmarks"
-metaTitle: "GLM 5.4 vs 5.3: Flash Differences & Benchmarks | APIVEL"
-description: "Compare GLM 5.4 vs 5.3 and Flash: Loop Transformer architecture differences, SWE coding benchmarks, token pricing vs GPT, and two-tier routing on APIVEL."
+metaTitle: "GLM 5.4 vs 5.3: 73.8% vs 68.2% & Flash Diff | APIVEL"
+description: "GLM 5.4 vs 5.3 & Flash compared: 73.8% vs 68.2% SWE-bench, 28-layer Loop Transformer latency, real OpenRouter rates & two-tier routing fixes."
 date: "2026-11-24"
 author: "Priya Sharma"
 authorTitle: "AI Performance & Distributed Computing Engineer, APIVEL"

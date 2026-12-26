@@ -1,7 +1,7 @@
 ---
 title: "FreeLLMAPI.co Review: Models, Claude Code & 429 Fix"
-metaTitle: "Is FreeLLMAPI Safe & Legit? (2026 Review, 429 Fix & Models)"
-description: "Is FreeLLMAPI safe & legit? Tested 30+ free tiers in Claude Code: why 429 throttles drop to 8B models, Docker limits, and zero-setup alternatives."
+metaTitle: "Is FreeLLMAPI Legit? Verdict, 429 Trap & 8B Test | APIVEL"
+description: "Is FreeLLMAPI legit & safe? Honest verdict after testing 30+ free tiers in Claude Code: 429 throttling, silent 8B drops, Docker limits & fixes."
 date: "2026-11-26T01:37:00Z"
 author: "Alex Rivera"
 authorTitle: "Principal Systems Architect, APIVEL"
